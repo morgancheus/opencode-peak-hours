@@ -7,7 +7,13 @@
 Psychoscript GUI plugin for OpenCode Desktop (Rune, contract 1.22): warns you while DeepSeek V4.1 Flash
 and V4 Pro on OpenCode Go are billed at **×2**.
 
+![Demo: the peak-hours banner appears above the composer when a peak window starts, then on the home screen](https://raw.githubusercontent.com/morgancheus/opencode-peak-hours/main/docs/demo.gif)
+
+*Off-peak the plugin draws nothing. When a peak window starts, the banner shows up above the composer, on the home screen and as a badge in the session header.*
+
 ![Peak-hours banner above the composer in OpenCode Desktop](https://raw.githubusercontent.com/morgancheus/opencode-peak-hours/main/docs/peak-session.png)
+
+![Peak-hours banner on the home screen](https://raw.githubusercontent.com/morgancheus/opencode-peak-hours/main/docs/peak-home.png)
 
 - **In the session** — a yellow banner above the composer with the countdown, local time and the schedule.
 - **Home screen** — the same banner above the session list.

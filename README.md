@@ -5,7 +5,9 @@
 [![license](https://img.shields.io/npm/l/opencode-peak-hours)](LICENSE)
 
 Psychoscript GUI plugin for OpenCode Desktop (Rune, contract 1.22): warns you while DeepSeek V4.1 Flash
-and V4 Pro on OpenCode Go are billed at **×2**.
+and V4 Pro on OpenCode Go or the official DeepSeek API are billed at **×2**, and recalculates the peak cost.
+The plugin stays hidden unless a DeepSeek model on OpenCode Go (`opencode-go/deepseek-*`) or the official
+DeepSeek API (`deepseek/deepseek-*`) is active in the composer.
 
 ![Demo: the peak-hours banner appears above the composer when a peak window starts, then on the home screen](https://raw.githubusercontent.com/morgancheus/opencode-peak-hours/main/docs/demo.gif)
 
@@ -20,6 +22,8 @@ and V4 Pro on OpenCode Go are billed at **×2**.
 - **Header badge** — compact `Peak ×2` while the window is active.
 - Outside peak hours the plugin draws nothing.
 - **`/peak`** — toast with the current status, next change and schedule.
+- **Peak cost recalculation** — assistant turns of DeepSeek that ran during peak show the recalculated ×2 cost below the message (Go limit or DeepSeek API); during peak the session header badge also shows the session's total recalculated spend (peak turns ×2, off-peak ×1) computed from token counts. OpenCode reports `$0` for Go subscription turns and base off-peak cost for official API turns.
+- **DeepSeek only** — banners, badge and cost display never appear when the active model is not a DeepSeek model on OpenCode Go or the official DeepSeek API.
 - **System time zone** — local windows and times come from `I18n.Date`, so they follow the OS clock and zone.
 - **App language** — 63 OpenCode language catalogs + English; switches with OpenCode's interface language.
 - **No capabilities, no network** — only the system clock and the UI.
@@ -62,7 +66,8 @@ OpenCode also discovers a folder placed at `~/.config/opencode/plugins/peak-hour
 | --- | --- |
 | `composer.before` | Banner above the composer (session and new-session draft) |
 | `home.main` | Banner on the home screen above the session list |
-| `session.header` | `Peak ×2` badge in the session header |
+| `session.header` | `Peak ×2` badge plus recalculated session Go spend in the session header |
+| `session.message.footer` | Recalculated ×2 cost under each DeepSeek assistant turn that ran during peak |
 
 ## Package layout
 
@@ -70,17 +75,18 @@ OpenCode also discovers a folder placed at `~/.config/opencode/plugins/peak-hour
 opencode-peak-hours/
 ├── package.json          exports "./gui-experimental" -> "./gui/plugin.toml"
 └── gui/
-    ├── plugin.toml       id peak-hours, contract 1.22, version 1.0.0
+    ├── plugin.toml       id peak-hours, contract 1.22, version 1.1.0
     ├── init.js           window half: timer, I18n, slots, command
-    ├── view.js           declarative banner UI
+    ├── view.js           declarative banner UI, header badge, footer cost
     ├── schedule.js       UTC windows, Chinese holidays, countdown parts
+    ├── pricing.js        DeepSeek Go prices, token cost, peak ×2 multiplier
     └── locales/          en, ru + 62 more OpenCode language catalogs
 ```
 
 ## Development
 
 ```sh
-npm test        # schedule, holidays, duration parts, locale catalog consistency
+npm test        # schedule, pricing, model gating, duration parts, locale catalog consistency
 npm run check   # package.json <-> plugin.toml sanity, node --check, locale keys
 ```
 
@@ -94,7 +100,8 @@ RUNE_DIRS_ROOT=/tmp/oc-pkg-test \
 
 ## Source of truth
 
-- [OpenCode Go docs](https://opencode.ai/docs/console/go/) — peak windows and ×2 multiplier for DeepSeek models.
+- [OpenCode Go docs](https://opencode.ai/docs/console/go/) — peak windows and ×2 multiplier for DeepSeek models on Go.
+- [DeepSeek API pricing](https://api-docs.deepseek.com/quick_start/pricing) — peak / off-peak ×2 rule for DeepSeek V4.1 Flash / V4 Pro.
 - Chinese public holiday notices (2026, 2027) — State Council General Office.
 
 ## License

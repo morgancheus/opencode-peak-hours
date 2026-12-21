@@ -1,13 +1,18 @@
 // Peak hours for OpenCode Desktop — Psychoscript GUI plugin, contract 1.22.
-// Shows a warning banner in the session (above the composer) and on the home
-// screen while DeepSeek V4.1 Flash / V4 Pro on OpenCode Go are billed at ×2:
-// Mon–Fri 01:00–04:00 and 06:00–10:00 UTC, excluding Chinese public holidays.
+// Shows a warning banner in the session (above the composer), on the home
+// screen and as a header badge while DeepSeek models on OpenCode Go or the
+// official DeepSeek API are billed at ×2: Mon–Fri 01:00–04:00 and 06:00–10:00
+// UTC, excluding Chinese public holidays. Also recalculates the cost of
+// DeepSeek turns during peak hours (the host reports $0 for Go subscription
+// turns and base off-peak cost for official API turns) and only activates for
+// DeepSeek models on those two providers, never for other models.
 // Times are shown in the system time zone and the app's interface language.
 
 const plugin = require("@opencode/plugin");
 const ui = require("@opencode/ui");
 const schedule = require("./schedule");
-const { sessionBanner, homeBanner } = require("./view");
+const pricing = require("./pricing");
+const { sessionBanner, homeBanner, headerStatus, footerCost } = require("./view");
 
 const WINDOWS_UTC_TEXT = "01:00–04:00, 06:00–10:00";
 
@@ -15,10 +20,17 @@ module.exports = plugin.defineWindow((ctx) => {
     const System = ctx.GetService("System");
     const I18n = ctx.GetService("I18n");
     const Toast = ctx.GetService("Toast");
+    const Composer = ctx.GetService("Composer");
+    const Sessions = ctx.GetService("Sessions");
+    const Server = ctx.GetService("Server");
     const changed = ctx.CreateSignal();
 
     let disposed = false;
     let version = 0;
+    let lastModel = null;
+    let catalog = null;
+    let catalogRequested = false;
+    const spendBySession = new Map();
     let snap = buildSnapshot();
     let signature = signatureOf(snap);
 
@@ -43,9 +55,36 @@ module.exports = plugin.defineWindow((ctx) => {
         }
     }
 
+    function currentActiveModel() {
+        let model = null;
+        try {
+            model = Composer.Model();
+        } catch (e) {}
+        if (!model) {
+            try {
+                const routed = Sessions.Routed();
+                if (routed && routed.providerId && routed.modelId) {
+                    model = {
+                        providerId: routed.providerId,
+                        modelId: routed.modelId,
+                        variant: routed.variant,
+                    };
+                }
+            } catch (e) {}
+        }
+        if (model && model.providerId && model.modelId) {
+            lastModel = { providerId: model.providerId, modelId: model.modelId, variant: model.variant };
+            return lastModel;
+        }
+        return lastModel;
+    }
+
     function buildSnapshot() {
         const now = nowMs();
         const status = schedule.computeStatus(now);
+        const activeModel = currentActiveModel();
+        const activeKey = activeModel ? `${activeModel.providerId}/${activeModel.modelId}` : "none";
+        const activeDeepSeek = !!activeModel && pricing.isDeepSeekModel(activeModel.providerId, activeModel.modelId);
         return {
             now,
             peak: status.peak,
@@ -54,13 +93,23 @@ module.exports = plugin.defineWindow((ctx) => {
             nextChangeAt: status.nextChangeAt,
             nextKind: status.nextKind,
             windows: schedule.windowInstants(now),
+            activeModel,
+            activeKey,
+            activeDeepSeek,
         };
     }
 
     function signatureOf(s) {
-        if (!s.peak) return `off:${s.nextChangeAt}`;
+        const model = `|m:${s.activeKey}:${s.activeDeepSeek ? 1 : 0}`;
+        if (!s.peak) return `off:${s.nextChangeAt}${model}`;
         // Countdown is shown in whole minutes; rebuild only when the minute ticks.
-        return `peak:${s.windowEndAt}:${Math.ceil(s.remainingMs / 60000)}`;
+        return `peak:${s.windowEndAt}:${Math.ceil(s.remainingMs / 60000)}${model}`;
+    }
+
+    function invalidate() {
+        if (disposed) return;
+        version++;
+        changed.Fire();
     }
 
     function refresh(force) {
@@ -73,10 +122,11 @@ module.exports = plugin.defineWindow((ctx) => {
             version++;
             changed.Fire();
         }
+        ensureData();
     }
 
     function memoVersion() {
-        return `${version}:${signature}:${localeId()}`;
+        return `${version}:${signature}:${localeId()}:${snap.activeKey}`;
     }
 
     function formatTime(ms) {
@@ -85,6 +135,18 @@ module.exports = plugin.defineWindow((ctx) => {
         } catch (e) {
             return new Date(ms).toISOString().slice(11, 16);
         }
+    }
+
+    function formatCost(cost) {
+        try {
+            return I18n.Number(cost, { style: "currency", currency: "USD", maxFraction: 5 });
+        } catch (e) {
+            return "$" + cost.toFixed(5);
+        }
+    }
+
+    function costText(key, cost) {
+        return T(key, { cost: formatCost(cost) });
     }
 
     function durationText(ms) {
@@ -129,17 +191,29 @@ module.exports = plugin.defineWindow((ctx) => {
             statusDescPeak: T("statusDescPeak", ctxArgs),
             statusTitleOff: T("statusTitleOff"),
             statusDescOff: T("statusDescOff", offArgs),
+            statusTitleModelOff: T("statusTitleModelOff"),
+            statusDescModelOff: T("statusDescModelOff"),
         };
     }
 
     function statusToast() {
         refresh(true);
         const t = texts();
-        if (snap.peak) {
+        if (snap.peak && snap.activeDeepSeek) {
             Toast.Show({
                 title: t.statusTitlePeak,
                 description: t.statusDescPeak,
                 variant: "warning",
+                icon: "clock",
+                duration: 10,
+            });
+            return;
+        }
+        if (snap.peak && !snap.activeDeepSeek) {
+            Toast.Show({
+                title: t.statusTitleModelOff,
+                description: t.statusDescModelOff,
+                variant: "default",
                 icon: "clock",
                 duration: 10,
             });
@@ -154,6 +228,140 @@ module.exports = plugin.defineWindow((ctx) => {
         });
     }
 
+    // ---- Go allowance catalog and per-session spend ----------------------------
+
+    function ensureCatalog() {
+        if (catalog || catalogRequested || !Server.IsLive()) return;
+        catalogRequested = true;
+        task.spawn(async () => {
+            try {
+                const res = await Server.RequestAsync("GET", "/api/model");
+                if (res && res.ok && res.json) {
+                    catalog = pricing.modelList(res.json);
+                    invalidate();
+                }
+            } catch (e) {}
+        });
+    }
+
+    function ensureSessionSpend(sessionId, requestKey) {
+        if (!sessionId || !Server.IsLive()) return;
+        const existing = spendBySession.get(sessionId);
+        if (existing && existing.requestKey === requestKey) return;
+        if (existing && existing.loading) return;
+        if (existing && existing.lastAt && Date.now() - existing.lastAt < 3000) return;
+        spendBySession.set(sessionId, {
+            ...(existing || {}),
+            loading: true,
+            requestKey,
+            lastAt: Date.now(),
+        });
+        task.spawn(async () => {
+            let goCost = 0;
+            let goCount = 0;
+            let apiCost = 0;
+            let apiCount = 0;
+            let ok = false;
+            let cursor = null;
+            try {
+                for (let page = 0; page < 20; page++) {
+                    const query = cursor
+                        ? `?type=assistant&limit=200&cursor=${encodeURIComponent(cursor)}`
+                        : "?type=assistant&limit=200&order=desc";
+                    const res = await Server.RequestAsync(
+                        "GET",
+                        `/api/session/${encodeURIComponent(sessionId)}/message${query}`,
+                    );
+                    if (!res || !res.ok || !res.json) break;
+                    ok = true;
+                    const data = Array.isArray(res.json.data) ? res.json.data : [];
+                    for (const msg of data) {
+                        if (!msg || msg.type !== "assistant") continue;
+                        const model = msg.model || {};
+                        const isGo = pricing.isDeepSeekGo(model.providerID, model.id);
+                        const isApi = pricing.isDeepSeekApi(model.providerID, model.id);
+                        if (!isGo && !isApi) continue;
+                        const price = pricing.priceFor(model.providerID, model.id, catalog);
+                        if (!price) continue;
+                        const created = msg.time && msg.time.created;
+                        const peak = typeof created === "number" && schedule.periodAt(created).peak;
+                        const cost = pricing.adjustedCost(msg.tokens, price, peak);
+                        if (isGo) {
+                            goCost += cost;
+                            goCount++;
+                        } else {
+                            apiCost += cost;
+                            apiCount++;
+                        }
+                    }
+                    const next = res.json.cursor && res.json.cursor.next;
+                    if (!next) break;
+                    cursor = next;
+                }
+            } catch (e) {}
+            spendBySession.set(sessionId, {
+                requestKey,
+                loading: false,
+                lastAt: Date.now(),
+                ready: ok,
+                goCost,
+                goCount,
+                apiCost,
+                apiCount,
+            });
+            invalidate();
+        });
+    }
+
+    function ensureData() {
+        if (disposed) return;
+        try {
+            if (!Server.IsLive()) return;
+            ensureCatalog();
+            if (!snap.peak || !snap.activeDeepSeek) return;
+            const routed = Sessions.Routed();
+            if (routed && routed.id) {
+                const key = `${routed.version || 0}:${routed.messagesVersion || 0}`;
+                ensureSessionSpend(routed.id, key);
+            }
+        } catch (e) {}
+    }
+
+    function footerCostFor(props) {
+        const isGo = pricing.isDeepSeekGo(props.provider, props.model);
+        const isApi = pricing.isDeepSeekApi(props.provider, props.model);
+        if (!isGo && !isApi) return null;
+        if (!Server.IsLive()) return null;
+        let created = null;
+        try {
+            const res = Server.Resource(
+                `/api/session/${encodeURIComponent(props.sessionId)}/message/${encodeURIComponent(props.messageId)}`,
+                props.completed ? "done" : "live",
+            );
+            if (res && res.json && res.json.data) {
+                const time = res.json.data.time;
+                if (time && typeof time.created === "number") created = time.created;
+            }
+        } catch (e) {}
+        if (typeof created !== "number") return null;
+        if (!schedule.periodAt(created).peak) return null;
+        const price = pricing.priceFor(props.provider, props.model, catalog);
+        if (!price) return null;
+        const cost = pricing.adjustedCost(
+            {
+                inputTokens: props.inputTokens,
+                outputTokens: props.outputTokens,
+                reasoningTokens: props.reasoningTokens,
+                cacheReadTokens: props.cacheReadTokens,
+                cacheWriteTokens: props.cacheWriteTokens,
+            },
+            price,
+            true,
+        );
+        if (!(cost > 0)) return null;
+        return { cost, text: costText(isGo ? "goCostPeak" : "apiCostPeak", cost) };
+    }
+
     // ---- contributions ---------------------------------------------------------
 
     // Session alert sits right above the composer (session and new-session draft).
@@ -162,7 +370,7 @@ module.exports = plugin.defineWindow((ctx) => {
         at: "composer.before",
         order: 50,
         render: (view) => {
-            if (!snap.peak) return null;
+            if (!snap.peak || !snap.activeDeepSeek) return null;
             return view.Memo("peak-session", memoVersion(), () => sessionBanner(texts()));
         },
     });
@@ -173,29 +381,45 @@ module.exports = plugin.defineWindow((ctx) => {
         at: "home.main",
         order: 100,
         render: (view) => {
-            if (!snap.peak) return null;
+            if (!snap.peak || !snap.activeDeepSeek) return null;
             return view.Memo("peak-home", memoVersion(), () => homeBanner(texts()));
         },
     });
 
-    // Compact status badge in the session header while peak is active.
+    // Compact status badge (and recalculated Go allowance cost) in the session header while peak is active.
     ctx.AddSlot({
         id: "session-header-badge",
         at: "session.header",
         order: 50,
-        render: (view) => {
-            if (!snap.peak) return null;
-            return view.Memo("peak-header", memoVersion(), () => {
+        render: (view, props) => {
+            if (!snap.peak || !snap.activeDeepSeek) return null;
+            const spend = props.sessionId ? spendBySession.get(props.sessionId) : null;
+            const isApi = !!snap.activeModel && snap.activeModel.providerId === pricing.API_PROVIDER_ID;
+            let costLine = "";
+            if (spend && spend.ready) {
+                if (isApi && spend.apiCount > 0) costLine = costText("apiCost", spend.apiCost);
+                else if (!isApi && spend.goCount > 0) costLine = costText("goCost", spend.goCost);
+            }
+            return view.Memo("peak-header", `${memoVersion()}:${costLine}`, () => {
                 const t = texts();
-                return ui.badge({
-                    key: "peak-header-badge",
-                    text: t.headerBadge,
-                    variant: "warning",
-                    highContrast: true,
-                    icon: "clock",
-                    help: t.headerHelp,
-                });
+                return headerStatus(t, costLine);
             });
+        },
+    });
+
+    // Recalculated cost of each DeepSeek on OpenCode Go assistant turn that ran during peak hours.
+    ctx.AddSlot({
+        id: "message-footer-cost",
+        at: "session.message.footer",
+        order: 50,
+        render: (view, props) => {
+            if (!props || !props.sessionId || !props.messageId) return null;
+            const info = footerCostFor(props);
+            if (!info) return null;
+            const tokensKey = `${props.inputTokens || 0}:${props.outputTokens || 0}:${props.reasoningTokens || 0}:${props.cacheReadTokens || 0}:${props.cacheWriteTokens || 0}`;
+            return view.Memo("peak-footer-cost", `${localeId()}:${tokensKey}:${info.cost}`, () =>
+                footerCost(info.text),
+            );
         },
     });
 
@@ -208,7 +432,7 @@ module.exports = plugin.defineWindow((ctx) => {
         run: statusToast,
     });
 
-    // Keep the countdown and the peak/off-peak boundary fresh.
+    // Keep the countdown, peak/off-peak boundary and active model fresh.
     task.spawn(async () => {
         while (!disposed) {
             await task.wait(1);
@@ -220,6 +444,18 @@ module.exports = plugin.defineWindow((ctx) => {
     try {
         I18n.Changed.Connect(() => {
             if (!disposed) refresh(true);
+        });
+    } catch (e) {}
+
+    try {
+        Sessions.RoutedChanged.Connect(() => {
+            if (!disposed) refresh(true);
+        });
+    } catch (e) {}
+
+    try {
+        Sessions.Changed.Connect(() => {
+            if (!disposed) refresh(false);
         });
     } catch (e) {}
 

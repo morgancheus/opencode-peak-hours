@@ -1,13 +1,13 @@
 {
   "badge": "Часы пик ×2",
   "title": "Тарификация DeepSeek ×2",
-  "subtitle": "DeepSeek V4.1 Flash / V4 Pro на OpenCode Go: ×2 до {{time}} {{zone}} · осталось {{remaining}}",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro на OpenCode Go и DeepSeek API: ×2 до {{time}} {{zone}} · осталось {{remaining}}",
   "schedule": "Окна: пн–пт {{windows}} {{zone}} ({{utc}} UTC), кроме праздников КНР.",
   "remainingLabel": "до конца пика",
   "headerBadge": "Пик ×2",
   "headerHelp": "Часы пик: тарификация ×2 до {{time}} {{zone}}",
   "statusTitlePeak": "Часы пик: тарификация ×2",
-  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro на OpenCode Go: ×2 до {{time}} {{zone}}, осталось {{remaining}}. Окна: пн–пт {{windows}} {{zone}} ({{utc}} UTC), кроме праздников КНР.",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro на OpenCode Go и DeepSeek API: ×2 до {{time}} {{zone}}, осталось {{remaining}}. Окна: пн–пт {{windows}} {{zone}} ({{utc}} UTC), кроме праздников КНР.",
   "statusTitleOff": "Сейчас не часы пик",
   "statusDescOff": "Тарификация обычная. Следующий пик: {{time}} {{zone}}. Окна: пн–пт {{windows}} {{zone}} ({{utc}} UTC), кроме праздников КНР.",
   "commandTitle": "Часы пик: статус тарификации",
@@ -16,5 +16,11 @@
   "durHm": "{{h}} ч {{m}} мин",
   "durH": "{{h}} ч",
   "durM": "{{m}} мин",
-  "durLt": "< 1 мин"
+  "durLt": "< 1 мин",
+  "goCost": "Лимит Go: {{cost}}",
+  "goCostPeak": "Лимит Go ×2: {{cost}}",
+  "statusTitleModelOff": "Сейчас часы пик",
+  "statusDescModelOff": "Активная модель — не DeepSeek на OpenCode Go или DeepSeek API: тариф ×2 не применяется.",
+  "apiCost": "DeepSeek API: {{cost}}",
+  "apiCostPeak": "DeepSeek API ×2: {{cost}}"
 }

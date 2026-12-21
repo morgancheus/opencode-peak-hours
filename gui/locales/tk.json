@@ -7,14 +7,20 @@
   "headerBadge": "Akok × 2",
   "headerHelp": "Iň ýokary sagat: {{time}} {{zone}} çenli 2 funt sterling",
   "statusTitlePeak": "Iň ýokary sagat: hasaplaşyk × 2",
-  "statusDescPeak": "“OpenCode Go” -da “DeepSeek V4.1 Flash / V4 Pro”: {{time}} {{zone}}, {{remaining}} gidýänçä × 2. Iň ýokary penjireler: Hytaýyň köpçülikleýin dynç alyşlaryndan başga, Duşenbe - Juma {{windows}} {{zone}} ({{utc}} UTC).",
+  "statusDescPeak": "“OpenCode Go / DeepSeek API” -da “DeepSeek V4.1 Flash / V4 Pro”: {{time}} {{zone}}, {{remaining}} gidýänçä × 2. Iň ýokary penjireler: Hytaýyň köpçülikleýin dynç alyşlaryndan başga, Duşenbe - Juma {{windows}} {{zone}} ({{utc}} UTC).",
   "statusTitleOff": "Iň ýokary sagat däl",
   "statusDescOff": "Yzygiderli hasaplaşyk. Indiki pik: {{time}} {{zone}}. Iň ýokary penjireler: Hytaýyň köpçülikleýin dynç alyşlaryndan başga, Duşenbe - Juma {{windows}} {{zone}} ({{utc}} UTC).",
   "commandTitle": "Iň ýokary sagat: töleg ýagdaýy",
-  "commandDesc": "“OpenCode Go” -da “DeepSeek × 2” töleginiň işjeňdigini görkeziň",
+  "commandDesc": "“OpenCode Go / DeepSeek API” -da “DeepSeek × 2” töleginiň işjeňdigini görkeziň",
   "commandGroup": "Iň ýokary sagat",
   "durHm": "{{h}} h {{m}} min",
   "durH": "{{h}} sag",
   "durM": "{{m}} min",
-  "durLt": "<1 min"
+  "durLt": "<1 min",
+  "goCost": "Go limit: {{cost}}",
+  "goCostPeak": "Go limit ×2: {{cost}}",
+  "statusTitleModelOff": "Peak hours are active",
+  "statusDescModelOff": "The active model is not DeepSeek on OpenCode Go / DeepSeek API — ×2 billing does not apply.",
+  "apiCost": "DeepSeek API: {{cost}}",
+  "apiCostPeak": "DeepSeek API ×2: {{cost}}"
 }

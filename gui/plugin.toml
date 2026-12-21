@@ -1,8 +1,8 @@
 #:schema plugin.schema.json
 id = "peak-hours"
-version = "1.0.0"
+version = "1.1.0"
 name = "Peak hours"
-description = "Peak-hours ×2 billing alert for DeepSeek V4.1 Flash / V4 Pro on OpenCode Go — in the session and on the home screen, in the app's language."
+description = "Peak-hours ×2 billing alert and peak cost recalculation for DeepSeek models on OpenCode Go and the official DeepSeek API — shown only while a DeepSeek model is active, in the session and on the home screen, in the app's language."
 contract = "1.22"
 entry = "init.js"
 capabilities = []

@@ -11,10 +11,16 @@
   "statusTitleOff": "Ikki hámarkstíð nú",
   "statusDescOff": "Vanlig rokning. Næsti toppur: {{time}} {{zone}}. Toppvindeygu: mán–frí {{windows}} {{zone}} ({{utc}} UTC), undantikið kinesiskar halgidagar.",
   "commandTitle": "Topptímar: rokningarstøða",
-  "commandDesc": "Vís um DeepSeek ×2 fakturering er virkin á OpenCode Go",
+  "commandDesc": "Vís um DeepSeek ×2 fakturering er virkin á OpenCode Go / DeepSeek API",
   "commandGroup": "Toptímar",
   "durHm": "{{h}} t {{m}} min",
   "durH": "{{h}} h",
   "durM": "{{m}} min",
-  "durLt": "< 1 min"
+  "durLt": "< 1 min",
+  "goCost": "Go limit: {{cost}}",
+  "goCostPeak": "Go limit ×2: {{cost}}",
+  "statusTitleModelOff": "Peak hours are active",
+  "statusDescModelOff": "The active model is not DeepSeek on OpenCode Go / DeepSeek API — ×2 billing does not apply.",
+  "apiCost": "DeepSeek API: {{cost}}",
+  "apiCostPeak": "DeepSeek API ×2: {{cost}}"
 }

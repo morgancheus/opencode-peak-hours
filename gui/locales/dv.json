@@ -16,5 +16,11 @@
   "durHm": "{{h}} ހ {{m}} މިނިޓް",
   "durH": "{{h}} ހ",
   "durM": "{{m}} މިނިޓް",
-  "durLt": "< 1 މިނިޓް"
+  "durLt": "< 1 މިނިޓް",
+  "goCost": "Go limit: {{cost}}",
+  "goCostPeak": "Go limit ×2: {{cost}}",
+  "statusTitleModelOff": "Peak hours are active",
+  "statusDescModelOff": "The active model is not DeepSeek on OpenCode Go / DeepSeek API — ×2 billing does not apply.",
+  "apiCost": "DeepSeek API: {{cost}}",
+  "apiCostPeak": "DeepSeek API ×2: {{cost}}"
 }

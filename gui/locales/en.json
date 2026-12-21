@@ -1,13 +1,13 @@
 {
   "badge": "Peak hours ×2",
   "title": "DeepSeek: ×2 billing",
-  "subtitle": "DeepSeek V4.1 Flash / V4 Pro on OpenCode Go: ×2 until {{time}} {{zone}} · {{remaining}} left",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro on OpenCode Go and DeepSeek API: ×2 until {{time}} {{zone}} · {{remaining}} left",
   "schedule": "Peak windows: Mon–Fri {{windows}} {{zone}} ({{utc}} UTC), except Chinese public holidays.",
   "remainingLabel": "until end of peak",
   "headerBadge": "Peak ×2",
   "headerHelp": "Peak hours: ×2 billing until {{time}} {{zone}}",
   "statusTitlePeak": "Peak hours: billing ×2",
-  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro on OpenCode Go: ×2 until {{time}} {{zone}}, {{remaining}} left. Peak windows: Mon–Fri {{windows}} {{zone}} ({{utc}} UTC), except Chinese public holidays.",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro on OpenCode Go and DeepSeek API: ×2 until {{time}} {{zone}}, {{remaining}} left. Peak windows: Mon–Fri {{windows}} {{zone}} ({{utc}} UTC), except Chinese public holidays.",
   "statusTitleOff": "Not peak hours now",
   "statusDescOff": "Regular billing. Next peak: {{time}} {{zone}}. Peak windows: Mon–Fri {{windows}} {{zone}} ({{utc}} UTC), except Chinese public holidays.",
   "commandTitle": "Peak hours: billing status",
@@ -16,5 +16,11 @@
   "durHm": "{{h}} h {{m}} min",
   "durH": "{{h}} h",
   "durM": "{{m}} min",
-  "durLt": "< 1 min"
+  "durLt": "< 1 min",
+  "goCost": "Go limit: {{cost}}",
+  "goCostPeak": "Go limit ×2: {{cost}}",
+  "statusTitleModelOff": "Peak hours are active",
+  "statusDescModelOff": "The active model is not DeepSeek on OpenCode Go or DeepSeek API — ×2 billing does not apply.",
+  "apiCost": "DeepSeek API: {{cost}}",
+  "apiCostPeak": "DeepSeek API ×2: {{cost}}"
 }

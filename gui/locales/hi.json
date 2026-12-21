@@ -11,10 +11,16 @@
   "statusTitleOff": "अभी पीक आवर्स नहीं हैं",
   "statusDescOff": "नियमित बिलिंग. अगला शिखर: {{time}} {{zone}}। पीक विंडो: सोम-शुक्र {{windows}} {{zone}} ({{utc}} UTC), चीनी सार्वजनिक छुट्टियों को छोड़कर।",
   "commandTitle": "व्यस्त समय: बिलिंग स्थिति",
-  "commandDesc": "दिखाएँ कि क्या DeepSeek ×2 बिलिंग OpenCode Go पर सक्रिय है",
+  "commandDesc": "दिखाएँ कि क्या DeepSeek ×2 बिलिंग OpenCode Go / DeepSeek API पर सक्रिय है",
   "commandGroup": "अधिकतम घंटे",
   "durHm": "{{h}} घंटा {{m}} मिनट",
   "durH": "{{h}} ज",
   "durM": "{{m}} मि",
-  "durLt": "<1 मिनट"
+  "durLt": "<1 मिनट",
+  "goCost": "Go limit: {{cost}}",
+  "goCostPeak": "Go limit ×2: {{cost}}",
+  "statusTitleModelOff": "Peak hours are active",
+  "statusDescModelOff": "The active model is not DeepSeek on OpenCode Go / DeepSeek API — ×2 billing does not apply.",
+  "apiCost": "DeepSeek API: {{cost}}",
+  "apiCostPeak": "DeepSeek API ×2: {{cost}}"
 }

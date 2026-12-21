@@ -78,6 +78,52 @@ function banner(props) {
     );
 }
 
+function headerStatus(text, costLine) {
+    const children = [
+        ui.badge({
+            key: "peak-header-badge",
+            text: text.headerBadge,
+            variant: "warning",
+            highContrast: true,
+            icon: "clock",
+            help: text.headerHelp,
+        }),
+    ];
+    if (costLine) {
+        children.push(
+            ui.text(costLine, {
+                key: "peak-header-cost",
+                size: 11,
+                color: "status-warning",
+                mono: true,
+                tabular: true,
+                noWrap: true,
+            }),
+        );
+    }
+    return ui.row({ key: "peak-header-row", align: "center", gap: 6 }, children);
+}
+
+function footerCost(text) {
+    return ui.row({ key: "peak-footer-row", align: "center", gap: 6, py: 2 }, [
+        ui.badge({
+            key: "peak-footer-badge",
+            text: "×2",
+            variant: "warning",
+            highContrast: true,
+            mono: true,
+        }),
+        ui.text(text, {
+            key: "peak-footer-text",
+            size: 11,
+            color: "status-warning",
+            mono: true,
+            tabular: true,
+            noWrap: true,
+        }),
+    ]);
+}
+
 function sessionBanner(text) {
     return ui.box({ key: "peak-session-wrap", w: "full", pb: 8 }, [banner({ text, home: false })]);
 }
@@ -89,4 +135,4 @@ function homeBanner(text) {
     );
 }
 
-module.exports = { banner, sessionBanner, homeBanner };
+module.exports = { banner, sessionBanner, homeBanner, headerStatus, footerCost };

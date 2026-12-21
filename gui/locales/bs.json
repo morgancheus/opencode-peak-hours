@@ -1,0 +1,20 @@
+{
+  "badge": "Peak sati ×2",
+  "title": "DeepSeek naplata je ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro na OpenCode Go: ×2 dok ne ostane {{time}} {{zone}} · {{remaining}}",
+  "schedule": "Vremenski periodi: pon–pet {{windows}} {{zone}} ({{utc}} UTC), osim kineskih državnih praznika.",
+  "remainingLabel": "do kraja vrhunca",
+  "headerBadge": "Peak ×2",
+  "headerHelp": "Radno vrijeme: ×2 naplata do {{time}} {{zone}}",
+  "statusTitlePeak": "Peak sati: naplata ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro na OpenCode Go: ×2 dok ne ostane {{time}} {{zone}}, {{remaining}}. Vremenski periodi: pon–pet {{windows}} {{zone}} ({{utc}} UTC), osim kineskih državnih praznika.",
+  "statusTitleOff": "Sada nisu vršni sati",
+  "statusDescOff": "Redovni obračun. Sljedeći vrh: {{time}} {{zone}}. Vremenski periodi: pon–pet {{windows}} {{zone}} ({{utc}} UTC), osim kineskih državnih praznika.",
+  "commandTitle": "Peak sati: status naplate",
+  "commandDesc": "Pokažite da li je naplata DeepSeek ×2 aktivna na OpenCode Go",
+  "commandGroup": "Peak sati",
+  "durHm": "{{h}} h {{m}} min",
+  "durH": "{{h}} h",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

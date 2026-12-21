@@ -1,0 +1,20 @@
+{
+  "badge": "שעות שיא ×2",
+  "title": "חיוב DeepSeek ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro ב-OpenCode Go: ×2 עד {{time}} {{zone}} · נותרו {{remaining}}",
+  "schedule": "שעות שיא: ב׳–ו׳ {{windows}} {{zone}} ({{utc}} UTC), למעט חגים סיניים.",
+  "remainingLabel": "עד סוף השיא",
+  "headerBadge": "שיא ×2",
+  "headerHelp": "שעות שיא: חיוב ×2 עד {{time}} {{zone}}",
+  "statusTitlePeak": "שעות שיא: חיוב ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro ב-OpenCode Go: ×2 עד {{time}} {{zone}}, נותרו {{remaining}}. שעות שיא: ב׳–ו׳ {{windows}} {{zone}} ({{utc}} UTC), למעט חגים סיניים.",
+  "statusTitleOff": "כרגע לא שעות שיא",
+  "statusDescOff": "חיוב רגיל. השיא הבא: {{time}} {{zone}}. שעות שיא: ב׳–ו׳ {{windows}} {{zone}} ({{utc}} UTC), למעט חגים סיניים.",
+  "commandTitle": "שעות שיא: מצב חיוב",
+  "commandDesc": "הצג אם חיוב DeepSeek ×2 פעיל ב-OpenCode Go",
+  "commandGroup": "שעות שיא",
+  "durHm": "{{h}} ש׳ {{m}} דק׳",
+  "durH": "{{h}} ש׳",
+  "durM": "{{m}} דק׳",
+  "durLt": "< 1 דק׳"
+}

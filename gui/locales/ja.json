@@ -1,0 +1,20 @@
+{
+  "badge": "ピーク時間 ×2",
+  "title": "DeepSeek 料金 ×2",
+  "subtitle": "OpenCode Go の DeepSeek V4.1 Flash / V4 Pro は {{time}} {{zone}} まで ×2（残り {{remaining}}）",
+  "schedule": "ピーク帯：月〜金 {{windows}} {{zone}}（{{utc}} UTC）、中国の祝日を除く。",
+  "remainingLabel": "ピーク終了まで",
+  "headerBadge": "ピーク ×2",
+  "headerHelp": "ピーク時間：{{time}} {{zone}} まで ×2 料金",
+  "statusTitlePeak": "ピーク時間：料金 ×2",
+  "statusDescPeak": "OpenCode Go の DeepSeek V4.1 Flash / V4 Pro は {{time}} {{zone}} まで ×2（残り {{remaining}}）。ピーク帯：月〜金 {{windows}} {{zone}}（{{utc}} UTC）、中国の祝日を除く。",
+  "statusTitleOff": "現在はピーク時間ではありません",
+  "statusDescOff": "通常料金です。次のピーク：{{time}} {{zone}}。ピーク帯：月〜金 {{windows}} {{zone}}（{{utc}} UTC）、中国の祝日を除く。",
+  "commandTitle": "ピーク時間：料金状態",
+  "commandDesc": "OpenCode Go で DeepSeek の ×2 料金が有効か確認",
+  "commandGroup": "ピーク時間",
+  "durHm": "{{h}} 時間 {{m}} 分",
+  "durH": "{{h}} 時間",
+  "durM": "{{m}} 分",
+  "durLt": "< 1 分"
+}

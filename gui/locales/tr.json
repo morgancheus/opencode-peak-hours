@@ -1,0 +1,20 @@
+{
+  "badge": "Yoğun saat ×2",
+  "title": "DeepSeek faturalama ×2",
+  "subtitle": "OpenCode Go'da DeepSeek V4.1 Flash / V4 Pro: {{time}} {{zone}} saatine kadar ×2 · kalan {{remaining}}",
+  "schedule": "Yoğun saatler: Pzt–Cum {{windows}} {{zone}} ({{utc}} UTC), Çin resmi tatilleri hariç.",
+  "remainingLabel": "yoğun saat bitene kadar",
+  "headerBadge": "Yoğun ×2",
+  "headerHelp": "Yoğun saat: {{time}} {{zone}} saatine kadar ×2 faturalama",
+  "statusTitlePeak": "Yoğun saat: faturalama ×2",
+  "statusDescPeak": "OpenCode Go'da DeepSeek V4.1 Flash / V4 Pro: {{time}} {{zone}} saatine kadar ×2, kalan {{remaining}}. Yoğun saatler: Pzt–Cum {{windows}} {{zone}} ({{utc}} UTC), Çin resmi tatilleri hariç.",
+  "statusTitleOff": "Şu an yoğun saat değil",
+  "statusDescOff": "Normal faturalama. Sonraki yoğun saat: {{time}} {{zone}}. Yoğun saatler: Pzt–Cum {{windows}} {{zone}} ({{utc}} UTC), Çin resmi tatilleri hariç.",
+  "commandTitle": "Yoğun saat: faturalama durumu",
+  "commandDesc": "OpenCode Go'da DeepSeek ×2 faturalamanın etkin olup olmadığını göster",
+  "commandGroup": "Yoğun saat",
+  "durHm": "{{h}} sa {{m}} dk",
+  "durH": "{{h}} sa",
+  "durM": "{{m}} dk",
+  "durLt": "< 1 dk"
+}

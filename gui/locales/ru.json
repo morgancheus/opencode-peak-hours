@@ -1,0 +1,20 @@
+{
+  "badge": "Часы пик ×2",
+  "title": "Тарификация DeepSeek ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro на OpenCode Go: ×2 до {{time}} {{zone}} · осталось {{remaining}}",
+  "schedule": "Окна: пн–пт {{windows}} {{zone}} ({{utc}} UTC), кроме праздников КНР.",
+  "remainingLabel": "до конца пика",
+  "headerBadge": "Пик ×2",
+  "headerHelp": "Часы пик: тарификация ×2 до {{time}} {{zone}}",
+  "statusTitlePeak": "Часы пик: тарификация ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro на OpenCode Go: ×2 до {{time}} {{zone}}, осталось {{remaining}}. Окна: пн–пт {{windows}} {{zone}} ({{utc}} UTC), кроме праздников КНР.",
+  "statusTitleOff": "Сейчас не часы пик",
+  "statusDescOff": "Тарификация обычная. Следующий пик: {{time}} {{zone}}. Окна: пн–пт {{windows}} {{zone}} ({{utc}} UTC), кроме праздников КНР.",
+  "commandTitle": "Часы пик: статус тарификации",
+  "commandDesc": "Показать, действует ли сейчас двойной тариф DeepSeek на OpenCode Go",
+  "commandGroup": "Часы пик",
+  "durHm": "{{h}} ч {{m}} мин",
+  "durH": "{{h}} ч",
+  "durM": "{{m}} мин",
+  "durLt": "< 1 мин"
+}

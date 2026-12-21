@@ -1,0 +1,45 @@
+{
+  "name": "opencode-peak-hours",
+  "version": "1.0.0",
+  "description": "OpenCode Desktop GUI plugin: peak-hours ×2 billing alert for DeepSeek V4.1 Flash / V4 Pro on OpenCode Go",
+  "type": "commonjs",
+  "license": "MIT",
+  "author": "Bogdan Morgunov",
+  "files": [
+    "gui",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node scripts/check.js"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-desktop",
+    "psychoscript",
+    "gui-plugin",
+    "deepseek",
+    "opencode-go",
+    "peak-hours",
+    "pricing"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/morgancheus/opencode-peak-hours.git"
+  },
+  "homepage": "https://github.com/morgancheus/opencode-peak-hours#readme",
+  "bugs": {
+    "url": "https://github.com/morgancheus/opencode-peak-hours/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "opencode": ">=2.6.4"
+  }
+}

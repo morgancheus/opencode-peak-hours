@@ -1,0 +1,20 @@
+{
+  "badge": "Spitzenzeiten ×2",
+  "title": "DeepSeek: Abrechnung ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro auf OpenCode Go: ×2 bis {{time}} {{zone}} · noch {{remaining}}",
+  "schedule": "Spitzenzeiten: Mo–Fr {{windows}} {{zone}} ({{utc}} UTC), außer chinesische Feiertage.",
+  "remainingLabel": "bis Ende der Spitzenzeit",
+  "headerBadge": "Spitze ×2",
+  "headerHelp": "Spitzenzeiten: Abrechnung ×2 bis {{time}} {{zone}}",
+  "statusTitlePeak": "Spitzenzeiten: Abrechnung ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro auf OpenCode Go: ×2 bis {{time}} {{zone}}, noch {{remaining}}. Spitzenzeiten: Mo–Fr {{windows}} {{zone}} ({{utc}} UTC), außer chinesische Feiertage.",
+  "statusTitleOff": "Keine Spitzenzeiten",
+  "statusDescOff": "Normale Abrechnung. Nächste Spitzenzeit: {{time}} {{zone}}. Spitzenzeiten: Mo–Fr {{windows}} {{zone}} ({{utc}} UTC), außer chinesische Feiertage.",
+  "commandTitle": "Spitzenzeiten: Abrechnungsstatus",
+  "commandDesc": "Prüfen, ob die ×2-Abrechnung für DeepSeek auf OpenCode Go aktiv ist",
+  "commandGroup": "Spitzenzeiten",
+  "durHm": "{{h}} Std. {{m}} Min.",
+  "durH": "{{h}} Std.",
+  "durM": "{{m}} Min.",
+  "durLt": "< 1 Min."
+}

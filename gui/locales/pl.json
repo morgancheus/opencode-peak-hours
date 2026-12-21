@@ -1,0 +1,20 @@
+{
+  "badge": "Godziny szczytu ×2",
+  "title": "DeepSeek: rozliczenie ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro na OpenCode Go: ×2 do {{time}} {{zone}} · zostało {{remaining}}",
+  "schedule": "Okna szczytu: pon.–pt. {{windows}} {{zone}} ({{utc}} UTC), oprócz chińskich świąt państwowych.",
+  "remainingLabel": "do końca szczytu",
+  "headerBadge": "Szczyt ×2",
+  "headerHelp": "Godziny szczytu: rozliczenie ×2 do {{time}} {{zone}}",
+  "statusTitlePeak": "Godziny szczytu: rozliczenie ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro na OpenCode Go: ×2 do {{time}} {{zone}}, zostało {{remaining}}. Okna szczytu: pon.–pt. {{windows}} {{zone}} ({{utc}} UTC), oprócz chińskich świąt państwowych.",
+  "statusTitleOff": "Teraz nie ma godzin szczytu",
+  "statusDescOff": "Zwykłe rozliczenie. Następny szczyt: {{time}} {{zone}}. Okna szczytu: pon.–pt. {{windows}} {{zone}} ({{utc}} UTC), oprócz chińskich świąt państwowych.",
+  "commandTitle": "Godziny szczytu: status rozliczenia",
+  "commandDesc": "Sprawdź, czy podwójne rozliczenie DeepSeek jest aktywne na OpenCode Go",
+  "commandGroup": "Godziny szczytu",
+  "durHm": "{{h}} godz. {{m}} min",
+  "durH": "{{h}} godz.",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

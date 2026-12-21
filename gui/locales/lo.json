@@ -1,0 +1,20 @@
+{
+  "badge": "ຊົ່ວໂມງສູງສຸດ ×2",
+  "title": "ການເອີ້ນເກັບເງິນ DeepSeek ແມ່ນ ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro ໃນ OpenCode Go: ×2 ຈົນກ່ວາ {{time}} {{zone}} · {{remaining}} ຊ້າຍ",
+  "schedule": "ປ່ອງຢ້ຽມສູງສຸດ: ວັນຈັນເຖິງວັນສຸກ {{windows}} {{zone}} ({{utc}} UTC), ຍົກເວັ້ນວັນພັກລັດຖະການຂອງຈີນ.",
+  "remainingLabel": "ຈົນກ່ວາໃນຕອນທ້າຍຂອງຈຸດສູງສຸດ",
+  "headerBadge": "ສູງສຸດ×2",
+  "headerHelp": "ຊົ່ວໂມງສູງສຸດ: ×2 ໃບບິນຈົນຮອດ {{time}} {{zone}}",
+  "statusTitlePeak": "ຊົ່ວໂມງສູງສຸດ: ໃບບິນ ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro ໃນ OpenCode Go: ×2 ຈົນກ່ວາ {{time}} {{zone}}, {{remaining}} ຊ້າຍ. ປ່ອງຢ້ຽມສູງສຸດ: ວັນຈັນເຖິງວັນສຸກ {{windows}} {{zone}} ({{utc}} UTC), ຍົກເວັ້ນວັນພັກລັດຖະການຂອງຈີນ.",
+  "statusTitleOff": "ບໍ່ແມ່ນຊົ່ວໂມງສູງສຸດໃນຕອນນີ້",
+  "statusDescOff": "ໃບບິນປົກກະຕິ. ສູງສຸດຕໍ່ໄປ: {{time}} {{zone}}. ປ່ອງຢ້ຽມສູງສຸດ: ວັນຈັນເຖິງວັນສຸກ {{windows}} {{zone}} ({{utc}} UTC), ຍົກເວັ້ນວັນພັກລັດຖະການຂອງຈີນ.",
+  "commandTitle": "ຊົ່ວໂມງສູງສຸດ: ສະຖານະໃບບິນ",
+  "commandDesc": "ສະແດງໃຫ້ເຫັນວ່າການເອີ້ນເກັບເງິນ DeepSeek ×2 ມີການເຄື່ອນໄຫວຢູ່ໃນ OpenCode Go",
+  "commandGroup": "ຊົ່ວໂມງສູງສຸດ",
+  "durHm": "{{h}} h {{m}} ນທ",
+  "durH": "{{h}} ຊ",
+  "durM": "{{m}} ນທ",
+  "durLt": "< 1 ນທ"
+}

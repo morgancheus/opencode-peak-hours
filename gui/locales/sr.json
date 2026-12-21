@@ -1,0 +1,20 @@
+{
+  "badge": "Пик сати ×2",
+  "title": "DeepSeek наплата ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro на OpenCode Go: ×2 до {{time}} {{zone}} · остало {{remaining}}",
+  "schedule": "Пик прозори: пон–пет {{windows}} {{zone}} ({{utc}} UTC), осим кинеских државних празника.",
+  "remainingLabel": "до краја пика",
+  "headerBadge": "Пик ×2",
+  "headerHelp": "Пик сати: наплата ×2 до {{time}} {{zone}}",
+  "statusTitlePeak": "Пик сати: наплата ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro на OpenCode Go: ×2 до {{time}} {{zone}}, остало {{remaining}}. Пик прозори: пон–пет {{windows}} {{zone}} ({{utc}} UTC), осим кинеских државних празника.",
+  "statusTitleOff": "Тренутно није пик",
+  "statusDescOff": "Редовна наплата. Следећи пик: {{time}} {{zone}}. Пик прозори: пон–пет {{windows}} {{zone}} ({{utc}} UTC), осим кинеских државних празника.",
+  "commandTitle": "Пик сати: статус наплате",
+  "commandDesc": "Прикажи да ли је дупла наплата DeepSeek активна на OpenCode Go",
+  "commandGroup": "Пик сати",
+  "durHm": "{{h}} ч {{m}} мин",
+  "durH": "{{h}} ч",
+  "durM": "{{m}} мин",
+  "durLt": "< 1 мин"
+}

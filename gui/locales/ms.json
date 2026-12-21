@@ -1,0 +1,20 @@
+{
+  "badge": "Waktu puncak ×2",
+  "title": "Pengebilan DeepSeek ialah ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro pada OpenCode Go: ×2 sehingga {{time}} {{zone}} · {{remaining}} tinggal",
+  "schedule": "Tingkap puncak: Isnin–Jumaat {{windows}} {{zone}} ({{utc}} UTC), kecuali cuti umum Cina.",
+  "remainingLabel": "sehingga akhir puncak",
+  "headerBadge": "Puncak ×2",
+  "headerHelp": "Waktu puncak: ×2 pengebilan sehingga {{time}} {{zone}}",
+  "statusTitlePeak": "Waktu puncak: pengebilan ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro pada OpenCode Go: ×2 sehingga {{time}} {{zone}}, {{remaining}} kiri. Tingkap puncak: Isnin–Jumaat {{windows}} {{zone}} ({{utc}} UTC), kecuali cuti umum Cina.",
+  "statusTitleOff": "Bukan waktu puncak sekarang",
+  "statusDescOff": "Pengebilan biasa. Puncak seterusnya: {{time}} {{zone}}. Tingkap puncak: Isnin–Jumaat {{windows}} {{zone}} ({{utc}} UTC), kecuali cuti umum Cina.",
+  "commandTitle": "Waktu puncak: status pengebilan",
+  "commandDesc": "Tunjukkan sama ada pengebilan DeepSeek ×2 aktif pada OpenCode Go",
+  "commandGroup": "Waktu puncak",
+  "durHm": "{{h}} j {{m}} min",
+  "durH": "{{h}} h",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

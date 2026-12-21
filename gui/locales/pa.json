@@ -1,0 +1,20 @@
+{
+  "badge": "ਪੀਕ ਘੰਟੇ ×2",
+  "title": "DeepSeek ਬਿਲਿੰਗ ×2 ਹੈ",
+  "subtitle": "OpenCode Go 'ਤੇ DeepSeek V4.1 Flash / V4 Pro: ×2 ਤੱਕ {{time}} {{zone}} · {{remaining}} ਬਾਕੀ",
+  "schedule": "ਪੀਕ ਵਿੰਡੋਜ਼: ਸੋਮ–ਸ਼ੁੱਕਰ {{windows}} {{zone}} ({{utc}} UTC), ਚੀਨੀ ਜਨਤਕ ਛੁੱਟੀਆਂ ਨੂੰ ਛੱਡ ਕੇ।",
+  "remainingLabel": "ਸਿਖਰ ਦੇ ਅੰਤ ਤੱਕ",
+  "headerBadge": "ਸਿਖਰ ×2",
+  "headerHelp": "ਪੀਕ ਘੰਟੇ: ×2 ਬਿਲਿੰਗ {{time}} {{zone}} ਤੱਕ",
+  "statusTitlePeak": "ਪੀਕ ਘੰਟੇ: ਬਿਲਿੰਗ ×2",
+  "statusDescPeak": "OpenCode Go 'ਤੇ DeepSeek V4.1 Flash / V4 Pro: ×2 ਤੱਕ {{time}} {{zone}}, {{remaining}} ਬਾਕੀ। ਪੀਕ ਵਿੰਡੋਜ਼: ਸੋਮ–ਸ਼ੁੱਕਰ {{windows}} {{zone}} ({{utc}} UTC), ਚੀਨੀ ਜਨਤਕ ਛੁੱਟੀਆਂ ਨੂੰ ਛੱਡ ਕੇ।",
+  "statusTitleOff": "ਹੁਣ ਪੀਕ ਘੰਟੇ ਨਹੀਂ ਹਨ",
+  "statusDescOff": "ਨਿਯਮਤ ਬਿਲਿੰਗ। ਅਗਲੀ ਸਿਖਰ: {{time}} {{zone}}। ਪੀਕ ਵਿੰਡੋਜ਼: ਸੋਮ–ਸ਼ੁੱਕਰ {{windows}} {{zone}} ({{utc}} UTC), ਚੀਨੀ ਜਨਤਕ ਛੁੱਟੀਆਂ ਨੂੰ ਛੱਡ ਕੇ।",
+  "commandTitle": "ਪੀਕ ਘੰਟੇ: ਬਿਲਿੰਗ ਸਥਿਤੀ",
+  "commandDesc": "ਦਿਖਾਓ ਕਿ ਕੀ OpenCode Go 'ਤੇ DeepSeek ×2 ਬਿਲਿੰਗ ਕਿਰਿਆਸ਼ੀਲ ਹੈ",
+  "commandGroup": "ਪੀਕ ਘੰਟੇ",
+  "durHm": "{{h}} ਘੰਟੇ {{m}} ਮਿੰਟ",
+  "durH": "{{h}} h",
+  "durM": "{{m}} ਮਿੰਟ",
+  "durLt": "< 1 ਮਿੰਟ"
+}

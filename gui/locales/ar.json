@@ -1,0 +1,20 @@
+{
+  "badge": "ساعات الذروة ×2",
+  "title": "فواتير DeepSeek ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro على OpenCode Go: ×2 حتى {{time}} {{zone}} · المتبقي {{remaining}}",
+  "schedule": "ساعات الذروة: الإثنين–الجمعة {{windows}} {{zone}} ({{utc}} UTC)، باستثناء العطلات الصينية الرسمية.",
+  "remainingLabel": "حتى نهاية الذروة",
+  "headerBadge": "ذروة ×2",
+  "headerHelp": "ساعات الذروة: فواتير ×2 حتى {{time}} {{zone}}",
+  "statusTitlePeak": "ساعات الذروة: فواتير ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro على OpenCode Go: ×2 حتى {{time}} {{zone}}، المتبقي {{remaining}}. ساعات الذروة: الإثنين–الجمعة {{windows}} {{zone}} ({{utc}} UTC)، باستثناء العطلات الصينية الرسمية.",
+  "statusTitleOff": "ليست ساعات ذروة الآن",
+  "statusDescOff": "الفواتير عادية. الذروة التالية: {{time}} {{zone}}. ساعات الذروة: الإثنين–الجمعة {{windows}} {{zone}} ({{utc}} UTC)، باستثناء العطلات الصينية الرسمية.",
+  "commandTitle": "ساعات الذروة: حالة الفواتير",
+  "commandDesc": "اعرض ما إذا كانت فواتير DeepSeek ×2 نشطة على OpenCode Go",
+  "commandGroup": "ساعات الذروة",
+  "durHm": "{{h}} س {{m}} د",
+  "durH": "{{h}} س",
+  "durM": "{{m}} د",
+  "durLt": "< 1 د"
+}

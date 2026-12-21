@@ -1,0 +1,20 @@
+{
+  "badge": "Врвни часови ×2",
+  "title": "Наплатата на DeepSeek е ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro на OpenCode Go: ×2 до {{time}} {{zone}} · {{remaining}} преостанати",
+  "schedule": "Врвни прозорци: од понеделник до петок {{windows}} {{zone}} ({{utc}} UTC), освен кинески државни празници.",
+  "remainingLabel": "до крајот на врвот",
+  "headerBadge": "Врв ×2",
+  "headerHelp": "Врвни часови: ×2 наплата до {{time}} {{zone}}",
+  "statusTitlePeak": "Врвни часови: наплата × 2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro на OpenCode Go: ×2 до {{time}} {{zone}}, {{remaining}} преостанати. Врвни прозорци: од понеделник до петок {{windows}} {{zone}} ({{utc}} UTC), освен кинески државни празници.",
+  "statusTitleOff": "Сега не е врвно време",
+  "statusDescOff": "Редовна наплата. Следен врв: {{time}} {{zone}}. Врвни прозорци: од понеделник до петок {{windows}} {{zone}} ({{utc}} UTC), освен кинески државни празници.",
+  "commandTitle": "Врвни часови: статус на наплата",
+  "commandDesc": "Покажете дали наплатата на DeepSeek ×2 е активна на OpenCode Go",
+  "commandGroup": "Врвни часови",
+  "durHm": "{{h}} ч {{m}} мин",
+  "durH": "{{h}} ч",
+  "durM": "{{m}} мин",
+  "durLt": "< 1 мин"
+}

@@ -1,0 +1,20 @@
+{
+  "badge": "পিক ঘন্টা × 2",
+  "title": "DeepSeek বিলিং হল ×2",
+  "subtitle": "OpenCode Go-তে DeepSeek V4.1 Flash / V4 Pro: ×2 পর্যন্ত {{time}} {{zone}} · {{remaining}} বাকি",
+  "schedule": "পিক উইন্ডো: সোম-শুক্র {{windows}} {{zone}} ({{utc}} UTC), চীনা সরকারি ছুটির দিনগুলি ছাড়া।",
+  "remainingLabel": "শিখর শেষ পর্যন্ত",
+  "headerBadge": "পিক ×2",
+  "headerHelp": "পিক ঘন্টা: ×2 বিলিং {{time}} {{zone}} পর্যন্ত",
+  "statusTitlePeak": "পিক ঘন্টা: বিলিং ×2",
+  "statusDescPeak": "OpenCode Go-তে DeepSeek V4.1 Flash / V4 Pro: ×2 পর্যন্ত {{time}} {{zone}}, {{remaining}} বাকি। পিক উইন্ডো: সোম-শুক্র {{windows}} {{zone}} ({{utc}} UTC), চীনা সরকারি ছুটির দিনগুলি ছাড়া।",
+  "statusTitleOff": "এখন পিক আওয়ার নয়",
+  "statusDescOff": "নিয়মিত বিলিং। পরবর্তী শিখর: {{time}} {{zone}}। পিক উইন্ডো: সোম-শুক্র {{windows}} {{zone}} ({{utc}} UTC), চীনা সরকারি ছুটির দিনগুলি ছাড়া।",
+  "commandTitle": "পিক ঘন্টা: বিলিং স্ট্যাটাস",
+  "commandDesc": "OpenCode Go-তে DeepSeek ×2 বিলিং সক্রিয় কিনা তা দেখান",
+  "commandGroup": "পিক ঘন্টা",
+  "durHm": "{{h}} ঘণ্টা {{m}} মিনিট",
+  "durH": "{{h}} জ",
+  "durM": "{{m}} মিনিট",
+  "durLt": "< 1 মিনিট"
+}

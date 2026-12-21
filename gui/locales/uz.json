@@ -1,0 +1,20 @@
+{
+  "badge": "Eng yuqori soatlar × 2",
+  "title": "DeepSeek hisob-kitobi ×2",
+  "subtitle": "OpenCode Go'da DeepSeek V4.1 Flash / V4 Pro: {{time}} {{zone}} gacha ×2 · {{remaining}} qoldi",
+  "schedule": "Eng yuqori oynalar: dushanba-juma {{windows}} {{zone}} ({{utc}} UTC), Xitoy davlat bayramlaridan tashqari.",
+  "remainingLabel": "cho'qqisining oxirigacha",
+  "headerBadge": "Tepalik × 2",
+  "headerHelp": "Eng yuqori soatlar: {{time}} {{zone}} gacha ×2 toʻlov",
+  "statusTitlePeak": "Eng yuqori soatlar: hisob-kitob ×2",
+  "statusDescPeak": "OpenCode Go'da DeepSeek V4.1 Flash / V4 Pro: {{time}} {{zone}}, {{remaining}} gacha ×2. Eng yuqori oynalar: dushanba-juma {{windows}} {{zone}} ({{utc}} UTC), Xitoy davlat bayramlaridan tashqari.",
+  "statusTitleOff": "Hozir eng yuqori soatlar emas",
+  "statusDescOff": "Muntazam hisob-kitob. Keyingi choʻqqi: {{time}} {{zone}}. Eng yuqori oynalar: dushanba-juma {{windows}} {{zone}} ({{utc}} UTC), Xitoy davlat bayramlaridan tashqari.",
+  "commandTitle": "Eng yuqori soatlar: hisob-kitob holati",
+  "commandDesc": "OpenCode Go-da DeepSeek ×2 to'lovi faol yoki yo'qligini ko'rsating",
+  "commandGroup": "Eng yuqori soatlar",
+  "durHm": "{{h}} soat {{m}} min",
+  "durH": "{{h}} soat",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

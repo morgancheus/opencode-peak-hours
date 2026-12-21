@@ -1,0 +1,20 @@
+{
+  "badge": "Horas pico ×2",
+  "title": "DeepSeek: facturación ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro en OpenCode Go: ×2 hasta {{time}} {{zone}} · quedan {{remaining}}",
+  "schedule": "Horas pico: lun–vie {{windows}} {{zone}} ({{utc}} UTC), salvo festivos chinos.",
+  "remainingLabel": "hasta el final del pico",
+  "headerBadge": "Pico ×2",
+  "headerHelp": "Horas pico: facturación ×2 hasta {{time}} {{zone}}",
+  "statusTitlePeak": "Horas pico: facturación ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro en OpenCode Go: ×2 hasta {{time}} {{zone}}, quedan {{remaining}}. Horas pico: lun–vie {{windows}} {{zone}} ({{utc}} UTC), salvo festivos chinos.",
+  "statusTitleOff": "Ahora no hay horas pico",
+  "statusDescOff": "Facturación normal. Próximo pico: {{time}} {{zone}}. Horas pico: lun–vie {{windows}} {{zone}} ({{utc}} UTC), salvo festivos chinos.",
+  "commandTitle": "Horas pico: estado de facturación",
+  "commandDesc": "Comprobar si la facturación ×2 de DeepSeek está activa en OpenCode Go",
+  "commandGroup": "Horas pico",
+  "durHm": "{{h}} h {{m}} min",
+  "durH": "{{h}} h",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

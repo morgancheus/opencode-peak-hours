@@ -1,0 +1,20 @@
+{
+  "badge": "Spidstimer ×2",
+  "title": "DeepSeek-fakturering er ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro på OpenCode Go: ×2 indtil {{time}} {{zone}} · {{remaining}} tilbage",
+  "schedule": "Højeste vinduer: man-fre {{windows}} {{zone}} ({{utc}} UTC), undtagen kinesiske helligdage.",
+  "remainingLabel": "indtil slutningen af toppen",
+  "headerBadge": "Top × 2",
+  "headerHelp": "Myldretider: ×2 fakturering indtil {{time}} {{zone}}",
+  "statusTitlePeak": "Myldretider: fakturering ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro på OpenCode Go: ×2 indtil {{time}} {{zone}}, {{remaining}} tilbage. Højeste vinduer: man-fre {{windows}} {{zone}} ({{utc}} UTC), undtagen kinesiske helligdage.",
+  "statusTitleOff": "Ikke spidsbelastning nu",
+  "statusDescOff": "Regelmæssig fakturering. Næste højdepunkt: {{time}} {{zone}}. Højeste vinduer: man-fre {{windows}} {{zone}} ({{utc}} UTC), undtagen kinesiske helligdage.",
+  "commandTitle": "Myldretider: faktureringsstatus",
+  "commandDesc": "Vis, om DeepSeek ×2-fakturering er aktiv på OpenCode Go",
+  "commandGroup": "Spidstider",
+  "durHm": "{{h}} t {{m}} min",
+  "durH": "{{h}} t",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

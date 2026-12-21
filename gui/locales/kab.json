@@ -1,0 +1,20 @@
+{
+  "badge": "Iswiḍen n uɣelqem ×2",
+  "title": "Tusmiwin n DeepSeek d ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro deg OpenCode Go: ×2 armi d {{time}} {{zone}} · {{remaining}} i d-yeqqimen",
+  "schedule": "Ibeddilen n wazal: Sg Sinit ar Iǧumaɣ {{windows}} {{zone}} ({{utc}} UTC), annect-a ur yettɛetṭel ara i tmeɣriwin umuɣranin n Ccinwa.",
+  "remainingLabel": "armas ad ifuk wazal ameqqran",
+  "headerBadge": "Aɣebbar ×2",
+  "headerHelp": "Iswiḍen n wussan: ×2 n uɣelqam armi d {{time}} {{zone}}",
+  "statusTitlePeak": "Iwakuden n wazal: isefra ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro deg OpenCode Go: ×2 armi d {{time}} {{zone}}, {{remaining}} i d-yeqqimen. Ibeddilen n uɣilif: seg letnayen ar lǧemɛa {{windows}} {{zone}} ({{utc}} UTC), anagar deg wussan n tɣawsa n Ccinwa.",
+  "statusTitleOff": "Tura mačči d isseɛ n uɣelqiq",
+  "statusDescOff": "Tusli takudt. Aɣilif i d-iteddun: {{time}} {{zone}}. Ibeddilen n wazal: seg letnayen ar lǧemɛa {{windows}} {{zone}} ({{utc}} UTC), annect-a ur yettɛetṭab ara igenniyen n tmurt n Ccinwa.",
+  "commandTitle": "Iswiḍen n uɣilif: tansa n uqeddem",
+  "commandDesc": "Sken ma yella uɣelqan n DeepSeek ×2 yettuseqdac di OpenCode Go",
+  "commandGroup": "Isseɛtin n uɣelqiq",
+  "durHm": "{{h}} n swaɛa {{m}} n dqayeq",
+  "durH": "{{h}} n sswayeɛ",
+  "durM": "{{m}} n wuqman",
+  "durLt": "< 1 n tminit"
+}

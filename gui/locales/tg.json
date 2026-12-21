@@ -1,0 +1,20 @@
+{
+  "badge": "Соатҳои баландтарин × 2",
+  "title": "Биллинги DeepSeek × 2 аст",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro дар OpenCode Go: ×2 то {{time}} {{zone}} · {{remaining}} мондааст",
+  "schedule": "Тирезаҳои баланд: Душ-Ҷм {{windows}} {{zone}} ({{utc}} UTC), ба истиснои рӯзҳои идҳои расмии Чин.",
+  "remainingLabel": "то охири авҷ",
+  "headerBadge": "Қуллаи × 2",
+  "headerHelp": "Соатҳои баландтарин: ×2 ҳисоб то {{time}} {{zone}}",
+  "statusTitlePeak": "Соатҳои баландтарин: биллинг × 2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro дар OpenCode Go: ×2 то {{time}} {{zone}}, {{remaining}} монд. Тирезаҳои баланд: Душ-Ҷм {{windows}} {{zone}} ({{utc}} UTC), ба истиснои рӯзҳои идҳои расмии Чин.",
+  "statusTitleOff": "Ҳоло соатҳои баланд нест",
+  "statusDescOff": "Ҳисобкунии мунтазам. Қуллаи навбатӣ: {{time}} {{zone}}. Тирезаҳои баланд: Душ-Ҷм {{windows}} {{zone}} ({{utc}} UTC), ба истиснои рӯзҳои идҳои расмии Чин.",
+  "commandTitle": "Вақтҳои баландтарин: ҳолати пардохт",
+  "commandDesc": "Нишон диҳед, ки оё биллинги DeepSeek ×2 дар OpenCode Go фаъол аст",
+  "commandGroup": "Соатҳои баландтарин",
+  "durHm": "{{h}} h {{m}} дақ",
+  "durH": "{{h}} ч",
+  "durM": "{{m}} дақ",
+  "durLt": "< 1 дақ"
+}

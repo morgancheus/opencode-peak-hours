@@ -1,0 +1,20 @@
+{
+  "badge": "Špičkové hodiny × 2",
+  "title": "Fakturácia DeepSeek je ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro na OpenCode Go: ×2 do {{time}} {{zone}} · {{remaining}} zostáva",
+  "schedule": "Špičkové obdobia: Po – Pia {{windows}} {{zone}} ({{utc}} UTC), okrem čínskych štátnych sviatkov.",
+  "remainingLabel": "až do konca špičky",
+  "headerBadge": "Vrchol × 2",
+  "headerHelp": "Špičkový čas: ×2 fakturácia do {{time}} {{zone}}",
+  "statusTitlePeak": "Špičkové hodiny: fakturácia ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro na OpenCode Go: ×2 do {{time}} {{zone}}, {{remaining}} zostáva. Špičkové obdobia: Po – Pia {{windows}} {{zone}} ({{utc}} UTC), okrem čínskych štátnych sviatkov.",
+  "statusTitleOff": "Teraz nie v špičke",
+  "statusDescOff": "Pravidelné účtovanie. Ďalší vrchol: {{time}} {{zone}}. Špičkové obdobia: Po – Pia {{windows}} {{zone}} ({{utc}} UTC), okrem čínskych štátnych sviatkov.",
+  "commandTitle": "Špičkové hodiny: stav fakturácie",
+  "commandDesc": "Ukážte, či je na OpenCode Go aktívna fakturácia DeepSeek ×2",
+  "commandGroup": "Špičkové hodiny",
+  "durHm": "{{h}} h {{m}} min",
+  "durH": "{{h}} h",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

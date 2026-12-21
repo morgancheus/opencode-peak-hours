@@ -1,0 +1,20 @@
+{
+  "badge": "Háannatími ×2",
+  "title": "DeepSeek innheimta er ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro á OpenCode Go: ×2 þar til {{time}} {{zone}} · {{remaining}} er eftir",
+  "schedule": "Hámarksgluggar: mán–fös {{windows}} {{zone}} ({{utc}} UTC), nema kínverskir almennir frídagar.",
+  "remainingLabel": "til loka hámarks",
+  "headerBadge": "Hámarki ×2",
+  "headerHelp": "Álagstímar: ×2 innheimta til {{time}} {{zone}}",
+  "statusTitlePeak": "Háannatími: innheimta ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro á OpenCode Go: ×2 þar til {{time}} {{zone}}, {{remaining}} er eftir. Hámarksgluggar: mán–fös {{windows}} {{zone}} ({{utc}} UTC), nema kínverskir almennir frídagar.",
+  "statusTitleOff": "Ekki álagstímar núna",
+  "statusDescOff": "Regluleg innheimta. Næsti hámarki: {{time}} {{zone}}. Hámarksgluggar: mán–fös {{windows}} {{zone}} ({{utc}} UTC), nema kínverskir almennir frídagar.",
+  "commandTitle": "Háannatími: innheimtustaða",
+  "commandDesc": "Sýndu hvort DeepSeek ×2 innheimta er virk á OpenCode Go",
+  "commandGroup": "Háannatími",
+  "durHm": "{{h}} klst. {{m}} mín",
+  "durH": "{{h}} klst",
+  "durM": "{{m}} mín",
+  "durLt": "< 1 mín"
+}

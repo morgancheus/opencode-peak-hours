@@ -1,0 +1,20 @@
+{
+  "badge": "Пикови часове ×2",
+  "title": "Таксуването на DeepSeek е ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro на OpenCode Go: ×2 до {{time}} {{zone}} · {{remaining}} остава",
+  "schedule": "Пикови прозорци: понеделник–пет {{windows}} {{zone}} ({{utc}} UTC), с изключение на официалните празници в Китай.",
+  "remainingLabel": "до края на пика",
+  "headerBadge": "Пик ×2",
+  "headerHelp": "Пикови часове: ×2 таксувания до {{time}} {{zone}}",
+  "statusTitlePeak": "Пикови часове: таксуване ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro на OpenCode Go: ×2 до {{time}} {{zone}}, {{remaining}} остава. Пикови прозорци: понеделник–пет {{windows}} {{zone}} ({{utc}} UTC), с изключение на официалните празници в Китай.",
+  "statusTitleOff": "Сега не пиковите часове",
+  "statusDescOff": "Редовно фактуриране. Следващ пик: {{time}} {{zone}}. Пикови прозорци: понеделник–пет {{windows}} {{zone}} ({{utc}} UTC), с изключение на официалните празници в Китай.",
+  "commandTitle": "Пикови часове: състояние на фактуриране",
+  "commandDesc": "Покажете дали таксуването на DeepSeek ×2 е активно на OpenCode Go",
+  "commandGroup": "Пиковите часове",
+  "durHm": "{{h}} ч {{m}} мин",
+  "durH": "{{h}} ч",
+  "durM": "{{m}} мин",
+  "durLt": "< 1 мин"
+}

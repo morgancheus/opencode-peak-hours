@@ -1,0 +1,20 @@
+{
+  "badge": "උපරිම පැය × 2",
+  "title": "DeepSeek බිල්පත් ×2 වේ",
+  "subtitle": "OpenCode Go හි DeepSeek V4.1 Flash / V4 Pro: ×2 {{time}} දක්වා {{zone}} · {{remaining}} ඉතිරියි",
+  "schedule": "උච්ච කවුළු: සඳු-සිකු {{windows}} {{zone}} ({{utc}} UTC), චීන රජයේ නිවාඩු දින හැර.",
+  "remainingLabel": "උපරිම අවසානය දක්වා",
+  "headerBadge": "උච්ච × 2",
+  "headerHelp": "උපරිම පැය: ×2 {{time}} {{zone}} දක්වා බිල්පත්",
+  "statusTitlePeak": "උපරිම පැය: බිල්පත් ×2",
+  "statusDescPeak": "OpenCode Go හි DeepSeek V4.1 Flash / V4 Pro: ×2 {{time}} {{zone}} දක්වා, {{remaining}} ඉතිරි වේ. උච්ච කවුළු: සඳු-සිකු {{windows}} {{zone}} ({{utc}} UTC), චීන රජයේ නිවාඩු දින හැර.",
+  "statusTitleOff": "දැන් උපරිම පැය නොවේ",
+  "statusDescOff": "නිතිපතා බිල්පත් කිරීම. මීළඟ උපරිමය: {{time}} {{zone}}. උච්ච කවුළු: සඳු-සිකු {{windows}} {{zone}} ({{utc}} UTC), චීන රජයේ නිවාඩු දින හැර.",
+  "commandTitle": "උපරිම වේලාවන්: බිල්පත් තත්ත්වය",
+  "commandDesc": "OpenCode Go හි DeepSeek ×2 බිල්පත් සක්රිය දැයි පෙන්වන්න",
+  "commandGroup": "උපරිම පැය",
+  "durHm": "{{h}} පැය {{m}} මිනි",
+  "durH": "{{h}} පැය",
+  "durM": "{{m}} මිනි",
+  "durLt": "< විනාඩි 1"
+}

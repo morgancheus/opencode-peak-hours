@@ -1,0 +1,20 @@
+{
+  "badge": "Պիկ ժամեր ×2",
+  "title": "DeepSeek վճարումը ×2 է",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro OpenCode Go-ում. ×2 մինչև {{time}} {{zone}} · {{remaining}} մնացել է",
+  "schedule": "Պիկ պատուհանները՝ երկուշաբթի–ուրբաթ {{windows}} {{zone}} ({{utc}} UTC), բացառությամբ չինական տոների։",
+  "remainingLabel": "մինչև գագաթնակետի ավարտը",
+  "headerBadge": "Պիկ × 2",
+  "headerHelp": "Պիկ ժամերը՝ ×2 վճարում մինչև {{time}} {{zone}}",
+  "statusTitlePeak": "Պիկ ժամերը՝ բիլինգ × 2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro OpenCode Go-ում. ×2 մինչև {{time}} {{zone}}, {{remaining}} մնաց: Պիկ պատուհանները՝ երկուշաբթի–ուրբաթ {{windows}} {{zone}} ({{utc}} UTC), բացառությամբ չինական տոների։",
+  "statusTitleOff": "Հիմա պիկ ժամերը չեն",
+  "statusDescOff": "Կանոնավոր հաշվարկ: Հաջորդ գագաթնակետը՝ {{time}} {{zone}}: Պիկ պատուհանները՝ երկուշաբթի–ուրբաթ {{windows}} {{zone}} ({{utc}} UTC), բացառությամբ չինական տոների։",
+  "commandTitle": "Պիկ ժամերը. վճարման կարգավիճակ",
+  "commandDesc": "Ցույց տալ, թե արդյոք DeepSeek ×2 վճարումը ակտիվ է OpenCode Go-ում",
+  "commandGroup": "Պիկ ժամերը",
+  "durHm": "{{h}} ժ {{m}} ր",
+  "durH": "{{h}} ժ",
+  "durM": "{{m}} րոպե",
+  "durLt": "< 1 րոպե"
+}

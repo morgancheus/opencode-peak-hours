@@ -1,0 +1,20 @@
+{
+  "badge": "Topptímar ×2.",
+  "title": "DeepSeek fakturering er ×2.",
+  "subtitle": "DeepSeek V4.1 Blink / V4 Pro á OpenCode Far: ×2 til {{time}} {{zone}} · {{remaining}} eftir",
+  "schedule": "Toppvindeygu: mán–frí {{windows}} {{zone}} ({{utc}} UTC), undantikið kinesiskar halgidagar.",
+  "remainingLabel": "til endan á toppinum",
+  "headerBadge": "Toppur ×2.",
+  "headerHelp": "Toptímar: ×2 rokning til {{time}} {{zone}}",
+  "statusTitlePeak": "Topptímar: fakturering ×2.",
+  "statusDescPeak": "DeepSeek V4.1 Blink / V4 Pro á OpenCode Far: ×2 til {{time}} {{zone}}, {{remaining}} eftir. Toppvindeygu: mán–frí {{windows}} {{zone}} ({{utc}} UTC), undantikið kinesiskar halgidagar.",
+  "statusTitleOff": "Ikki hámarkstíð nú",
+  "statusDescOff": "Vanlig rokning. Næsti toppur: {{time}} {{zone}}. Toppvindeygu: mán–frí {{windows}} {{zone}} ({{utc}} UTC), undantikið kinesiskar halgidagar.",
+  "commandTitle": "Topptímar: rokningarstøða",
+  "commandDesc": "Vís um DeepSeek ×2 fakturering er virkin á OpenCode Go",
+  "commandGroup": "Toptímar",
+  "durHm": "{{h}} t {{m}} min",
+  "durH": "{{h}} h",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

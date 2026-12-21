@@ -1,0 +1,20 @@
+{
+  "badge": "Ruuhkatunnit ×2",
+  "title": "DeepSeek-laskutus on ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro OpenCode Go:ssa: ×2 asti {{time}} {{zone}} · {{remaining}} jäljellä",
+  "schedule": "Huippuikkunat: ma–pe {{windows}} {{zone}} ({{utc}} UTC), paitsi Kiinan yleisinä vapaapäivinä.",
+  "remainingLabel": "huipun loppuun asti",
+  "headerBadge": "Huippu × 2",
+  "headerHelp": "Ruuhka-ajat: × 2 laskutusta {{time}} asti {{zone}}",
+  "statusTitlePeak": "Ruuhka-ajat: laskutus ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro OpenCode Go:ssa: ×2 asti {{time}} {{zone}}, {{remaining}} jäljellä. Huippuikkunat: ma–pe {{windows}} {{zone}} ({{utc}} UTC), paitsi Kiinan yleisinä vapaapäivinä.",
+  "statusTitleOff": "Ei nyt ruuhka-aikoina",
+  "statusDescOff": "Säännöllinen laskutus. Seuraava huippu: {{time}} {{zone}}. Huippuikkunat: ma–pe {{windows}} {{zone}} ({{utc}} UTC), paitsi Kiinan yleisinä vapaapäivinä.",
+  "commandTitle": "Ruuhka-ajat: laskutuksen tila",
+  "commandDesc": "Näytä, onko DeepSeek ×2 -laskutus aktiivinen OpenCode Gossa",
+  "commandGroup": "Huipputunnit",
+  "durHm": "{{h}} h {{m}} min",
+  "durH": "{{h}} h",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

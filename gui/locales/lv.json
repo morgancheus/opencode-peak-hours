@@ -1,0 +1,20 @@
+{
+  "badge": "Maksimālās stundas ×2",
+  "title": "DeepSeek norēķini ir ×2",
+  "subtitle": "DeepSeek V4.1 Flash/V4 Pro platformā OpenCode Go: × 2 līdz {{time}} {{zone}} · {{remaining}} palicis",
+  "schedule": "Maksimālais laiks: no pirmdienas līdz piektdienai {{windows}} {{zone}} ({{utc}} UTC), izņemot Ķīnas valsts svētku dienas.",
+  "remainingLabel": "līdz maksimuma beigām",
+  "headerBadge": "Maksimums × 2",
+  "headerHelp": "Maksimālās stundas: × 2 norēķini līdz {{time}} {{zone}}",
+  "statusTitlePeak": "Maksimālās stundas: norēķini ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash/V4 Pro platformā OpenCode Go: × 2 līdz {{time}} {{zone}}, {{remaining}} palicis. Maksimālais laiks: no pirmdienas līdz piektdienai {{windows}} {{zone}} ({{utc}} UTC), izņemot Ķīnas valsts svētku dienas.",
+  "statusTitleOff": "Tagad nav pīķa stundas",
+  "statusDescOff": "Regulāri norēķini. Nākamais maksimums: {{time}} {{zone}}. Maksimālais laiks: no pirmdienas līdz piektdienai {{windows}} {{zone}} ({{utc}} UTC), izņemot Ķīnas valsts svētku dienas.",
+  "commandTitle": "Maksimālās stundas: norēķinu statuss",
+  "commandDesc": "Parādiet, vai DeepSeek ×2 norēķini ir aktīvi OpenCode Go",
+  "commandGroup": "Maksimālās stundas",
+  "durHm": "{{h}} h {{m}} min",
+  "durH": "{{h}} h",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

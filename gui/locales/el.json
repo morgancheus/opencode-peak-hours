@@ -1,0 +1,20 @@
+{
+  "badge": "Ώρες αιχμής ×2",
+  "title": "Η χρέωση DeepSeek είναι ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro στο OpenCode Go: ×2 έως τις {{time}} {{zone}} · {{remaining}} απομένουν",
+  "schedule": "Παράθυρα αιχμής: Δευτ.–Παρ {{windows}} {{zone}} ({{utc}} UTC), εκτός από τις επίσημες αργίες της Κίνας.",
+  "remainingLabel": "μέχρι το τέλος της αιχμής",
+  "headerBadge": "Κορυφή ×2",
+  "headerHelp": "Ώρες αιχμής: ×2 χρέωση έως τις {{time}} {{zone}}",
+  "statusTitlePeak": "Ώρες αιχμής: χρέωση ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro στο OpenCode Go: ×2 έως τις {{time}} {{zone}}, {{remaining}} απομένουν. Παράθυρα αιχμής: Δευτ.–Παρ {{windows}} {{zone}} ({{utc}} UTC), εκτός από τις επίσημες αργίες της Κίνας.",
+  "statusTitleOff": "Όχι ώρες αιχμής τώρα",
+  "statusDescOff": "Τακτική χρέωση. Επόμενη αιχμή: {{time}} {{zone}}. Παράθυρα αιχμής: Δευτ.–Παρ {{windows}} {{zone}} ({{utc}} UTC), εκτός από τις επίσημες αργίες της Κίνας.",
+  "commandTitle": "Ώρες αιχμής: κατάσταση χρέωσης",
+  "commandDesc": "Δείξτε εάν η χρέωση DeepSeek ×2 είναι ενεργή στο OpenCode Go",
+  "commandGroup": "Ωρες αιχμής",
+  "durHm": "{{h}} h {{m}} λεπ",
+  "durH": "{{h}} ω",
+  "durM": "{{m}} λεπ",
+  "durLt": "< 1 λεπτό"
+}

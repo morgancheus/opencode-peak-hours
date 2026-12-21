@@ -1,0 +1,20 @@
+{
+  "badge": "Piekuren ×2",
+  "title": "DeepSeek-facturering is ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro op OpenCode Go: ×2 tot {{time}} {{zone}} · {{remaining}} over",
+  "schedule": "Piekperiodes: ma–vr {{windows}} {{zone}} ({{utc}} UTC), behalve Chinese feestdagen.",
+  "remainingLabel": "tot einde piek",
+  "headerBadge": "Piek ×2",
+  "headerHelp": "Piekuren: ×2 facturering tot {{time}} {{zone}}",
+  "statusTitlePeak": "Piekuren: facturering ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro op OpenCode Go: ×2 tot {{time}} {{zone}}, {{remaining}} over. Piekperiodes: ma–vr {{windows}} {{zone}} ({{utc}} UTC), behalve Chinese feestdagen.",
+  "statusTitleOff": "Nu geen spitsuren",
+  "statusDescOff": "Reguliere facturering. Volgende piek: {{time}} {{zone}}. Piekperiodes: ma–vr {{windows}} {{zone}} ({{utc}} UTC), behalve Chinese feestdagen.",
+  "commandTitle": "Piekuren: factureringsstatus",
+  "commandDesc": "Laat zien of DeepSeek ×2-facturering actief is op OpenCode Go",
+  "commandGroup": "Piekuren",
+  "durHm": "{{h}} u {{m}} min",
+  "durH": "{{h}} u",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

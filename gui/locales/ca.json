@@ -1,0 +1,20 @@
+{
+  "badge": "Hores punta × 2",
+  "title": "La facturació de DeepSeek és de ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro a OpenCode Go: ×2 fins a les {{time}} {{zone}} · {{remaining}} queden",
+  "schedule": "Finestres màxims: de dilluns a divendres {{windows}} {{zone}} ({{utc}} UTC), excepte els dies festius xinesos.",
+  "remainingLabel": "fins al final del pic",
+  "headerBadge": "Pic × 2",
+  "headerHelp": "Hores punta: ×2 facturació fins a les {{time}} {{zone}}",
+  "statusTitlePeak": "Hores punta: facturació ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro a OpenCode Go: ×2 fins a les {{time}} {{zone}}, {{remaining}} queda. Finestres màxims: de dilluns a divendres {{windows}} {{zone}} ({{utc}} UTC), excepte els dies festius xinesos.",
+  "statusTitleOff": "Ara no les hores punta",
+  "statusDescOff": "Facturació regular. Next peak: {{time}} {{zone}}. Finestres màxims: de dilluns a divendres {{windows}} {{zone}} ({{utc}} UTC), excepte els dies festius xinesos.",
+  "commandTitle": "Hores punta: estat de facturació",
+  "commandDesc": "Mostra si la facturació DeepSeek ×2 està activa a OpenCode Go",
+  "commandGroup": "Hores punta",
+  "durHm": "{{h}} h {{m}} min",
+  "durH": "{{h}} h",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

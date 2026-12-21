@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest an improvement for opencode-peak-hours
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / use case
+      description: What are you trying to do, and what gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Optional sketch, option name, or behavior.
+  - type: checkboxes
+    id: areas
+    attributes:
+      label: Area
+      options:
+        - label: Schedule / holidays
+        - label: Localization / time zone
+        - label: UI / slots
+        - label: Documentation

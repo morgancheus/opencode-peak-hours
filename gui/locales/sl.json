@@ -1,0 +1,20 @@
+{
+  "badge": "Konice ×2",
+  "title": "Obračun DeepSeek je ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro na OpenCode Go: ×2 do {{time}} {{zone}} · {{remaining}} ostalo",
+  "schedule": "Največja delovna obdobja: pon–pet {{windows}} {{zone}} ({{utc}} UTC), razen kitajskih državnih praznikov.",
+  "remainingLabel": "do konca vrha",
+  "headerBadge": "Vrh ×2",
+  "headerHelp": "Ure največje obremenitve: ×2 obračunavanje do {{time}} {{zone}}",
+  "statusTitlePeak": "Konice: obračun ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro na OpenCode Go: ×2 do {{time}} {{zone}}, še {{remaining}}. Največja delovna obdobja: pon–pet {{windows}} {{zone}} ({{utc}} UTC), razen kitajskih državnih praznikov.",
+  "statusTitleOff": "Trenutno ni prometnih konic",
+  "statusDescOff": "Redno obračunavanje. Naslednji vrh: {{time}} {{zone}}. Največja delovna obdobja: pon–pet {{windows}} {{zone}} ({{utc}} UTC), razen kitajskih državnih praznikov.",
+  "commandTitle": "Konice: stanje obračunavanja",
+  "commandDesc": "Prikaži, ali je obračunavanje DeepSeek ×2 aktivno na OpenCode Go",
+  "commandGroup": "Konice",
+  "durHm": "{{h}} h {{m}} min",
+  "durH": "{{h}} h",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

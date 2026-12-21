@@ -1,0 +1,44 @@
+name: Bug report
+description: Something in opencode-peak-hours does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please remove personal info and tokens from logs/screenshots.
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Plugin version
+      description: From plugin.toml or Settings → Extensions → Plugins
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: opencode-version
+    attributes:
+      label: OpenCode Desktop version
+      placeholder: "2.6.4"
+    validations:
+      required: true
+  - type: input
+    id: timezone-language
+    attributes:
+      label: Time zone and interface language
+      placeholder: "Europe/Moscow · ru"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS
+      options: [macOS, Windows, Linux]
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, expected vs actual, what the banner/toast showed.
+    validations:
+      required: true

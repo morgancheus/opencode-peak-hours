@@ -1,0 +1,20 @@
+{
+  "badge": "Оргил цаг ×2",
+  "title": "DeepSeek-ийн тооцоо нь ×2",
+  "subtitle": "OpenCode Go дээрх DeepSeek V4.1 Flash / V4 Pro: {{time}} {{zone}} хүртэл ×2 · {{remaining}} үлдсэн",
+  "schedule": "Оргил цонх: Даваа-Баасан {{windows}} {{zone}} ({{utc}} UTC), Хятадын бүх нийтийн амралтын өдрүүдээс бусад.",
+  "remainingLabel": "оргил төгсгөл хүртэл",
+  "headerBadge": "Оргил ×2",
+  "headerHelp": "Оргил цаг: {{time}} {{zone}} хүртэл ×2 тооцоо",
+  "statusTitlePeak": "Оргил цаг: тооцоо ×2",
+  "statusDescPeak": "OpenCode Go дээрх DeepSeek V4.1 Flash / V4 Pro: {{time}} {{zone}}, {{remaining}} хүртэл явах хүртэл ×2. Оргил цонх: Даваа-Баасан {{windows}} {{zone}} ({{utc}} UTC), Хятадын бүх нийтийн амралтын өдрүүдээс бусад.",
+  "statusTitleOff": "Одоо оргил цаг биш",
+  "statusDescOff": "Тогтмол тооцоо хийх. Дараагийн оргил: {{time}} {{zone}}. Оргил цонх: Даваа-Баасан {{windows}} {{zone}} ({{utc}} UTC), Хятадын бүх нийтийн амралтын өдрүүдээс бусад.",
+  "commandTitle": "Оргил цаг: төлбөрийн байдал",
+  "commandDesc": "OpenCode Go дээр DeepSeek ×2 тооцоо идэвхтэй байгаа эсэхийг харуул",
+  "commandGroup": "Оргил цаг",
+  "durHm": "{{h}} ц {{m}} мин",
+  "durH": "{{h}} h",
+  "durM": "{{m}} мин",
+  "durLt": "< 1 мин"
+}

@@ -1,0 +1,20 @@
+{
+  "badge": "Orët e pikut ×2",
+  "title": "Faturimi i DeepSeek është ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro në OpenCode Go: ×2 deri në {{time}} {{zone}} · {{remaining}} mbetur",
+  "schedule": "Dritaret kulmore: Hënë-Premte {{windows}} {{zone}} ({{utc}} UTC), përveç festave publike kineze.",
+  "remainingLabel": "deri në fund të pikut",
+  "headerBadge": "Maja ×2",
+  "headerHelp": "Orari i pikut: ×2 faturim deri në {{time}} {{zone}}",
+  "statusTitlePeak": "Orari i pikut: faturimi × 2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro në OpenCode Go: ×2 deri në {{time}} {{zone}}, {{remaining}} e mbetur. Dritaret kulmore: Hënë-Premte {{windows}} {{zone}} ({{utc}} UTC), përveç festave publike kineze.",
+  "statusTitleOff": "Jo orët e pikut tani",
+  "statusDescOff": "Faturim i rregullt. Piku tjetër: {{time}} {{zone}}. Dritaret kulmore: Hënë-Premte {{windows}} {{zone}} ({{utc}} UTC), përveç festave publike kineze.",
+  "commandTitle": "Orari i pikut: statusi i faturimit",
+  "commandDesc": "Trego nëse faturimi DeepSeek ×2 është aktiv në OpenCode Go",
+  "commandGroup": "Orët e pikut",
+  "durHm": "{{h}} orë {{m}} min",
+  "durH": "{{h}} h",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

@@ -1,0 +1,96 @@
+# opencode-peak-hours
+
+[![npm version](https://img.shields.io/npm/v/opencode-peak-hours)](https://www.npmjs.com/package/opencode-peak-hours)
+[![CI](https://github.com/morgancheus/opencode-peak-hours/actions/workflows/ci.yml/badge.svg)](https://github.com/morgancheus/opencode-peak-hours/actions/workflows/ci.yml)
+[![license](https://img.shields.io/npm/l/opencode-peak-hours)](LICENSE)
+
+Psychoscript GUI plugin for OpenCode Desktop (Rune, contract 1.22): warns you while DeepSeek V4.1 Flash
+and V4 Pro on OpenCode Go are billed at **×2**.
+
+![Peak-hours banner above the composer in OpenCode Desktop](https://raw.githubusercontent.com/morgancheus/opencode-peak-hours/main/docs/peak-session.png)
+
+- **In the session** — a yellow banner above the composer with the countdown, local time and the schedule.
+- **Home screen** — the same banner above the session list.
+- **Header badge** — compact `Peak ×2` while the window is active.
+- Outside peak hours the plugin draws nothing.
+- **`/peak`** — toast with the current status, next change and schedule.
+- **System time zone** — local windows and times come from `I18n.Date`, so they follow the OS clock and zone.
+- **App language** — 63 OpenCode language catalogs + English; switches with OpenCode's interface language.
+- **No capabilities, no network** — only the system clock and the UI.
+
+## Schedule
+
+DeepSeek V4.1 Flash and V4 Pro on OpenCode Go:
+
+| Period | UTC | Example (UTC+3) |
+| --- | --- | --- |
+| Peak ×2 | Mon–Fri 01:00–04:00 and 06:00–10:00 UTC | 04:00–07:00 and 09:00–13:00 |
+| Off-peak | all other hours, weekends | — |
+
+Chinese statutory public holidays (2026–2027) are off-peak as well. Weekends inside holiday ranges are
+off-peak anyway — the table lives in `gui/schedule.js` (`HOLIDAY_RANGES`).
+
+## Install
+
+```sh
+opencode plugin add opencode-peak-hours@latest
+```
+
+Then fully quit OpenCode Desktop, relaunch and confirm **Enable plugin Peak hours**.
+
+Or load a local checkout from `~/.config/opencode/opencode.jsonc`:
+
+```jsonc
+{
+  "plugins": [
+    "/absolute/path/to/opencode-peak-hours"
+  ]
+}
+```
+
+OpenCode also discovers a folder placed at `~/.config/opencode/plugins/peak-hours/` (copy `gui/*` there).
+
+## Slots
+
+| Slot | What |
+| --- | --- |
+| `composer.before` | Banner above the composer (session and new-session draft) |
+| `home.main` | Banner on the home screen above the session list |
+| `session.header` | `Peak ×2` badge in the session header |
+
+## Package layout
+
+```text
+opencode-peak-hours/
+├── package.json          exports "./gui-experimental" -> "./gui/plugin.toml"
+└── gui/
+    ├── plugin.toml       id peak-hours, contract 1.22, version 1.0.0
+    ├── init.js           window half: timer, I18n, slots, command
+    ├── view.js           declarative banner UI
+    ├── schedule.js       UTC windows, Chinese holidays, countdown parts
+    └── locales/          en, ru + 62 more OpenCode language catalogs
+```
+
+## Development
+
+```sh
+npm test        # schedule, holidays, duration parts, locale catalog consistency
+npm run check   # package.json <-> plugin.toml sanity, node --check, locale keys
+```
+
+Load check with OpenCode Desktop:
+
+```sh
+RUNE_DIRS_ROOT=/tmp/oc-pkg-test \
+  /Applications/OpenCode.app/Contents/MacOS/OpenCode \
+  --plugin-dir "$PWD" --plugin-index
+```
+
+## Source of truth
+
+- [OpenCode Go docs](https://opencode.ai/docs/console/go/) — peak windows and ×2 multiplier for DeepSeek models.
+- Chinese public holiday notices (2026, 2027) — State Council General Office.
+
+## License
+
+MIT

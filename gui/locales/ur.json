@@ -1,0 +1,20 @@
+{
+  "badge": "چوٹی کے اوقات × 2",
+  "title": "DeepSeek بلنگ ×2 ہے۔",
+  "subtitle": "OpenCode Go پر DeepSeek V4.1 Flash / V4 Pro: ×2 تک {{time}} {{zone}} · {{remaining}} باقی",
+  "schedule": "چوٹی ونڈوز: سوم تا جمعہ {{windows}} {{zone}} ({{utc}} UTC)، سوائے چینی عوامی تعطیلات کے۔",
+  "remainingLabel": "چوٹی کے اختتام تک",
+  "headerBadge": "چوٹی × 2",
+  "headerHelp": "زیادہ سے زیادہ اوقات: ×2 بلنگ {{time}} {{zone}} تک",
+  "statusTitlePeak": "چوٹی کے اوقات: بلنگ × 2",
+  "statusDescPeak": "OpenCode Go پر DeepSeek V4.1 Flash / V4 Pro: ×2 تک {{time}} {{zone}}، {{remaining}} باقی۔ چوٹی ونڈوز: سوم تا جمعہ {{windows}} {{zone}} ({{utc}} UTC)، سوائے چینی عوامی تعطیلات کے۔",
+  "statusTitleOff": "اب چوٹی کے اوقات نہیں ہیں۔",
+  "statusDescOff": "باقاعدہ بلنگ۔ اگلی چوٹی: {{time}} {{zone}}۔ چوٹی ونڈوز: سوم تا جمعہ {{windows}} {{zone}} ({{utc}} UTC)، سوائے چینی عوامی تعطیلات کے۔",
+  "commandTitle": "چوٹی کے اوقات: بلنگ کی حیثیت",
+  "commandDesc": "دکھائیں کہ آیا OpenCode Go پر DeepSeek ×2 بلنگ فعال ہے۔",
+  "commandGroup": "چوٹی کے اوقات",
+  "durHm": "{{h}} گھنٹہ {{m}} منٹ",
+  "durH": "{{h}} h",
+  "durM": "{{m}} منٹ",
+  "durLt": "< 1 منٹ"
+}

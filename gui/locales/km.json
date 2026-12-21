@@ -1,0 +1,20 @@
+{
+  "badge": "ម៉ោងខ្ពស់បំផុត × 2",
+  "title": "ការចេញវិក្កយបត្រ DeepSeek គឺ ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro នៅលើ OpenCode Go: ×2 រហូតដល់ {{time}} {{zone}} · {{remaining}} ចាកចេញ",
+  "schedule": "បង្អួចកំពូល៖ ច័ន្ទដល់សុក្រ {{windows}} {{zone}} ({{utc}} UTC) លើកលែងតែថ្ងៃបុណ្យជាតិចិន។",
+  "remainingLabel": "រហូតដល់ចុងបញ្ចប់នៃកំពូល",
+  "headerBadge": "កំពូល×២",
+  "headerHelp": "ម៉ោងកំពូល៖ ×2 ចេញវិក្កយបត្ររហូតដល់ {{time}} {{zone}}",
+  "statusTitlePeak": "ម៉ោងកំពូល៖ ការចេញវិក្កយបត្រ × 2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro នៅលើ OpenCode Go: ×2 រហូតដល់ {{time}} {{zone}}, {{remaining}} នៅសល់។ បង្អួចកំពូល៖ ច័ន្ទដល់សុក្រ {{windows}} {{zone}} ({{utc}} UTC) លើកលែងតែថ្ងៃបុណ្យជាតិចិន។",
+  "statusTitleOff": "មិនមែនម៉ោងកំពូលទេឥឡូវនេះ",
+  "statusDescOff": "ការចេញវិក្កយបត្រធម្មតា។ កំពូលបន្ទាប់៖ {{time}} {{zone}} ។ បង្អួចកំពូល៖ ច័ន្ទដល់សុក្រ {{windows}} {{zone}} ({{utc}} UTC) លើកលែងតែថ្ងៃបុណ្យជាតិចិន។",
+  "commandTitle": "ម៉ោងកំពូល៖ ស្ថានភាពចេញវិក្កយបត្រ",
+  "commandDesc": "បង្ហាញថាតើការចេញវិក្កយបត្រ DeepSeek ×2 ដំណើរការនៅលើ OpenCode Go ដែរឬទេ",
+  "commandGroup": "ម៉ោងកំពូល",
+  "durHm": "{{h}} ម៉ោង {{m}} នាទី",
+  "durH": "{{h}} ម៉ោង",
+  "durM": "{{m}} នាទី",
+  "durLt": "< 1 នាទី"
+}

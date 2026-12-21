@@ -1,0 +1,20 @@
+{
+  "badge": "Csúcsidő ×2",
+  "title": "A DeepSeek számlázás értéke ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro az OpenCode Go-n: ×2-ig {{time}} {{zone}} · {{remaining}} maradt",
+  "schedule": "Csúcsidőszakok: H–P {{windows}} {{zone}} ({{utc}} UTC), kivéve a kínai ünnepnapokat.",
+  "remainingLabel": "a csúcs végéig",
+  "headerBadge": "Csúcs ×2",
+  "headerHelp": "Csúcsidő: ×2 számlázás eddig: {{time}} {{zone}}",
+  "statusTitlePeak": "Csúcsidő: számlázás ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro az OpenCode Go rendszeren: ×2 {{time}}-ig {{zone}}, {{remaining}} van hátra. Csúcsidőszakok: H–P {{windows}} {{zone}} ({{utc}} UTC), kivéve a kínai ünnepnapokat.",
+  "statusTitleOff": "Most nem csúcsidőben",
+  "statusDescOff": "Rendszeres számlázás. Következő csúcs: {{time}} {{zone}}. Csúcsidőszakok: H–P {{windows}} {{zone}} ({{utc}} UTC), kivéve a kínai ünnepnapokat.",
+  "commandTitle": "Csúcsidő: számlázási állapot",
+  "commandDesc": "Mutassa meg, hogy a DeepSeek ×2 számlázás aktív-e az OpenCode Go-n",
+  "commandGroup": "Csúcsidőben",
+  "durHm": "{{h}} h {{m}} min",
+  "durH": "{{h}} h",
+  "durM": "{{m}} perc",
+  "durLt": "< 1 perc"
+}

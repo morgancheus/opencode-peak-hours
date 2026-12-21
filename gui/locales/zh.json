@@ -1,0 +1,20 @@
+{
+  "badge": "高峰时段 ×2",
+  "title": "DeepSeek 计费 ×2",
+  "subtitle": "OpenCode Go 上的 DeepSeek V4.1 Flash / V4 Pro：×2 至 {{time}} {{zone}} · 剩余 {{remaining}}",
+  "schedule": "高峰时段：周一至周五 {{windows}} {{zone}}（{{utc}} UTC），中国法定节假日除外。",
+  "remainingLabel": "距高峰结束",
+  "headerBadge": "高峰 ×2",
+  "headerHelp": "高峰时段：×2 计费至 {{time}} {{zone}}",
+  "statusTitlePeak": "高峰时段：计费 ×2",
+  "statusDescPeak": "OpenCode Go 上的 DeepSeek V4.1 Flash / V4 Pro：×2 至 {{time}} {{zone}}，剩余 {{remaining}}。高峰时段：周一至周五 {{windows}} {{zone}}（{{utc}} UTC），中国法定节假日除外。",
+  "statusTitleOff": "当前不是高峰时段",
+  "statusDescOff": "正常计费。下次高峰：{{time}} {{zone}}。高峰时段：周一至周五 {{windows}} {{zone}}（{{utc}} UTC），中国法定节假日除外。",
+  "commandTitle": "高峰时段：计费状态",
+  "commandDesc": "查看 OpenCode Go 上 DeepSeek ×2 计费是否生效",
+  "commandGroup": "高峰时段",
+  "durHm": "{{h}} 小时 {{m}} 分钟",
+  "durH": "{{h}} 小时",
+  "durM": "{{m}} 分钟",
+  "durLt": "< 1 分钟"
+}

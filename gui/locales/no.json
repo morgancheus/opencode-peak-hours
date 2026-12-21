@@ -1,0 +1,20 @@
+{
+  "badge": "Topptimer ×2",
+  "title": "DeepSeek-fakturering er ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro på OpenCode Go: ×2 til {{time}} {{zone}} · {{remaining}} igjen",
+  "schedule": "Toppvinduer: Man–fre {{windows}} {{zone}} ({{utc}} UTC), unntatt kinesiske helligdager.",
+  "remainingLabel": "til slutten av toppen",
+  "headerBadge": "Topp × 2",
+  "headerHelp": "Topptider: × 2 fakturering til {{time}} {{zone}}",
+  "statusTitlePeak": "Topptider: fakturering ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro på OpenCode Go: ×2 til {{time}} {{zone}}, {{remaining}} igjen. Toppvinduer: Man–fre {{windows}} {{zone}} ({{utc}} UTC), unntatt kinesiske helligdager.",
+  "statusTitleOff": "Ikke rushtiden nå",
+  "statusDescOff": "Regelmessig fakturering. Neste topp: {{time}} {{zone}}. Toppvinduer: Man–fre {{windows}} {{zone}} ({{utc}} UTC), unntatt kinesiske helligdager.",
+  "commandTitle": "Topptider: faktureringsstatus",
+  "commandDesc": "Vis om DeepSeek ×2-fakturering er aktiv på OpenCode Go",
+  "commandGroup": "Topptimer",
+  "durHm": "{{h}} t {{m}} min",
+  "durH": "{{h}} t",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

@@ -1,0 +1,20 @@
+{
+  "badge": "Peak hours ×2",
+  "title": "DeepSeek: ×2 billing",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro on OpenCode Go: ×2 until {{time}} {{zone}} · {{remaining}} left",
+  "schedule": "Peak windows: Mon–Fri {{windows}} {{zone}} ({{utc}} UTC), except Chinese public holidays.",
+  "remainingLabel": "until end of peak",
+  "headerBadge": "Peak ×2",
+  "headerHelp": "Peak hours: ×2 billing until {{time}} {{zone}}",
+  "statusTitlePeak": "Peak hours: billing ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro on OpenCode Go: ×2 until {{time}} {{zone}}, {{remaining}} left. Peak windows: Mon–Fri {{windows}} {{zone}} ({{utc}} UTC), except Chinese public holidays.",
+  "statusTitleOff": "Not peak hours now",
+  "statusDescOff": "Regular billing. Next peak: {{time}} {{zone}}. Peak windows: Mon–Fri {{windows}} {{zone}} ({{utc}} UTC), except Chinese public holidays.",
+  "commandTitle": "Peak hours: billing status",
+  "commandDesc": "Show whether DeepSeek ×2 billing is active on OpenCode Go",
+  "commandGroup": "Peak hours",
+  "durHm": "{{h}} h {{m}} min",
+  "durH": "{{h}} h",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

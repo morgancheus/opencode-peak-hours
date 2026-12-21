@@ -1,0 +1,20 @@
+{
+  "badge": "Eurioù kreñvañ ×2",
+  "title": "×2 eo ar fakturenn DeepSeek",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro war OpenCode Mont : ×2 betek {{time}} {{zone}} · {{remaining}} a-gleiz",
+  "schedule": "Prenestroù uhelañ : Lun–Gwener {{windows}} {{zone}} ({{utc}} UTC), nemet evit ar gouelioù foran sinaat.",
+  "remainingLabel": "betek fin ar pik",
+  "headerBadge": "Beg ×2",
+  "headerHelp": "Eurioù kreñvañ : ×2 fakturañ betek {{time}} {{zone}}",
+  "statusTitlePeak": "Eurioù kreñvañ : fakturañ ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro war OpenCode Mont : ×2 betek {{time}} {{zone}}, {{remaining}} a-gleiz. Prenestroù uhelañ : Lun–Gwener {{windows}} {{zone}} ({{utc}} UTC), nemet evit ar gouelioù foran sinaat.",
+  "statusTitleOff": "N'eo ket eurioù kreñv bremañ",
+  "statusDescOff": "Fakturañ reoliek. Pik da heul : {{time}} {{zone}}. Prenestroù uhelañ : Lun–Gwener {{windows}} {{zone}} ({{utc}} UTC), nemet evit ar gouelioù foran sinaat.",
+  "commandTitle": "Eurioù kreñvañ : statud ar fakturañ",
+  "commandDesc": "Diskouez hag-eñ eo oberiant ar fakturañ DeepSeek ×2 war OpenCode Go",
+  "commandGroup": "Eurioù kreñv",
+  "durHm": "{{h}} h {{m}} min",
+  "durH": "{{h}} h",
+  "durM": "{{m}} min",
+  "durLt": "< 1 mn"
+}

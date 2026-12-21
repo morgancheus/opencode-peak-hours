@@ -1,0 +1,20 @@
+{
+  "badge": "პიკის საათები ×2",
+  "title": "DeepSeek ბილინგი არის ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro OpenCode Go-ზე: ×2 {{time}} {{zone}} · {{remaining}} დარჩა",
+  "schedule": "პიკი ფანჯრები: ორშაბათი-პარ {{windows}} {{zone}} ({{utc}} UTC), ჩინეთის სახალხო დღესასწაულების გარდა.",
+  "remainingLabel": "პიკის ბოლომდე",
+  "headerBadge": "პიკი ×2",
+  "headerHelp": "პიკის საათები: ×2 ბილინგი {{time}} {{zone}}-მდე",
+  "statusTitlePeak": "პიკის საათები: ბილინგი × 2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro OpenCode Go-ზე: ×2 {{time}} {{zone}}, {{remaining}} დარჩა. პიკი ფანჯრები: ორშაბათი-პარ {{windows}} {{zone}} ({{utc}} UTC), ჩინეთის სახალხო დღესასწაულების გარდა.",
+  "statusTitleOff": "არ არის პიკის საათი",
+  "statusDescOff": "რეგულარული ბილინგი. შემდეგი პიკი: {{time}} {{zone}}. პიკი ფანჯრები: ორშაბათი-პარ {{windows}} {{zone}} ({{utc}} UTC), ჩინეთის სახალხო დღესასწაულების გარდა.",
+  "commandTitle": "პიკის საათები: ბილინგის სტატუსი",
+  "commandDesc": "აჩვენეთ, აქტიურია თუ არა DeepSeek ×2 ბილინგი OpenCode Go-ზე",
+  "commandGroup": "პიკის საათები",
+  "durHm": "{{h}} სთ {{m}} წთ",
+  "durH": "{{h}} სთ",
+  "durM": "{{m}} წთ",
+  "durLt": "< 1 წთ"
+}

@@ -1,0 +1,20 @@
+{
+  "badge": "Orele de vârf ×2",
+  "title": "Facturarea DeepSeek este de ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro pe OpenCode Go: ×2 până la {{time}} {{zone}} · {{remaining}} a plecat",
+  "schedule": "Ferestre de vârf: luni-vineri {{windows}} {{zone}} ({{utc}} UTC), cu excepția sărbătorilor legale din China.",
+  "remainingLabel": "până la sfârșitul vârfului",
+  "headerBadge": "Vârf ×2",
+  "headerHelp": "Orele de vârf: ×2 facturare până la {{time}} {{zone}}",
+  "statusTitlePeak": "Orele de vârf: facturare ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro pe OpenCode Go: ×2 până la {{time}} {{zone}}, {{remaining}} a plecat. Ferestre de vârf: luni-vineri {{windows}} {{zone}} ({{utc}} UTC), cu excepția sărbătorilor legale din China.",
+  "statusTitleOff": "Nu orele de vârf acum",
+  "statusDescOff": "Facturare regulată. Următorul vârf: {{time}} {{zone}}. Ferestre de vârf: luni-vineri {{windows}} {{zone}} ({{utc}} UTC), cu excepția sărbătorilor legale din China.",
+  "commandTitle": "Orele de vârf: starea de facturare",
+  "commandDesc": "Arată dacă facturarea DeepSeek ×2 este activă pe OpenCode Go",
+  "commandGroup": "Orele de vârf",
+  "durHm": "{{h}} h {{m}} min",
+  "durH": "{{h}} h",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

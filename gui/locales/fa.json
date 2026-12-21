@@ -1,0 +1,20 @@
+{
+  "badge": "ساعات اوج مصرف ×2",
+  "title": "صورتحساب DeepSeek × 2 است",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro در OpenCode Go: × 2 تا {{time}} {{zone}} · {{remaining}} باقی مانده است",
+  "schedule": "اوج پنجره ها: دوشنبه تا جمعه {{windows}} {{zone}} ({{utc}} UTC)، به جز تعطیلات رسمی چین.",
+  "remainingLabel": "تا پایان اوج",
+  "headerBadge": "اوج ×2",
+  "headerHelp": "ساعات اوج مصرف: ×2 صورتحساب تا {{time}} {{zone}}",
+  "statusTitlePeak": "ساعات اوج مصرف: صورتحساب × 2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro در OpenCode Go: ×2 تا {{time}} {{zone}}، {{remaining}} باقی مانده است. اوج پنجره ها: دوشنبه تا جمعه {{windows}} {{zone}} ({{utc}} UTC)، به جز تعطیلات رسمی چین.",
+  "statusTitleOff": "الان ساعت اوج نیست",
+  "statusDescOff": "صورتحساب منظم اوج بعدی: {{time}} {{zone}}. اوج پنجره ها: دوشنبه تا جمعه {{windows}} {{zone}} ({{utc}} UTC)، به جز تعطیلات رسمی چین.",
+  "commandTitle": "ساعات اوج مصرف: وضعیت صورتحساب",
+  "commandDesc": "نشان دهید که صورتحساب DeepSeek ×2 در OpenCode Go فعال است یا خیر",
+  "commandGroup": "ساعات اوج مصرف",
+  "durHm": "{{h}} ساعت {{m}} دقیقه",
+  "durH": "{{h}} ساعت",
+  "durM": "{{m}} دقیقه",
+  "durLt": "< 1 دقیقه"
+}

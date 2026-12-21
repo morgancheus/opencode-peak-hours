@@ -1,0 +1,20 @@
+{
+  "badge": "पीक आवर्स ×2",
+  "title": "डीपसीक बिलिंग ×2 है",
+  "subtitle": "ओपनकोड गो पर डीपसीक वी4.1 फ्लैश/वी4 प्रो: ×2 तक {{time}} {{zone}} · {{remaining}} बाएं",
+  "schedule": "पीक विंडो: सोम-शुक्र {{windows}} {{zone}} ({{utc}} UTC), चीनी सार्वजनिक छुट्टियों को छोड़कर।",
+  "remainingLabel": "चरम के अंत तक",
+  "headerBadge": "शिखर ×2",
+  "headerHelp": "व्यस्त समय: ×2 बिलिंग {{time}} {{zone}} तक",
+  "statusTitlePeak": "पीक आवर्स: बिलिंग ×2",
+  "statusDescPeak": "ओपनकोड गो पर डीपसीक वी4.1 फ्लैश/वी4 प्रो: ×2 तक {{time}} {{zone}}, {{remaining}} बचे। पीक विंडो: सोम-शुक्र {{windows}} {{zone}} ({{utc}} UTC), चीनी सार्वजनिक छुट्टियों को छोड़कर।",
+  "statusTitleOff": "अभी पीक आवर्स नहीं हैं",
+  "statusDescOff": "नियमित बिलिंग. अगला शिखर: {{time}} {{zone}}। पीक विंडो: सोम-शुक्र {{windows}} {{zone}} ({{utc}} UTC), चीनी सार्वजनिक छुट्टियों को छोड़कर।",
+  "commandTitle": "व्यस्त समय: बिलिंग स्थिति",
+  "commandDesc": "दिखाएँ कि क्या DeepSeek ×2 बिलिंग OpenCode Go पर सक्रिय है",
+  "commandGroup": "अधिकतम घंटे",
+  "durHm": "{{h}} घंटा {{m}} मिनट",
+  "durH": "{{h}} ज",
+  "durM": "{{m}} मि",
+  "durLt": "<1 मिनट"
+}

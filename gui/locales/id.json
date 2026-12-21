@@ -1,0 +1,20 @@
+{
+  "badge": "Jam sibuk ×2",
+  "title": "Penagihan DeepSeek adalah ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro di OpenCode Go: ×2 hingga {{time}} {{zone}} · {{remaining}} tersisa",
+  "schedule": "Periode puncak: Sen–Jum {{windows}} {{zone}} ({{utc}} UTC), kecuali hari libur nasional Tiongkok.",
+  "remainingLabel": "sampai akhir puncak",
+  "headerBadge": "Puncak ×2",
+  "headerHelp": "Jam sibuk: ×2 penagihan hingga {{time}} {{zone}}",
+  "statusTitlePeak": "Jam sibuk: penagihan ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro di OpenCode Go: ×2 hingga {{time}} {{zone}}, {{remaining}} tersisa. Periode puncak: Sen–Jum {{windows}} {{zone}} ({{utc}} UTC), kecuali hari libur nasional Tiongkok.",
+  "statusTitleOff": "Bukan jam sibuk sekarang",
+  "statusDescOff": "Penagihan reguler. Puncak berikutnya: {{time}} {{zone}}. Periode puncak: Sen–Jum {{windows}} {{zone}} ({{utc}} UTC), kecuali hari libur nasional Tiongkok.",
+  "commandTitle": "Jam sibuk: status penagihan",
+  "commandDesc": "Tunjukkan apakah penagihan DeepSeek ×2 aktif di OpenCode Go",
+  "commandGroup": "Jam sibuk",
+  "durHm": "{{h}} jam {{m}} mnt",
+  "durH": "{{h}} jam",
+  "durM": "{{m}} mnt",
+  "durLt": "< 1 menit"
+}

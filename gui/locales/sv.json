@@ -1,0 +1,20 @@
+{
+  "badge": "Högtrafik ×2",
+  "title": "DeepSeek-fakturering är ×2",
+  "subtitle": "DeepSeek V4.1 Flash / V4 Pro på OpenCode Go: ×2 tills {{time}} {{zone}} · {{remaining}} kvar",
+  "schedule": "Högsta fönster: mån–fre {{windows}} {{zone}} ({{utc}} UTC), förutom kinesiska helgdagar.",
+  "remainingLabel": "till slutet av toppen",
+  "headerBadge": "Topp ×2",
+  "headerHelp": "Högtrafik: ×2 fakturering till {{time}} {{zone}}",
+  "statusTitlePeak": "Högtrafik: fakturering ×2",
+  "statusDescPeak": "DeepSeek V4.1 Flash / V4 Pro på OpenCode Go: ×2 tills {{time}} {{zone}}, {{remaining}} kvar. Högsta fönster: mån–fre {{windows}} {{zone}} ({{utc}} UTC), förutom kinesiska helgdagar.",
+  "statusTitleOff": "Inte högtrafik nu",
+  "statusDescOff": "Regelbunden fakturering. Nästa topp: {{time}} {{zone}}. Högsta fönster: mån–fre {{windows}} {{zone}} ({{utc}} UTC), förutom kinesiska helgdagar.",
+  "commandTitle": "Högtrafik: faktureringsstatus",
+  "commandDesc": "Visa om DeepSeek ×2-fakturering är aktiv på OpenCode Go",
+  "commandGroup": "Högtrafik",
+  "durHm": "{{h}} h {{m}} min",
+  "durH": "{{h}} h",
+  "durM": "{{m}} min",
+  "durLt": "< 1 min"
+}

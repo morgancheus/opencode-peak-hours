@@ -22,5 +22,11 @@
   "statusTitleModelOff": "Сейчас часы пик",
   "statusDescModelOff": "Активная модель — не DeepSeek на OpenCode Go или DeepSeek API: тариф ×2 не применяется.",
   "apiCost": "DeepSeek API: {{cost}}",
-  "apiCostPeak": "DeepSeek API ×2: {{cost}}"
+  "apiCostPeak": "DeepSeek API ×2: {{cost}}",
+  "bannerCommandTitle": "Часы пик: скрыть/показать плашку",
+  "bannerCommandDesc": "Скрыть плашку предупреждения над полем ввода и на главном экране — останется только бейдж в правом верхнем углу шапки сессии",
+  "bannerHiddenTitle": "Плашка часов пик скрыта",
+  "bannerHiddenDesc": "Остался только бейдж в правом верхнем углу шапки сессии. Вернуть плашку — /peak-banner.",
+  "bannerShownTitle": "Плашка часов пик показана",
+  "bannerShownDesc": "Плашка снова показывается над полем ввода и на главном экране."
 }

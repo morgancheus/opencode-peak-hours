@@ -1,17 +1,19 @@
 // DeepSeek pricing and peak-adjusted cost calculation for OpenCode Go and the
 // official DeepSeek API. Both count usage in dollars at each model's token
-// price and charge twice as much during peak hours (Mon–Fri 01:00–04:00 and
-// 06:00–10:00 UTC, Chinese public holidays excluded). OpenCode reports zero USD
-// cost for Go subscription turns, while official DeepSeek API turns carry the
-// base (off-peak) cost; in both cases we recalculate the actual peak cost from
-// the turn's token counts and the model's price list.
+// price and apply the peak multiplier (×2 on OpenCode Go, from the live
+// OpenCode Go catalog `cost.multipliers`; Mon–Fri 01:00–04:00 and 06:00–10:00
+// UTC excluding Chinese public holidays for the official DeepSeek API and as
+// fallback). OpenCode reports zero USD cost for Go subscription turns, while
+// official DeepSeek API turns carry the base (off-peak) cost; in both cases we
+// recalculate the actual peak cost from the turn's token counts and the model's
+// price list.
 
 const GO_PROVIDER_ID = "opencode-go";
 const API_PROVIDER_ID = "deepseek";
 
 // Base (off-peak) prices in USD per 1M tokens, matching OpenCode's model
-// catalog (/api/model). Used when the live catalog is not loaded yet or does
-// not list the model.
+// catalogs. Used for the official DeepSeek API and as a fallback when the live
+// OpenCode Go catalog is not loaded yet or does not list the model.
 const FALLBACK_PRICES = {
     // OpenCode Go
     "deepseek-v4.1-flash": { input: 0.15, output: 0.6, cacheRead: 0.003, cacheWrite: 0 },
@@ -50,6 +52,93 @@ function modelList(payload) {
     return [];
 }
 
+function finiteNumber(value) {
+    return typeof value === "number" && Number.isFinite(value) ? value : null;
+}
+
+function cacheWriteNumber(value) {
+    if (typeof value === "number" && Number.isFinite(value)) return value;
+    if (value && typeof value === "object") {
+        for (const key of Object.keys(value)) {
+            const n = finiteNumber(value[key]);
+            if (n !== null) return n;
+        }
+    }
+    return null;
+}
+
+/**
+ * Parse the live OpenCode Go catalog (GET https://opencode.ai/inference/go/v1/models)
+ * into compact per-model prices and cost multipliers.
+ */
+function parseGoCatalog(payload, now) {
+    const list = modelList(payload);
+    const models = {};
+    let count = 0;
+    for (const item of list) {
+        if (!item || typeof item !== "object" || typeof item.id !== "string" || !item.id) continue;
+        const cost = item.cost;
+        const text = cost && cost.text;
+        const inputEntry = text && text.input;
+        const outputEntry = text && text.output;
+        if (!inputEntry || !outputEntry) continue;
+        const input = finiteNumber(inputEntry.price);
+        const output = finiteNumber(outputEntry.price);
+        if (input === null || output === null) continue;
+        const cache = inputEntry.cache && typeof inputEntry.cache === "object" ? inputEntry.cache : {};
+        const cacheRead = finiteNumber(cache.read);
+        const cacheWrite = cacheWriteNumber(cache.write);
+        const multipliers = [];
+        if (cost && Array.isArray(cost.multipliers)) {
+            for (const entry of cost.multipliers) {
+                if (!entry || typeof entry !== "object") continue;
+                const factor = finiteNumber(entry.factor);
+                if (factor === null || factor === 1) continue;
+                if (!entry.when || typeof entry.when !== "object") continue;
+                multipliers.push({ when: entry.when, factor });
+            }
+        }
+        models[item.id] = {
+            id: item.id,
+            canonicalId: typeof item.canonical_id === "string" ? item.canonical_id : "",
+            price: {
+                input,
+                output,
+                cacheRead: cacheRead === null ? 0 : cacheRead,
+                cacheWrite: cacheWrite === null ? 0 : cacheWrite,
+            },
+            multipliers,
+        };
+        count++;
+    }
+    if (!count) return null;
+    return { models, fetchedAt: finiteNumber(now) === null ? Date.now() : now };
+}
+
+function goModel(catalog, modelId) {
+    if (!catalog || !catalog.models || typeof catalog.models !== "object") return null;
+    if (typeof modelId !== "string" || !modelId) return null;
+    const models = catalog.models;
+    if (models[modelId]) return models[modelId];
+    const slash = modelId.lastIndexOf("/");
+    const tail = slash >= 0 ? modelId.slice(slash + 1) : modelId;
+    if (tail && models[tail]) return models[tail];
+    for (const key of Object.keys(models)) {
+        const entry = models[key];
+        if (!entry) continue;
+        if (entry.id === modelId || entry.canonicalId === modelId) return entry;
+        if (tail && (entry.id === tail || (entry.canonicalId && entry.canonicalId.endsWith("/" + tail)))) {
+            return entry;
+        }
+    }
+    return null;
+}
+
+function priceFromGoCatalog(catalog, modelId) {
+    const entry = goModel(catalog, modelId);
+    return entry && entry.price ? entry.price : null;
+}
+
 function priceFromCatalog(catalog, providerId, modelId) {
     for (const item of modelList(catalog)) {
         if (!item || item.providerID !== providerId) continue;
@@ -67,9 +156,20 @@ function priceFromCatalog(catalog, providerId, modelId) {
     return null;
 }
 
-function priceFor(providerId, modelId, catalog) {
-    const fallback = isDeepSeekModel(providerId, modelId) ? FALLBACK_PRICES[modelId] : null;
-    return priceFromCatalog(catalog, providerId, modelId) || fallback || null;
+function priceFor(providerId, modelId, catalog, goCatalog) {
+    if (isDeepSeekGo(providerId, modelId)) {
+        const fromGo = priceFromGoCatalog(goCatalog, modelId);
+        if (fromGo) return fromGo;
+        const fromLocal = priceFromCatalog(catalog, providerId, modelId);
+        if (fromLocal) return fromLocal;
+        return FALLBACK_PRICES[modelId] || null;
+    }
+    if (isDeepSeekApi(providerId, modelId)) {
+        const fromLocal = priceFromCatalog(catalog, providerId, modelId);
+        if (fromLocal) return fromLocal;
+        return FALLBACK_PRICES[modelId] || null;
+    }
+    return null;
 }
 
 function firstNumber(...values) {
@@ -98,8 +198,13 @@ function baseCost(tokens, price) {
     );
 }
 
-function adjustedCost(tokens, price, peak) {
-    return baseCost(tokens, price) * (peak ? 2 : 1);
+function multiplierOf(value) {
+    if (typeof value === "number" && Number.isFinite(value)) return value;
+    return value ? 2 : 1;
+}
+
+function adjustedCost(tokens, price, multiplier) {
+    return baseCost(tokens, price) * multiplierOf(multiplier);
 }
 
 module.exports = {
@@ -110,6 +215,9 @@ module.exports = {
     isDeepSeekApi,
     isDeepSeekModel,
     modelList,
+    parseGoCatalog,
+    goModel,
+    priceFromGoCatalog,
     priceFromCatalog,
     priceFor,
     baseCost,

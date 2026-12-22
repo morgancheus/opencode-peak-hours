@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.2.0
+
+- Use the live OpenCode Go model catalog (`https://opencode.ai/inference/go/v1/models`) for the Go provider:
+  prices come from each model's `cost.text`, and peak windows/multipliers are derived from its
+  `cost.multipliers` conditions (`utc_days`, `utc_hours`, `all`/`any`). The catalog is cached in the plugin
+  store, refreshed every 10 minutes (option `refreshMinutes`) and kept with the built-in fallback schedule/table.
+  New Go models and price/schedule changes apply without a plugin update. The official DeepSeek API provider
+  keeps its own local prices and schedule. The plugin now declares `capabilities = ["network"]` for this request.
+- Add option `hideBanner` and command `/peak-banner`: hide the warning banner above the composer and on the home
+  screen, leaving only the session header badge in the top-right corner. The choice is saved persistently.
+- New keys in all locale catalogs (`bannerCommandTitle`, `bannerCommandDesc`, `bannerHiddenTitle`,
+  `bannerHiddenDesc`, `bannerShownTitle`, `bannerShownDesc`).
+
 ## 1.1.0
 
 - Only activate for DeepSeek models on OpenCode Go (`opencode-go/deepseek-*`) and the official DeepSeek API

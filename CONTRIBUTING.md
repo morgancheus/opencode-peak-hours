@@ -23,7 +23,11 @@ RUNE_DIRS_ROOT=/tmp/oc-pkg-test \
 ## Guidelines
 
 - Keep the plugin zero-build and dependency-free: only built-in `@opencode/plugin` and `@opencode/ui`.
-- Do not add capabilities (`capabilities = []`): the plugin only reads the system clock and app language.
+- The only capability is `network` — used solely for `GET https://opencode.ai/inference/go/v1/models`
+  (Go prices, peak windows and multipliers). Do not add other capabilities or send user data.
+- Go prices and `cost.multipliers` conditions (`utc_days`, `utc_hours`, `all`/`any`) are read from the live
+  Go catalog; `gui/schedule.js` keeps the fallback schedule and `HOLIDAY_RANGES` (the catalog has no holidays).
+  Do not hardcode new Go prices or peak windows in the plugin — only update the fallback if necessary.
 - UI strings live in `gui/locales/<lang>.json`. When adding a key, add it to `en.json` first, then translate it
   into every locale listed in `test/schedule.test.js` (`OpenCode` language ids, including `zht` for Traditional Chinese).
 - Keep placeholders (`{{time}}`, `{{zone}}`, `{{remaining}}`, `{{windows}}`, `{{utc}}`, `{{h}}`, `{{m}}`) intact.

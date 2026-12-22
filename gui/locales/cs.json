@@ -22,5 +22,11 @@
   "statusTitleModelOff": "Peak hours are active",
   "statusDescModelOff": "The active model is not DeepSeek on OpenCode Go / DeepSeek API — ×2 billing does not apply.",
   "apiCost": "DeepSeek API: {{cost}}",
-  "apiCostPeak": "DeepSeek API ×2: {{cost}}"
+  "apiCostPeak": "DeepSeek API ×2: {{cost}}",
+  "bannerCommandTitle": "Peak hours: hide/show banner",
+  "bannerCommandDesc": "Hide the warning banner above the composer and on the home screen; only the session header badge stays in the top-right corner",
+  "bannerHiddenTitle": "Peak-hours banner hidden",
+  "bannerHiddenDesc": "Only the top-right session header badge is shown. Run /peak-banner to show the banner again.",
+  "bannerShownTitle": "Peak-hours banner shown",
+  "bannerShownDesc": "The banner is shown above the composer and on the home screen again."
 }

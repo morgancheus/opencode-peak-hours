@@ -28,5 +28,6 @@
   "bannerHiddenTitle": "Peak-hours banner hidden",
   "bannerHiddenDesc": "Only the top-right session header badge is shown. Run /peak-banner to show the banner again.",
   "bannerShownTitle": "Peak-hours banner shown",
-  "bannerShownDesc": "The banner is shown above the composer and on the home screen again."
+  "bannerShownDesc": "The banner is shown above the composer and on the home screen again.",
+  "bannerClose": "Hide the peak-hours banner (restore with /peak-banner)"
 }

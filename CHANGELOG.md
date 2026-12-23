@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1
+
+- Add a close (×) button to the warning banner above the composer and on the home screen: it hides the banner
+  persistently (same store flag as `/peak-banner`, which restores it). New locale key `bannerClose` in all 64
+  catalogs.
+
 ## 1.2.0
 
 - Use the live OpenCode Go model catalog (`https://opencode.ai/inference/go/v1/models`) for the Go provider:

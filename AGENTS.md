@@ -19,7 +19,7 @@ DeepSeek V4.1 Flash / V4 Pro на OpenCode Go и официальном DeepSeek
 - Тесты: `npm test` (21 тест: расписание, Go-каталог и правила, цены/стоимость, опции, гейт по модели, сверка 64 каталогов локалей и плейсхолдеров)
 - Проверка загрузки: `RUNE_DIRS_ROOT=/private/tmp/oc_peak_index /Applications/OpenCode.app/Contents/MacOS/OpenCode --plugin-dir ~/AI/opencode-peak-hours --plugin-index`
 - Установка: `rsync -a --delete ~/AI/opencode-peak-hours/gui/ ~/.config/opencode/plugins/peak-hours/`
-- Публикация: git push origin main, `gh release create v1.2.0`, `npm publish --access public`
+- Публикация: git push origin main, `gh release create v1.2.1`, `npm publish --access public`
 
 ## Правила и грабли
 
@@ -36,8 +36,9 @@ DeepSeek V4.1 Flash / V4 Pro на OpenCode Go и официальном DeepSeek
   input×input + (output+reasoning)×output + cache.read×cacheRead × множитель `schedule.factorAt(time.created, rule)`.
   `session.message.footer` берёт время шага через `Server.Resource(/api/session/<id>/message/<messageId>)`;
   итог сессии — пагинация `Server.RequestAsync`.
-- Баннер над композером и на Home скрывается при `snap.bannerHidden` (опция `hideBanner` или `/peak-banner`,
-  хранится в `Store` `bannerHidden`); бейдж `session.header` в правом верхнем углу остаётся.
+- Баннер над композером и на Home скрывается при `snap.bannerHidden` (кнопка × на баннере, опция `hideBanner`
+  или `/peak-banner`, хранится в `Store` `bannerHidden`); бейдж `session.header` в правом верхнем углу остаётся.
+  Кнопка × зовёт `hideBanner()` (тот же тост, что и `/peak-banner`; вернуть — `/peak-banner`).
 - Строки UI — в `gui/locales/<id>.json`: `en`, `ru` и 62 языка OpenCode Desktop (id из
   `Settings → Language`, включая `zht`). Ключи и плейсхолдеры обязаны совпадать с `en.json`.
 - `I18n.Date` для локальных окон, `I18n.List` для перечисления окон, подписи — `I18n.T`.

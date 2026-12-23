@@ -4,7 +4,7 @@
 const ui = require("@opencode/ui");
 
 function banner(props) {
-    const { text, home } = props;
+    const { text, home, onClose } = props;
     return ui.frame(
         {
             key: home ? "peak-home-banner" : "peak-session-banner",
@@ -74,6 +74,16 @@ function banner(props) {
                     noWrap: true,
                 }),
             ]),
+            ui.iconButton({
+                key: "peak-close",
+                icon: "close",
+                variant: "ghost",
+                size: "small",
+                color: "text-base",
+                label: text.bannerClose,
+                help: text.bannerClose,
+                onPress: onClose,
+            }),
         ],
     );
 }
@@ -124,14 +134,14 @@ function footerCost(text) {
     ]);
 }
 
-function sessionBanner(text) {
-    return ui.box({ key: "peak-session-wrap", w: "full", pb: 8 }, [banner({ text, home: false })]);
+function sessionBanner(text, onClose) {
+    return ui.box({ key: "peak-session-wrap", w: "full", pb: 8 }, [banner({ text, home: false, onClose })]);
 }
 
-function homeBanner(text) {
+function homeBanner(text, onClose) {
     return ui.box(
         { key: "peak-home-wrap", w: "full", align: "center", px: 24, pb: 12 },
-        [ui.box({ key: "peak-home-inner", w: "full", maxW: 760 }, [banner({ text, home: true })])],
+        [ui.box({ key: "peak-home-inner", w: "full", maxW: 760 }, [banner({ text, home: true, onClose })])],
     );
 }
 

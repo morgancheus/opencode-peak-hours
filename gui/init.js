@@ -259,6 +259,7 @@ module.exports = plugin.defineWindow((ctx) => {
             statusDescOff: T("statusDescOff", offArgs),
             statusTitleModelOff: T("statusTitleModelOff"),
             statusDescModelOff: T("statusDescModelOff"),
+            bannerClose: T("bannerClose"),
         };
     }
 
@@ -291,6 +292,21 @@ module.exports = plugin.defineWindow((ctx) => {
             variant: "default",
             icon: "clock",
             duration: 10,
+        });
+    }
+
+    function hideBanner() {
+        if (bannerHidden()) return;
+        try {
+            if (bannerPref) bannerPref.Set(true);
+        } catch (e) {}
+        refresh(true);
+        Toast.Show({
+            title: T("bannerHiddenTitle"),
+            description: T("bannerHiddenDesc"),
+            variant: "default",
+            icon: "clock",
+            duration: 8,
         });
     }
 
@@ -509,7 +525,7 @@ module.exports = plugin.defineWindow((ctx) => {
         order: 50,
         render: (view) => {
             if (!snap.peak || !snap.activeDeepSeek || snap.bannerHidden) return null;
-            return view.Memo("peak-session", memoVersion(), () => sessionBanner(texts()));
+            return view.Memo("peak-session", memoVersion(), () => sessionBanner(texts(), hideBanner));
         },
     });
 
@@ -520,7 +536,7 @@ module.exports = plugin.defineWindow((ctx) => {
         order: 100,
         render: (view) => {
             if (!snap.peak || !snap.activeDeepSeek || snap.bannerHidden) return null;
-            return view.Memo("peak-home", memoVersion(), () => homeBanner(texts()));
+            return view.Memo("peak-home", memoVersion(), () => homeBanner(texts(), hideBanner));
         },
     });
 

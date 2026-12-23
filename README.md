@@ -21,8 +21,9 @@ multiplier come from the live Go model catalog, so OpenCode changes apply withou
 - **In the session** — a yellow banner above the composer with the countdown, local time and the schedule.
 - **Home screen** — the same banner above the session list.
 - **Header badge** — compact `Peak ×2` while the window is active; stays visible even when the banner is hidden.
-- **Hideable banner** — option `hideBanner` or the `/peak-banner` command hides the warning banner above the
-  composer and on the home screen, leaving only the badge in the top-right session header.
+- **Hideable banner** — the close button on the banner, the `/peak-banner` command or the `hideBanner` option
+  hides the warning banner above the composer and on the home screen, leaving only the badge in the top-right
+  session header. The choice is saved persistently; `/peak-banner` shows the banner again.
 - Outside peak hours the plugin draws nothing.
 - **`/peak`** — toast with the current status, next change and schedule.
 - **Peak cost recalculation** — assistant turns of DeepSeek that ran during peak show the recalculated ×2 cost below the message (Go limit or DeepSeek API); during peak the session header badge also shows the session's total recalculated spend (peak turns ×2, off-peak ×1) computed from token counts. OpenCode reports `$0` for Go subscription turns and base off-peak cost for official API turns.

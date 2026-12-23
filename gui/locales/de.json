@@ -32,9 +32,11 @@
   "bannerClose": "Spitzenzeiten-Banner ausblenden (mit /peak-banner wiederherstellen)",
   "settingBannerTitle": "Banner mit Spitzenzeiten",
   "settingBannerDesc": "Zeigen Sie während der Hauptverkehrszeiten das Warnbanner über dem Chat-Eingang und auf dem Startbildschirm an",
-  "settingHeaderTitle": "Sitzungsheader während der Hauptverkehrszeiten",
-  "settingHeaderDesc": "Was in der Kopfzeile der Sitzung oben rechts angezeigt werden soll: nichts, das Peak ×2-Badge mit dem Countdown bis zum Ende des Peaks oder das Badge, den Countdown und die Sitzungsausgaben. Die Kosten von ×2 unter jeder Nachricht im Chat bleiben immer bestehen.",
+  "settingHeaderTitle": "Peak ×2-Badge im Sitzungsheader",
+  "settingHeaderDesc": "Zeigen Sie das kompakte Peak ×2-Badge mit dem Live-Countdown bis zum Ende des Peak-Fensters in der Kopfzeile der Sitzung oben rechts an",
   "headerModeOff": "Nichts",
   "headerModeBadge": "Abzeichen mit Countdown",
-  "headerModeFull": "Abzeichen, Countdown und Sitzungsausgaben"
+  "headerModeFull": "Abzeichen, Countdown und Sitzungsausgaben",
+  "settingHeaderCostTitle": "Sitzungsausgaben im Header",
+  "settingHeaderCostDesc": "Zeigen Sie die neu berechneten Gesamtausgaben der Sitzung neben dem Abzeichen an (Wechsel während der Hauptverkehrszeiten ×2, Nebenzeiten ×1). Die Kosten von ×2 unter jeder Nachricht im Chat bleiben immer bestehen."
 }

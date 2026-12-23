@@ -32,9 +32,11 @@
   "bannerClose": "Piilota ruuhka-aikojen banneri (palauta /peak-banner)",
   "settingBannerTitle": "Huipputuntien banneri",
   "settingBannerDesc": "Näytä varoitusbanneri chat-syötteen yläpuolella ja aloitusnäytössä ruuhka-aikoina",
-  "settingHeaderTitle": "Istunnon otsikko ruuhka-aikoina",
-  "settingHeaderDesc": "Mitä näytetään istunnon ylätunnisteessa: ei mitään, Peak ×2-merkki, jossa on lähtölaskenta ruuhkan loppuun, tai merkki, lähtölaskenta ja istunnon kulutus. Jokaisen chatin viestin alla oleva ×2 -hinta säilyy aina.",
+  "settingHeaderTitle": "Peak ×2 -merkki istunnon otsikossa",
+  "settingHeaderDesc": "Näytä kompakti Peak ×2 -merkki, jossa on reaaliaikainen lähtölaskenta huippuikkunan loppuun oikeassa yläkulmassa istunnon otsikossa",
   "headerModeOff": "Ei mitään",
   "headerModeBadge": "Tunnus, jossa on lähtölaskenta",
-  "headerModeFull": "Merkki, lähtölaskenta ja istunnon kulutus"
+  "headerModeFull": "Merkki, lähtölaskenta ja istunnon kulutus",
+  "settingHeaderCostTitle": "Istuntokulut otsikossa",
+  "settingHeaderCostDesc": "Näytä istunnon uudelleen laskettu kokonaiskulutus merkin vieressä (huippukierrokset ×2, ruuhkan ulkopuolella ×1). Jokaisen chatin viestin alla oleva ×2 -hinta säilyy aina."
 }

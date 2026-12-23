@@ -32,9 +32,11 @@
   "bannerClose": "Ukryj baner godzin szczytu (przywróć za pomocą /peak-banner)",
   "settingBannerTitle": "Baner godzin szczytu",
   "settingBannerDesc": "Wyświetlaj baner ostrzegawczy nad wejściem na czacie i na ekranie głównym w godzinach szczytu",
-  "settingHeaderTitle": "Nagłówek sesji w godzinach szczytu",
-  "settingHeaderDesc": "Co pokazać w nagłówku sesji w prawym górnym rogu: nic, plakietka Peak ×2 z odliczaniem do końca szczytu lub plakietka, odliczanie i wydatki na sesję. Koszt ×2 pod każdą wiadomością na czacie zawsze pozostaje niezmienny.",
+  "settingHeaderTitle": "Znaczek Peak ×2 w nagłówku sesji",
+  "settingHeaderDesc": "Pokaż kompaktową plakietkę Peak ×2 z odliczaniem na żywo do końca okna szczytowego w prawym górnym nagłówku sesji",
   "headerModeOff": "Nic",
   "headerModeBadge": "Odznaka z odliczaniem",
-  "headerModeFull": "Odznaka, odliczanie i wydatki na sesję"
+  "headerModeFull": "Odznaka, odliczanie i wydatki na sesję",
+  "settingHeaderCostTitle": "Wydatki na sesję w nagłówku",
+  "settingHeaderCostDesc": "Pokaż ponownie obliczone całkowite wydatki sesji obok plakietki (szczytowe zakręty ×2, poza szczytem ×1). Koszt ×2 pod każdą wiadomością na czacie zawsze pozostaje niezmienny."
 }

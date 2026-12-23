@@ -32,9 +32,11 @@
   "bannerClose": "Slėpti piko valandų reklamjuostę (atkurti naudojant /peak-banner)",
   "settingBannerTitle": "Piko valandų reklamjuostė",
   "settingBannerDesc": "Rodyti įspėjamąją reklamjuostę virš pokalbio įvesties ir pagrindiniame ekrane piko valandomis",
-  "settingHeaderTitle": "Seanso antraštė piko valandomis",
-  "settingHeaderDesc": "Ką rodyti viršutiniame dešiniajame seanso antraštėje: nieko, Peak ×2 ženklelis su atgaline atskaita iki piko pabaigos arba ženklelis, atgalinis skaičiavimas ir seanso išlaidos. ×2 kaina po kiekvienu pranešimu pokalbyje visada išlieka.",
+  "settingHeaderTitle": "Peak ×2 ženklelis seanso antraštėje",
+  "settingHeaderDesc": "Viršutiniame dešiniajame seanso antraštėje parodykite kompaktišką Peak ×2 ženklelį su tiesioginiu atgaliniu skaičiavimu iki piko lango pabaigos",
   "headerModeOff": "Nieko",
   "headerModeBadge": "Ženklas su atgaline atskaita",
-  "headerModeFull": "Ženklas, atgalinis skaičiavimas ir sesijos išlaidos"
+  "headerModeFull": "Ženklas, atgalinis skaičiavimas ir sesijos išlaidos",
+  "settingHeaderCostTitle": "Seanso išlaidos antraštėje",
+  "settingHeaderCostDesc": "Šalia ženklelio rodykite visas perskaičiuotas sesijos išlaidas (piko posūkiai ×2, ne piko metu ×1). ×2 kaina po kiekvienu pranešimu pokalbyje visada išlieka."
 }

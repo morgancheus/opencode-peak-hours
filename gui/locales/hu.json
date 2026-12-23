@@ -32,9 +32,11 @@
   "bannerClose": "A csúcsidőszaki szalaghirdetés elrejtése (visszaállítás a /peak-banner segítségével)",
   "settingBannerTitle": "Csúcsidő banner",
   "settingBannerDesc": "Jelenítse meg a figyelmeztető szalagot a csevegési bemenet felett és a főképernyőn csúcsidőben",
-  "settingHeaderTitle": "Munkamenet fejléc csúcsidőben",
-  "settingHeaderDesc": "Mit kell megjeleníteni a jobb felső munkamenet fejlécében: semmi, a Peak ×2 jelvény a csúcs végéig történő visszaszámlálással, vagy a jelvény, a visszaszámlálás és a munkamenet költése. A csevegésben az egyes üzenetek alatti ×2 költség mindig megmarad.",
+  "settingHeaderTitle": "Peak ×2 jelvény a munkamenet fejlécében",
+  "settingHeaderDesc": "Mutassa meg a kompakt Peak ×2 jelvényt az élő visszaszámlálással a csúcsablak végéig a munkamenet jobb felső fejlécében",
   "headerModeOff": "Semmi",
   "headerModeBadge": "Jelvény visszaszámlálóval",
-  "headerModeFull": "Jelvény, visszaszámlálás és munkamenet-költés"
+  "headerModeFull": "Jelvény, visszaszámlálás és munkamenet-költés",
+  "settingHeaderCostTitle": "Munkamenet-költés a fejlécben",
+  "settingHeaderCostDesc": "A munkamenet teljes újraszámított ráfordításának megjelenítése a jelvény mellett (csúcsfordulók ×2, csúcsidőn kívül ×1). A csevegésben az egyes üzenetek alatti ×2 költség mindig megmarad."
 }

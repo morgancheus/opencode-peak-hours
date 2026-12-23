@@ -643,15 +643,23 @@ module.exports = plugin.defineWindow((ctx) => {
         title: T("settingHeaderTitle"),
         description: T("settingHeaderDesc"),
         render: () =>
-            ui.select({
+            ui.switch({
                 key: "peak-setting-header",
-                value: headerMode(),
-                options: [
-                    { value: "off", label: T("headerModeOff") },
-                    { value: "badge", label: T("headerModeBadge") },
-                    { value: "full", label: T("headerModeFull") },
-                ],
-                onChange: (event) => setHeaderMode(event && event.value),
+                checked: headerMode() !== "off",
+                onChange: (event) => setHeaderMode(event && event.checked === true ? "badge" : "off"),
+            }),
+    });
+
+    ctx.AddSetting({
+        id: "peak-header-cost",
+        title: T("settingHeaderCostTitle"),
+        description: T("settingHeaderCostDesc"),
+        render: () =>
+            ui.switch({
+                key: "peak-setting-header-cost",
+                checked: headerMode() === "full",
+                disabled: headerMode() === "off",
+                onChange: (event) => setHeaderMode(event && event.checked === true ? "full" : "badge"),
             }),
     });
 

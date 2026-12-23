@@ -32,9 +32,11 @@
   "bannerClose": "Dölj banderollen med högtrafik (återställ med /peak-banner)",
   "settingBannerTitle": "Högtrafiktid banner",
   "settingBannerDesc": "Visa varningsbannern ovanför chatten och på startskärmen under rusningstid",
-  "settingHeaderTitle": "Sessionshuvud under rusningstid",
-  "settingHeaderDesc": "Vad som ska visas i sessionshuvudet uppe till höger: ingenting, Peak ×2-märket med nedräkningen till slutet av topp, eller märket, nedräkning och sessionsutgifterna. ×2-kostnaden under varje meddelande i chatten stannar alltid.",
+  "settingHeaderTitle": "Peak ×2-märket i sessionshuvudet",
+  "settingHeaderDesc": "Visa det kompakta Peak ×2-märket med livenedräkningen till slutet av toppfönstret i sessionshuvudet uppe till höger",
   "headerModeOff": "Ingenting",
   "headerModeBadge": "Märke med nedräkning",
-  "headerModeFull": "Märke, nedräkning och sessionsutgifter"
+  "headerModeFull": "Märke, nedräkning och sessionsutgifter",
+  "settingHeaderCostTitle": "Session spendera i rubriken",
+  "settingHeaderCostDesc": "Visa sessionens totala omräknade utgifter bredvid märket (toppvarv ×2, lågtrafik ×1). ×2-kostnaden under varje meddelande i chatten stannar alltid."
 }

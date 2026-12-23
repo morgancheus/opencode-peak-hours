@@ -32,9 +32,11 @@
   "bannerClose": "ピーク時間帯のバナーを非表示にする (/peak-banner で復元)",
   "settingBannerTitle": "ピーク時間帯のバナー",
   "settingBannerDesc": "ピーク時にチャット入力の上とホーム画面に警告バナーを表示します",
-  "settingHeaderTitle": "ピーク時のセッションヘッダー",
-  "settingHeaderDesc": "右上のセッション ヘッダーに表示する内容: 何も表示しません。ピーク終了までのカウントダウンを含む Peak ×2 バッジ、またはバッジ、カウントダウン、およびセッションの費用を表示します。チャット内の各メッセージの下の ×2 コストは常に残ります。",
+  "settingHeaderTitle": "セッションヘッダーのPeak ×2バッジ",
+  "settingHeaderDesc": "右上のセッション ヘッダーに、ピーク ウィンドウの終わりまでのライブ カウントダウンとともにコンパクトな Peak ×2 バッジを表示します",
   "headerModeOff": "何もない",
   "headerModeBadge": "カウントダウン付きバッジ",
-  "headerModeFull": "バッジ、カウントダウン、セッション費用"
+  "headerModeFull": "バッジ、カウントダウン、セッション費用",
+  "settingHeaderCostTitle": "ヘッダーのセッション費用",
+  "settingHeaderCostDesc": "再計算されたセッションの合計費用をバッジの横に表示します (ピークが ×2 に変わり、オフピーク × 1)。チャット内の各メッセージの下の ×2 コストは常に残ります。"
 }

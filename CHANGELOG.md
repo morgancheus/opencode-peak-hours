@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.2
+
+- Fix the session header setting in Settings › Plugins: the dropdown did not open (`ui.select` popped an empty
+  menu inside a plugin settings row). Replaced with two switches: show the `Peak ×2` badge with the live
+  countdown (on by default) and show the session's recalculated spend next to the badge (off by default).
+
 ## 1.2.1
 
 - Add a close (×) button to the warning banner above the chat input and on the home screen: it hides the banner

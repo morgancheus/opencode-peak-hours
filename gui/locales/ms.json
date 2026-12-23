@@ -32,9 +32,11 @@
   "bannerClose": "Sembunyikan sepanduk waktu puncak (pulihkan dengan /peak-banner)",
   "settingBannerTitle": "Sepanduk waktu puncak",
   "settingBannerDesc": "Tunjukkan sepanduk amaran di atas input sembang dan pada skrin utama semasa waktu sibuk",
-  "settingHeaderTitle": "Pengepala sesi semasa waktu puncak",
-  "settingHeaderDesc": "Perkara yang perlu ditunjukkan dalam pengepala sesi sebelah kanan atas: tiada apa-apa, lencana Peak ×2 dengan kira detik ke penghujung puncak, atau lencana, kira detik dan perbelanjaan sesi. Kos ×2 di bawah setiap mesej dalam sembang sentiasa kekal.",
+  "settingHeaderTitle": "Peak ×2 lencana dalam pengepala sesi",
+  "settingHeaderDesc": "Tunjukkan lencana Peak ×2 padat dengan undur langsung ke penghujung tetingkap puncak dalam pengepala sesi sebelah kanan atas",
   "headerModeOff": "tiada apa",
   "headerModeBadge": "Lencana dengan kira detik",
-  "headerModeFull": "Lencana, kira detik dan perbelanjaan sesi"
+  "headerModeFull": "Lencana, kira detik dan perbelanjaan sesi",
+  "settingHeaderCostTitle": "Perbelanjaan sesi dalam pengepala",
+  "settingHeaderCostDesc": "Tunjukkan jumlah perbelanjaan dikira semula sesi di sebelah lencana (puncak bertukar ×2, luar puncak ×1). Kos ×2 di bawah setiap mesej dalam sembang sentiasa kekal."
 }

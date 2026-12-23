@@ -32,9 +32,11 @@
   "bannerClose": "Ocultar el banner de horas pico (restaurar con /peak-banner)",
   "settingBannerTitle": "Pancarta de horas pico",
   "settingBannerDesc": "Mostrar el banner de advertencia encima de la entrada del chat y en la pantalla de inicio durante las horas pico",
-  "settingHeaderTitle": "Encabezado de sesión durante las horas pico",
-  "settingHeaderDesc": "Qué mostrar en el encabezado de la sesión superior derecha: nada, la insignia Peak ×2 con la cuenta regresiva hasta el final del pico, o la insignia, la cuenta regresiva y el gasto de la sesión. El costo ×2 debajo de cada mensaje en el chat siempre permanece.",
+  "settingHeaderTitle": "Peak ×2 insignia en el encabezado de la sesión",
+  "settingHeaderDesc": "Muestre la insignia compacta Peak ×2 con la cuenta regresiva en vivo hasta el final de la ventana pico en el encabezado de la sesión superior derecha.",
   "headerModeOff": "nada",
   "headerModeBadge": "Insignia con cuenta regresiva",
-  "headerModeFull": "Gasto de insignia, cuenta regresiva y sesión"
+  "headerModeFull": "Gasto de insignia, cuenta regresiva y sesión",
+  "settingHeaderCostTitle": "Gasto de sesión en el encabezado",
+  "settingHeaderCostDesc": "Muestre el gasto total recalculado de la sesión junto a la insignia (giros pico ×2, horario valle ×1). El costo ×2 debajo de cada mensaje en el chat siempre permanece."
 }

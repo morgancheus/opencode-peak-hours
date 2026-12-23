@@ -32,9 +32,11 @@
   "bannerClose": "Skryť banner so špičkou (obnoviť pomocou /peak-banner)",
   "settingBannerTitle": "Banner so špičkou",
   "settingBannerDesc": "Zobrazte výstražný pruh nad vstupom do rozhovoru a na domovskej obrazovke počas špičky",
-  "settingHeaderTitle": "Hlavička relácie počas špičky",
-  "settingHeaderDesc": "Čo sa má zobraziť v hlavičke relácie vpravo hore: nič, odznak Peak ×2 s odpočítavaním do konca vrcholu alebo odznak, odpočítavanie a výdavky na reláciu. Cena ×2 pod každou správou v chate vždy zostáva.",
+  "settingHeaderTitle": "Odznak Peak ×2 v hlavičke relácie",
+  "settingHeaderDesc": "Ukážte kompaktný odznak Peak ×2 so živým odpočítavaním do konca okna maxima v hlavičke relácie vpravo hore",
   "headerModeOff": "Nič",
   "headerModeBadge": "Odznak s odpočítavaním",
-  "headerModeFull": "Odznak, odpočítavanie a výdavky na reláciu"
+  "headerModeFull": "Odznak, odpočítavanie a výdavky na reláciu",
+  "settingHeaderCostTitle": "Výdavky na reláciu v hlavičke",
+  "settingHeaderCostDesc": "Zobrazte celkové prepočítané výdavky relácie vedľa odznaku (špička sa zmení na ×2, mimo špičky ×1). Cena ×2 pod každou správou v chate vždy zostáva."
 }

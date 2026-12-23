@@ -32,9 +32,11 @@
   "bannerClose": "Eng yuqori soatlar bannerini yashirish (/peak-banner bilan tiklang)",
   "settingBannerTitle": "Eng yuqori soatlar banneri",
   "settingBannerDesc": "Ogohlantirish bannerini chat yozuvi tepasida va eng yuqori soatlarda bosh ekranda ko'rsating",
-  "settingHeaderTitle": "Seans sarlavhasi eng yuqori soatlarda",
-  "settingHeaderDesc": "Yuqori oʻngdagi seans sarlavhasida nima koʻrsatilishi kerak: hech narsa, choʻqqisining oxirigacha ortga hisoblangan Peak ×2 nishoni yoki nishon, ortga hisoblash va sessiya sarfi. Suhbatdagi har bir xabar ostidagi ×2 narxi doimo saqlanib qoladi.",
+  "settingHeaderTitle": "Seans sarlavhasida Peak ×2 nishoni",
+  "settingHeaderDesc": "Yuqori oʻngdagi sessiya sarlavhasida yuqori oynaning oxirigacha jonli teskari sanashli ixcham Peak ×2 nishonini koʻrsating.",
   "headerModeOff": "Hech narsa",
   "headerModeBadge": "Orqaga hisoblash bilan nishon",
-  "headerModeFull": "Nishon, ortga hisoblash va seans sarfi"
+  "headerModeFull": "Nishon, ortga hisoblash va seans sarfi",
+  "settingHeaderCostTitle": "Sarlavhada sessiya sarfi",
+  "settingHeaderCostDesc": "Nishon yonida sessiyaning jami qayta hisoblangan sarfini koʻrsating (choʻqqi burilish ×2, yuqori choʻqqidan tashqari ×1). Suhbatdagi har bir xabar ostidagi ×2 narxi doimo saqlanib qoladi."
 }

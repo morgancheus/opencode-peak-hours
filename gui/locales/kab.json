@@ -32,9 +32,11 @@
   "bannerClose": "Ffeg-d abaner n yiwazat n wussan (erẓem-it s /peak-banner)",
   "settingBannerTitle": "Aɣab n yiswiyen n tewwurt",
   "settingBannerDesc": "Sken-d aɣawas n uqqaṛ fell-as i uɣewwaṛ n ubiwis n tmusni d deg uɣbel amenzu deg yiwet n tsɛa n uɣebbar",
-  "settingHeaderTitle": "Aɣerbaz n tɣimit deg yiwet n tsaɛet n uɣelluy",
-  "settingHeaderDesc": "Acu ara d-nebder deg uqerru n ugraw ɣer uɣref awezlan: acemma, atig Peak ×2 s uḥsab n tikkelt armi d taggara n ubrid, neɣ atig, uḥsab n tikkelt akked isefṛaḍ n ugraw. Aɣres ×2 seddaw yal izen deg uɣawas yeqqim yal ass.",
+  "settingHeaderTitle": "Isemar Peak ×2 deg uqerru n tɣimit",
+  "settingHeaderDesc": "Sken tewriqt tametwast Peak ×2 s uḥsab ameqqran ar taggara n ubrid n uɣilif deg uqerru n uḍfaṛ n tɣimit deg uɣlaf ayeffus",
   "headerModeOff": "Acemma",
   "headerModeBadge": "Tazna s uḥsab n tikkelt",
-  "headerModeFull": "Tawizit, amuddu d wazal n uɣawas"
+  "headerModeFull": "Tawizit, amuddu d wazal n uɣawas",
+  "settingHeaderCostTitle": "Iswi n teɣli n tnezzit deg uqerruy",
+  "settingHeaderCostDesc": "Sken annect n ufeǧǧi i yettuhseb-d tikelt-nniḍen n tɣimit tikli n tewwurt (tazwart tebḍu ×2, deg tallit ur nelli ara tazwart ×1). Anewaḍ ×2 seddaw yal izen deg uɣawas yeqqim dayem."
 }

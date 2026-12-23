@@ -19,7 +19,7 @@ DeepSeek V4.1 Flash / V4 Pro на OpenCode Go и официальном DeepSeek
 - Тесты: `npm test` (21 тест: расписание, Go-каталог и правила, цены/стоимость, опции, гейт по модели, сверка 64 каталогов локалей и плейсхолдеров)
 - Проверка загрузки: `RUNE_DIRS_ROOT=/private/tmp/oc_peak_index /Applications/OpenCode.app/Contents/MacOS/OpenCode --plugin-dir ~/AI/opencode-peak-hours --plugin-index`
 - Установка: `rsync -a --delete ~/AI/opencode-peak-hours/gui/ ~/.config/opencode/plugins/peak-hours/`
-- Публикация: git push origin main, `gh release create v1.2.1`, `npm publish --access public`
+- Публикация: git push origin main, `gh release create v1.2.2`, `npm publish --access public`
 
 ## Правила и грабли
 
@@ -44,8 +44,11 @@ DeepSeek V4.1 Flash / V4 Pro на OpenCode Go и официальном DeepSeek
   `full` — бейдж с таймером + расход сессии (`ensureSessionSpend`, пагинация `/api/session/<id>/message`
   только при `full`). Сигнатура пика в `signatureOf` включает секунды, когда шапка не `off` (таймер тикает
   раз в секунду); подписи баннера по-прежнему в минутах. Стоимость ×2 под каждым сообщением
-  (`session.message.footer`) остаётся всегда. Выбор в Settings › Plugins (`ctx.AddSetting`):
-  переключатель плашки (`bannerSetting`) и select режима шапки (`headerSetting`), после смены — `Refresh()`.
+  (`session.message.footer`) остаётся всегда. Выбор в Settings › Plugins (`ctx.AddSetting`) — только
+  переключатели `ui.switch`: плашка (`peak-banner`), бейдж шапки (`peak-header`: on=`badge`/off=`off`) и
+  расход в шапке (`peak-header-cost`: on=`full`/off=`badge`, disabled при `off`). **Грабли:** `ui.select` в
+  `AddSetting`-строке не раскрывается (popup-menu в дереве с нулевым rect, пункты не видны) — 1.2.2 заменил
+  select на два `ui.switch`. После смены — `Refresh()` строк.
 - Все UI-строки переведены во все 64 локали (`ru`/`en` вручную, остальные Google Translate / MyMemory для `kab`).
 - Строки UI — в `gui/locales/<id>.json`: `en`, `ru` и 62 языка OpenCode Desktop (id из
   `Settings → Language`, включая `zht`). Ключи и плейсхолдеры обязаны совпадать с `en.json`.

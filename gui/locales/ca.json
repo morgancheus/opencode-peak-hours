@@ -32,9 +32,11 @@
   "bannerClose": "Amaga el bàner de les hores punta (restaura amb /peak-banner)",
   "settingBannerTitle": "Bandera de les hores punta",
   "settingBannerDesc": "Mostra el bàner d'advertència a sobre de l'entrada del xat i a la pantalla d'inici durant les hores punta",
-  "settingHeaderTitle": "Capçalera de la sessió durant les hores punta",
-  "settingHeaderDesc": "Què s'ha de mostrar a la capçalera de la sessió superior dreta: res, la insígnia Peak ×2 amb el compte enrere fins al final del pic, o la insígnia, el compte enrere i la despesa de la sessió. El cost ×2 de cada missatge del xat sempre es manté.",
+  "settingHeaderTitle": "Insígnia Peak ×2 a la capçalera de la sessió",
+  "settingHeaderDesc": "Mostra la insígnia compacta Peak ×2 amb el compte enrere en directe fins al final de la finestra màxima a la capçalera de la sessió superior dreta",
   "headerModeOff": "Res",
   "headerModeBadge": "Insígnia amb compte enrere",
-  "headerModeFull": "Insígnia, compte enrere i despeses de sessió"
+  "headerModeFull": "Insígnia, compte enrere i despeses de sessió",
+  "settingHeaderCostTitle": "Passa de sessió a la capçalera",
+  "settingHeaderCostDesc": "Mostra la despesa total recalculada de la sessió al costat de la insígnia (turns màxims ×2, hores baixes ×1). El cost ×2 de cada missatge del xat sempre es manté."
 }

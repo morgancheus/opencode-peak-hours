@@ -32,9 +32,11 @@
   "bannerClose": "Goym merkið um hátíðartímar (endurnýggja við /peak-banner)",
   "settingBannerTitle": "Merki fyri hámarkstíðir",
   "settingBannerDesc": "Vís ávaringarmerkið omanfyri kjakinntøkuna og á heimasíðuni í hátíðartíð",
-  "settingHeaderTitle": "Setuhøvd í hátíðartíð",
-  "settingHeaderDesc": "Hvat skal vísast í setuhøvdinum ovast til høgru: einki, Peak ×2 merkið við niðurteljingini til endan á toppinum, ella merkið, niðurteljingin og setuútreiðslurnar. ×2 kostnaðurin undir hvørjum boðum í kjakinum heldur seg altíð.",
+  "settingHeaderTitle": "Peak ×2 merki í setuhøvdinum",
+  "settingHeaderDesc": "Vís kompakta Peak ×2 merkið við beinleiðis niðurteljingini til endan av toppvindeyganum í setuhøvdinum ovast til høgru",
   "headerModeOff": "Onki",
   "headerModeBadge": "Merki við niðurteljing",
-  "headerModeFull": "Merki, niðurteljing og setuútreiðslur"
+  "headerModeFull": "Merki, niðurteljing og setuútreiðslur",
+  "settingHeaderCostTitle": "Setuútreiðslur í yvirskriftini",
+  "settingHeaderCostDesc": "Vís samlaðu umroknaðu útreiðslurnar hjá setuni við síðuna av merkinum (topp vendir ×2, off-peak ×1). ×2 kostnaðurin undir hvørjum boðum í kjakinum heldur seg altíð."
 }

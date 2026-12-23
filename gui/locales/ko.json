@@ -32,9 +32,11 @@
   "bannerClose": "피크 시간대 배너 숨기기(/peak-banner로 복원)",
   "settingBannerTitle": "피크타임 배너",
   "settingBannerDesc": "피크 시간대에는 채팅 입력 위와 홈 화면에 경고 배너 표시",
-  "settingHeaderTitle": "피크 시간대의 세션 헤더",
-  "settingHeaderDesc": "오른쪽 상단 세션 헤더에 표시할 내용: 없음, 피크 종료까지의 카운트다운이 포함된 Peak ×2 배지 또는 배지, 카운트다운 및 세션 지출. 채팅의 각 메시지 아래에 있는 ×2 비용은 항상 유지됩니다.",
+  "settingHeaderTitle": "세션 헤더의 Peak ×2 배지",
+  "settingHeaderDesc": "오른쪽 상단 세션 헤더에 피크 창 끝까지 실시간 카운트다운이 포함된 간단한 Peak ×2 배지 표시",
   "headerModeOff": "아무것도",
   "headerModeBadge": "카운트다운이 포함된 배지",
-  "headerModeFull": "배지, 카운트다운 및 세션 지출"
+  "headerModeFull": "배지, 카운트다운 및 세션 지출",
+  "settingHeaderCostTitle": "헤더의 세션 지출",
+  "settingHeaderCostDesc": "배지 옆에 세션의 다시 계산된 총 지출을 표시합니다(피크 회전율 ×2, 비수기 ×1). 채팅의 각 메시지 아래에 있는 ×2 비용은 항상 유지됩니다."
 }

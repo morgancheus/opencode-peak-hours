@@ -32,9 +32,11 @@
   "bannerClose": "Iň ýokary sagat bannerini gizläň (/peak-banner bilen dikeldiň)",
   "settingBannerTitle": "Iň ýokary derejeli banner",
   "settingBannerDesc": "Duýduryş bannerini iň ýokary wagtlarda söhbet girişiniň üstünde we baş ekranda görkeziň",
-  "settingHeaderTitle": "Iň ýokary sagatda sessiýa sözbaşy",
-  "settingHeaderDesc": "Rightokarky sag sessiýanyň sözbaşysynda näme görkezmeli: hiç zat, pikiň ahyryna çenli sanalýan Peak ×2 nyşany, ýa-da nyşan, sanalýan we sessiýa geçirýän zat. Söhbetdäki her habaryň aşagyndaky ×2 bahasy hemişe galýar.",
+  "settingHeaderTitle": "Sessiýanyň sözbaşysynda pik ×2 nyşany",
+  "settingHeaderDesc": "Topokarky sag sessiýa sözbaşysynda iň ýokary penjiräniň ahyryna çenli göni sanalýan ykjam Peak ×2 nyşanyny görkeziň",
   "headerModeOff": "Hiç zat",
   "headerModeBadge": "Sanalýan nyşan",
-  "headerModeFull": "Nyşan, sanamak we sessiýa çykdajylary"
+  "headerModeFull": "Nyşan, sanamak we sessiýa çykdajylary",
+  "settingHeaderCostTitle": "Sessiýa sözbaşyda geçirilýär",
+  "settingHeaderCostDesc": "Nyşanyň gapdalynda sessiýanyň umumy hasaplanan çykdajylaryny görkeziň (pik öwrülişi ×2, iň ýokary derejeli × 1). Söhbetdäki her habaryň aşagyndaky ×2 bahasy hemişe galýar."
 }

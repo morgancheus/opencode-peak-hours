@@ -32,9 +32,11 @@
   "bannerClose": "Skrij pasico s prometnimi konicami (obnovi z /peak-banner)",
   "settingBannerTitle": "Pasica za največje obremenitve",
   "settingBannerDesc": "Pokažite opozorilno pasico nad vnosom klepeta in na začetnem zaslonu v času največje obremenitve",
-  "settingHeaderTitle": "Glava seje med konicami",
-  "settingHeaderDesc": "Kaj prikazati v zgornji desni glavi seje: nič, značka Peak ×2 z odštevanjem do konca največje vrednosti ali značka, odštevanje in poraba seje. Cena ×2 pod vsakim sporočilom v klepetu vedno ostane.",
+  "settingHeaderTitle": "Značka Peak ×2 v glavi seje",
+  "settingHeaderDesc": "Pokažite kompaktno značko Peak ×2 z odštevanjem v živo do konca najvišjega okna v zgornji desni glavi seje",
   "headerModeOff": "nič",
   "headerModeBadge": "Značka z odštevanjem",
-  "headerModeFull": "Značka, odštevanje in poraba seje"
+  "headerModeFull": "Značka, odštevanje in poraba seje",
+  "settingHeaderCostTitle": "Poraba seje v glavi",
+  "settingHeaderCostDesc": "Prikaži skupno preračunano porabo seje poleg značke (vrti največ ×2, izven konic ×1). Cena ×2 pod vsakim sporočilom v klepetu vedno ostane."
 }

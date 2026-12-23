@@ -32,9 +32,11 @@
   "bannerClose": "Skjul peak-time banner (gjenopprett med /peak-banner)",
   "settingBannerTitle": "Peak-time banner",
   "settingBannerDesc": "Vis advarselsbanneret over chat-inngangen og på startskjermen i rushtiden",
-  "settingHeaderTitle": "Øktoverskrift i rushtiden",
-  "settingHeaderDesc": "Hva du skal vise øverst til høyre for økten: ingenting, Peak ×2-merket med nedtellingen til slutten av toppen, eller merket, nedtellingen og øktforbruket. ×2-kostnaden under hver melding i chatten forblir alltid.",
+  "settingHeaderTitle": "Peak ×2-merket i øktoverskriften",
+  "settingHeaderDesc": "Vis det kompakte Peak ×2-merket med live-nedtellingen til slutten av toppvinduet i toppteksten øverst til høyre",
   "headerModeOff": "Ingenting",
   "headerModeBadge": "Merke med nedtelling",
-  "headerModeFull": "Merke, nedtelling og øktforbruk"
+  "headerModeFull": "Merke, nedtelling og øktforbruk",
+  "settingHeaderCostTitle": "Øktforbruk i overskriften",
+  "settingHeaderCostDesc": "Vis øktens totale omkalkulerte forbruk ved siden av merket (peak turns ×2, off-peak ×1). ×2-kostnaden under hver melding i chatten forblir alltid."
 }

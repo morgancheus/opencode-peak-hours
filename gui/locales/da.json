@@ -32,9 +32,11 @@
   "bannerClose": "Skjul spidsbelastningsbanneret (gendan med /peak-banner)",
   "settingBannerTitle": "Banner for spidsbelastningstimer",
   "settingBannerDesc": "Vis advarselsbanneret over chatinputtet og på startskærmen i myldretiden",
-  "settingHeaderTitle": "Sessionsoverskrift i myldretiden",
-  "settingHeaderDesc": "Hvad der skal vises i sessionsoverskriften øverst til højre: ingenting, Peak ×2-mærket med nedtællingen til slutningen af ​​peak, eller badget, nedtællingen og sessionsforbruget. ×2-prisen under hver besked i chatten forbliver altid.",
+  "settingHeaderTitle": "Peak ×2 badge i sessionens overskrift",
+  "settingHeaderDesc": "Vis det kompakte Peak ×2-badge med live-nedtællingen til slutningen af topvinduet i sessionsoverskriften øverst til højre",
   "headerModeOff": "Intet",
   "headerModeBadge": "Badge with countdown",
-  "headerModeFull": "Badge, nedtælling og sessionsforbrug"
+  "headerModeFull": "Badge, nedtælling og sessionsforbrug",
+  "settingHeaderCostTitle": "Sessionsforbrug i overskriften",
+  "settingHeaderCostDesc": "Vis sessionens samlede genberegnet forbrug ved siden af badget (peak turns ×2, off-peak ×1). ×2-prisen under hver besked i chatten forbliver altid."
 }

@@ -32,9 +32,11 @@
   "bannerClose": "ከፍተኛ-ሰዓቶችን ባነር ደብቅ (በ/peak-banner ወደነበረበት ይመልሱ)",
   "settingBannerTitle": "ከፍተኛ-ሰዓታት ባነር",
   "settingBannerDesc": "የማስጠንቀቂያ ባነር ከቻት ግቤት በላይ እና በመነሻ ስክሪኑ ላይ በከፍተኛ ሰአታት አሳይ",
-  "settingHeaderTitle": "በከፍተኛ ሰዓታት ውስጥ የክፍለ-ጊዜው ራስጌ",
-  "settingHeaderDesc": "በላይኛው ቀኝ የክፍለ-ጊዜ ራስጌ ላይ ምን እንደሚታይ፡ ምንም ነገር የለም፣ የPeak ×2 ባጅ ከቁጠባ እስከ ጫፍ መጨረሻ፣ ወይም ባጅ፣ ቆጠራ እና የክፍለ ጊዜው ወጪ። በቻቱ ውስጥ በእያንዳንዱ መልእክት ስር ያለው ×2 ወጪ ሁል ጊዜ ይቆያል።",
+  "settingHeaderTitle": "Peak ×2 ባጅ በክፍለ-ጊዜው ራስጌ ውስጥ",
+  "settingHeaderDesc": "የታመቀ Peak ×2 ባጅ ከላይ በቀኝ በኩል ባለው የክፍለ-ጊዜ ራስጌ ላይ በቀጥታ ቆጠራ እስከ ከፍተኛው መስኮቱ መጨረሻ ድረስ አሳይ።",
   "headerModeOff": "ምንም",
   "headerModeBadge": "ቆጠራ ያለው ባጅ",
-  "headerModeFull": "ባጅ፣ ቆጠራ እና የክፍለ ጊዜ ወጪ"
+  "headerModeFull": "ባጅ፣ ቆጠራ እና የክፍለ ጊዜ ወጪ",
+  "settingHeaderCostTitle": "የክፍለ-ጊዜ ወጪ በርዕሱ ውስጥ",
+  "settingHeaderCostDesc": "የክፍለ-ጊዜውን አጠቃላይ የተሰላ ወጪ ከባጁ ቀጥሎ አሳይ (ከፍተኛ መዞር ×2፣ ከጫፍ ውጪ ×1)። በቻቱ ውስጥ በእያንዳንዱ መልእክት ስር ያለው ×2 ወጪ ሁል ጊዜ ይቆያል።"
 }

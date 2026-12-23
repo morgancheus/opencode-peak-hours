@@ -32,9 +32,11 @@
   "bannerClose": "Nascondi il banner delle ore di punta (ripristina con /peak-banner)",
   "settingBannerTitle": "Banner nelle ore di punta",
   "settingBannerDesc": "Mostra il banner di avviso sopra l'input della chat e nella schermata iniziale durante le ore di punta",
-  "settingHeaderTitle": "Intestazione della sessione durante le ore di punta",
-  "settingHeaderDesc": "Cosa mostrare nell'intestazione della sessione in alto a destra: niente, il badge Peak ×2 con il conto alla rovescia fino alla fine del picco, oppure il badge, il conto alla rovescia e la spesa della sessione. Il costo ×2 sotto ogni messaggio nella chat rimane sempre.",
+  "settingHeaderTitle": "Badge Peak ×2 nell'intestazione della sessione",
+  "settingHeaderDesc": "Mostra il badge compatto Peak ×2 con il conto alla rovescia in tempo reale fino alla fine della finestra di picco nell'intestazione della sessione in alto a destra",
   "headerModeOff": "Niente",
   "headerModeBadge": "Badge con conto alla rovescia",
-  "headerModeFull": "Badge, conto alla rovescia e spesa della sessione"
+  "headerModeFull": "Badge, conto alla rovescia e spesa della sessione",
+  "settingHeaderCostTitle": "Spesa della sessione nell'intestazione",
+  "settingHeaderCostDesc": "Mostra la spesa totale ricalcolata della sessione accanto al badge (turni di punta ×2, orari non di punta ×1). Il costo ×2 sotto ogni messaggio nella chat rimane sempre."
 }

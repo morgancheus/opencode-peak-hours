@@ -32,9 +32,11 @@
   "bannerClose": "Kuzhat ar banniel eurioù kreñv (adderaouekaat gant /peak-banner)",
   "settingBannerTitle": "Banniel an eurioù kreñv",
   "settingBannerDesc": "Diskouez ar banniel diwall a-us d'an enankad flapañ ha war ar skramm pennañ e-pad an eurioù kreñv",
-  "settingHeaderTitle": "Pennad ar c'hendalc'h e-pad an eurioù kreñv",
-  "settingHeaderDesc": "Petra diskouez e pennad ar c'henstrivadeg a-zehoù uhelañ : netra, ar merk Peak ×2 gant ar c'hontadennoù en-dro betek fin ar pik, pe ar merk, ar c'hontadennoù en-dro hag ar prantad dispignet. Chom a ra bepred ar c'houst ×2 dindan pep kemennadenn er flap.",
+  "settingHeaderTitle": "Peak ×2 badge e penn an dalc'h",
+  "settingHeaderDesc": "Diskouez ar merk bihan Peak ×2 gant ar c'hontadennoù en-dro betek fin ar prenestr uhelañ e penn ar c'henstrivadeg a-zehoù uhelañ",
   "headerModeOff": "Netra",
   "headerModeBadge": "Merk gant kontadennoù en-dro",
-  "headerModeFull": "Badge, kontañ en-dro ha dispignoù ar c'hentelioù"
+  "headerModeFull": "Badge, kontañ en-dro ha dispignoù ar c'hentelioù",
+  "settingHeaderCostTitle": "Tremen an dalc'h en talbenn",
+  "settingHeaderCostDesc": "Diskouez hollad dispignoù adreizhet ar c'hentelioù e-kichen ar merk (troioù uhelañ ×2, e-maez uhelañ ×1). Chom a ra bepred ar c'houst ×2 dindan pep kemennadenn er flap."
 }

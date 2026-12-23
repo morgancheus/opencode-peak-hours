@@ -32,9 +32,11 @@
   "bannerClose": "Fela álagstímaborðann (endurheimta með /peak-banner)",
   "settingBannerTitle": "Háannatíma borði",
   "settingBannerDesc": "Sýndu viðvörunarborðann fyrir ofan spjallinntakið og á heimaskjánum á álagstímum",
-  "settingHeaderTitle": "Fundarhaus á álagstímum",
-  "settingHeaderDesc": "Hvað á að sýna í hausnum efst til hægri: ekkert, Peak ×2 merkið með niðurtalningu til loka hámarks, eða merkið, niðurtalning og lotueyðsla. ×2 kostnaðurinn undir hverjum skilaboðum í spjallinu helst alltaf.",
+  "settingHeaderTitle": "Peak ×2 merki í fundarhaus",
+  "settingHeaderDesc": "Sýndu fyrirferðarlítið Peak ×2 merkið með niðurtalningu í beinni til enda hámarksgluggans í efsta hægra setuhausnum",
   "headerModeOff": "Ekkert",
   "headerModeBadge": "Merki með niðurtalningu",
-  "headerModeFull": "Merki, niðurtalning og lotueyðsla"
+  "headerModeFull": "Merki, niðurtalning og lotueyðsla",
+  "settingHeaderCostTitle": "Fundareyðsla í hausnum",
+  "settingHeaderCostDesc": "Sýndu endurreiknað heildareyðslu lotunnar við hlið merkið (hámarkssnúningar ×2, utan hámarks ×1). ×2 kostnaðurinn undir hverjum skilaboðum í spjallinu helst alltaf."
 }

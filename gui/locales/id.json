@@ -32,9 +32,11 @@
   "bannerClose": "Sembunyikan spanduk jam sibuk (pulihkan dengan /peak-banner)",
   "settingBannerTitle": "Spanduk jam sibuk",
   "settingBannerDesc": "Tampilkan spanduk peringatan di atas masukan obrolan dan di layar beranda selama jam sibuk",
-  "settingHeaderTitle": "Header sesi selama jam sibuk",
-  "settingHeaderDesc": "Apa yang harus ditampilkan di header sesi kanan atas: tidak ada, lencana Peak ×2 dengan hitungan mundur hingga akhir puncak, atau lencana, hitungan mundur, dan pembelanjaan sesi. Biaya ×2 di bawah setiap pesan dalam obrolan selalu tetap.",
+  "settingHeaderTitle": "Peak ×2 lencana di header sesi",
+  "settingHeaderDesc": "Tampilkan lencana Peak ×2 yang ringkas dengan hitungan mundur langsung hingga akhir jendela puncak di header sesi kanan atas",
   "headerModeOff": "Tidak ada",
   "headerModeBadge": "Lencana dengan hitung mundur",
-  "headerModeFull": "Lencana, hitung mundur, dan pembelanjaan sesi"
+  "headerModeFull": "Lencana, hitung mundur, dan pembelanjaan sesi",
+  "settingHeaderCostTitle": "Sesi dihabiskan di header",
+  "settingHeaderCostDesc": "Tampilkan total pembelanjaan sesi yang dihitung ulang di sebelah lencana (putaran puncak ×2, di luar jam sibuk ×1). Biaya ×2 di bawah setiap pesan dalam obrolan selalu tetap."
 }

@@ -32,9 +32,11 @@
   "bannerClose": "Fshih banderolën e orëve të pikut (rivendos me /peak-banner)",
   "settingBannerTitle": "Flamuri i orëve të pikut",
   "settingBannerDesc": "Shfaqni banerin paralajmërues mbi hyrjen e bisedës dhe në ekranin bazë gjatë orëve të pikut",
-  "settingHeaderTitle": "Titulli i sesionit gjatë orëve të pikut",
-  "settingHeaderDesc": "Çfarë duhet të shfaqet në kokën e sesionit lart djathtas: asgjë, distinktivi Peak ×2 me numërimin mbrapsht deri në fund të kulmit, ose distinktivin, numërimin mbrapsht dhe shpenzimet e sesionit. Kostoja ×2 nën çdo mesazh në bisedë mbetet gjithmonë.",
+  "settingHeaderTitle": "Distinktivi Peak ×2 në kokën e sesionit",
+  "settingHeaderDesc": "Shfaq distinktivin kompakt Peak ×2 me numërimin mbrapsht drejtpërdrejt deri në fund të dritares së pikut në kokën e sesionit lart djathtas",
   "headerModeOff": "Asgjë",
   "headerModeBadge": "Distinktiv me numërimin mbrapsht",
-  "headerModeFull": "Distinktivi, numërimi mbrapsht dhe shpenzimi i sesionit"
+  "headerModeFull": "Distinktivi, numërimi mbrapsht dhe shpenzimi i sesionit",
+  "settingHeaderCostTitle": "Shpenzimet e sesionit në kokë",
+  "settingHeaderCostDesc": "Trego shpenzimet totale të rillogaritura të sesionit pranë distinktivit (pika kthehet ×2, jashtë pikut ×1). Kostoja ×2 nën çdo mesazh në bisedë mbetet gjithmonë."
 }

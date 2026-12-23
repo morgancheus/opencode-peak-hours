@@ -32,9 +32,11 @@
   "bannerClose": "Yoğun saatler başlığını gizleyin (/peak-banner ile geri yükleyin)",
   "settingBannerTitle": "Yoğun saatler banner'ı",
   "settingBannerDesc": "Yoğun saatlerde uyarı başlığını sohbet girişinin üstünde ve ana ekranda gösterin",
-  "settingHeaderTitle": "Yoğun saatlerde oturum başlığı",
-  "settingHeaderDesc": "Sağ üst oturum başlığında ne gösterilecek: hiçbir şey, zirvenin sonuna doğru geri sayımı gösteren Peak ×2 rozeti veya rozet, geri sayım ve oturum harcaması. Sohbetteki her mesajın altındaki ×2 ücreti her zaman aynı kalır.",
+  "settingHeaderTitle": "Oturum başlığında Peak ×2 rozeti",
+  "settingHeaderDesc": "Sağ üst oturum başlığında yoğun pencerenin sonuna kadar canlı geri sayım içeren kompakt Peak ×2 rozetini gösterin",
   "headerModeOff": "Hiç bir şey",
   "headerModeBadge": "Geri sayımlı rozet",
-  "headerModeFull": "Rozet, geri sayım ve oturum harcaması"
+  "headerModeFull": "Rozet, geri sayım ve oturum harcaması",
+  "settingHeaderCostTitle": "Başlıkta oturum harcaması",
+  "settingHeaderCostDesc": "Oturumun yeniden hesaplanan toplam harcamasını rozetin yanında gösterin (yoğun dönüşler ×2, yoğun olmayan dönemler ×1). Sohbetteki her mesajın altındaki ×2 ücreti her zaman aynı kalır."
 }

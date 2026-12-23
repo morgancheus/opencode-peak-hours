@@ -32,9 +32,11 @@
   "bannerClose": "Masquer le bandeau des heures de pointe (restaurer avec /peak-banner)",
   "settingBannerTitle": "Bannière heures de pointe",
   "settingBannerDesc": "Afficher la bannière d'avertissement au-dessus de la saisie du chat et sur l'écran d'accueil pendant les heures de pointe",
-  "settingHeaderTitle": "En-tête de session pendant les heures de pointe",
-  "settingHeaderDesc": "Ce qu'il faut afficher dans l'en-tête de session en haut à droite : rien, le badge Peak ×2 avec le compte à rebours jusqu'à la fin du pic, ou le badge, le compte à rebours et les dépenses de la session. Le coût ×2 sous chaque message dans le chat reste toujours.",
+  "settingHeaderTitle": "Peak ×2 badge dans l'en-tête de la session",
+  "settingHeaderDesc": "Afficher le badge compact Peak ×2 avec le compte à rebours en direct jusqu'à la fin de la fenêtre de pointe dans l'en-tête de session en haut à droite",
   "headerModeOff": "Rien",
   "headerModeBadge": "Badge avec compte à rebours",
-  "headerModeFull": "Badge, compte à rebours et dépenses de session"
+  "headerModeFull": "Badge, compte à rebours et dépenses de session",
+  "settingHeaderCostTitle": "Dépenses de session dans l'en-tête",
+  "settingHeaderCostDesc": "Affichez les dépenses totales recalculées de la session à côté du badge (tours de pointe ×2, heures creuses ×1). Le coût ×2 sous chaque message dans le chat reste toujours."
 }

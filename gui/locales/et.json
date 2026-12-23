@@ -32,9 +32,11 @@
   "bannerClose": "Peida tipptundide bänner (taastada /peak-banneriga)",
   "settingBannerTitle": "Tipptundide bänner",
   "settingBannerDesc": "Kuvage tipptundidel vestlussisendi kohal ja avakuval hoiatusbänner",
-  "settingHeaderTitle": "Seansi päis tipptundidel",
-  "settingHeaderDesc": "Mida kuvada paremas ülanurgas seansi päises: mitte midagi, Peak ×2 märk koos pöördloendusega tipptunni lõpuni või märk, loendur ja seansi kulu. Iga vestluse sõnumi all olev ×2 hind jääb alati alles.",
+  "settingHeaderTitle": "Peak ×2 märk seansi päises",
+  "settingHeaderDesc": "Kuvage paremas ülanurgas seansi päises kompaktne Peak ×2 märk koos reaalajas loenduriga tippakna lõpuni",
   "headerModeOff": "Mitte midagi",
   "headerModeBadge": "Märk koos loendusega",
-  "headerModeFull": "Märk, loendur ja seansi kulu"
+  "headerModeFull": "Märk, loendur ja seansi kulu",
+  "settingHeaderCostTitle": "Seansi kulu päises",
+  "settingHeaderCostDesc": "Kuvage märgi kõrval seansi ümberarvutatud kogukulu (tipppöörded ×2, haripunktiväliselt ×1). Iga vestluse sõnumi all olev ×2 hind jääb alati alles."
 }

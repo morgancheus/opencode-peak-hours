@@ -32,9 +32,11 @@
   "bannerClose": "Ascundeți bannerul orelor de vârf (restaurați cu /peak-banner)",
   "settingBannerTitle": "Banner pentru orele de vârf",
   "settingBannerDesc": "Afișați bannerul de avertizare deasupra intrării de chat și pe ecranul de start în orele de vârf",
-  "settingHeaderTitle": "Antetul sesiunii în timpul orelor de vârf",
-  "settingHeaderDesc": "Ce să afișați în antetul sesiunii din dreapta sus: nimic, insigna Peak ×2 cu numărătoarea inversă până la sfârșitul vârfului sau insigna, numărătoarea inversă și cheltuielile sesiunii. Costul ×2 de sub fiecare mesaj din chat rămâne întotdeauna.",
+  "settingHeaderTitle": "Insigna Peak ×2 în antetul sesiunii",
+  "settingHeaderDesc": "Afișați insigna compactă Peak ×2 cu numărătoarea inversă live până la sfârșitul ferestrei de vârf în antetul sesiunii din dreapta sus",
   "headerModeOff": "Nimic",
   "headerModeBadge": "Insigna cu numărătoare inversă",
-  "headerModeFull": "Insigna, numărătoarea inversă și cheltuielile de sesiune"
+  "headerModeFull": "Insigna, numărătoarea inversă și cheltuielile de sesiune",
+  "settingHeaderCostTitle": "Petrecerea sesiunii în antet",
+  "settingHeaderCostDesc": "Afișați cheltuielile totale recalculate ale sesiunii lângă insignă (turnele de vârf ×2, în afara vârfului ×1). Costul ×2 de sub fiecare mesaj din chat rămâne întotdeauna."
 }

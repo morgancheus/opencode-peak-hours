@@ -32,9 +32,11 @@
   "bannerClose": "Sakrij baner u vršnim satima (vratite pomoću /peak-banner)",
   "settingBannerTitle": "Baner u vršnim satima",
   "settingBannerDesc": "Prikažite baner upozorenja iznad unosa za ćaskanje i na početnom ekranu tokom špica",
-  "settingHeaderTitle": "Zaglavlje sesije tokom vršnih sati",
-  "settingHeaderDesc": "Šta prikazati u gornjem desnom zaglavlju sesije: ništa, značku Peak ×2 sa odbrojavanjem do kraja vrhunca, ili značku, odbrojavanje i potrošnju sesije. Cijena ×2 ispod svake poruke u chatu uvijek ostaje.",
+  "settingHeaderTitle": "Peak ×2 značka u zaglavlju sesije",
+  "settingHeaderDesc": "Prikažite kompaktnu značku Peak ×2 sa odbrojavanjem uživo do kraja vrhunskog prozora u gornjem desnom zaglavlju sesije",
   "headerModeOff": "Ništa",
   "headerModeBadge": "Značka sa odbrojavanjem",
-  "headerModeFull": "Značka, odbrojavanje i potrošnja sesije"
+  "headerModeFull": "Značka, odbrojavanje i potrošnja sesije",
+  "settingHeaderCostTitle": "Potrošnja sesije u zaglavlju",
+  "settingHeaderCostDesc": "Prikaži ukupnu preračunatu potrošnju sesije pored značke (vršni broj okreta ×2, van špica ×1). Cijena ×2 ispod svake poruke u chatu uvijek ostaje."
 }

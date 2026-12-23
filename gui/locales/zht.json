@@ -32,9 +32,11 @@
   "bannerClose": "隱藏高峰時段橫幅（使用 /peak-banner 恢復）",
   "settingBannerTitle": "尖峰時段橫幅",
   "settingBannerDesc": "在高峰時段在聊天輸入上方和主螢幕上顯示警告橫幅",
-  "settingHeaderTitle": "高峰時段的會話標題",
-  "settingHeaderDesc": "右上角會話標題中顯示的內容：無任何內容、Peak ×2 徽章以及高峰期結束倒數計時，或徽章、倒數計時和會話支出。聊天中每個訊息下的×2 成本始終保留。",
+  "settingHeaderTitle": "會話標頭中的 Peak ×2 徽章",
+  "settingHeaderDesc": "在右上角的會話標題中顯示緊湊的 Peak ×2 徽章以及峰值視窗結束時的即時倒數計時",
   "headerModeOff": "沒有什麼",
   "headerModeBadge": "附倒數徽章",
-  "headerModeFull": "徽章、倒數計時和會話花費"
+  "headerModeFull": "徽章、倒數計時和會話花費",
+  "settingHeaderCostTitle": "標題中的會話支出",
+  "settingHeaderCostDesc": "在徽章旁顯示重新計算的會話總支出（高峰時段 ×2，非尖峰時段 ×1）。聊天中每個訊息下的×2 成本始終保留。"
 }

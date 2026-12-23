@@ -32,9 +32,11 @@
   "bannerClose": "Ẩn biểu ngữ giờ cao điểm (khôi phục bằng /peak-banner)",
   "settingBannerTitle": "Biểu ngữ giờ cao điểm",
   "settingBannerDesc": "Hiển thị biểu ngữ cảnh báo phía trên đầu vào trò chuyện và trên màn hình chính trong giờ cao điểm",
-  "settingHeaderTitle": "Tiêu đề phiên trong giờ cao điểm",
-  "settingHeaderDesc": "Nội dung hiển thị ở tiêu đề phiên trên cùng bên phải: không có gì, huy hiệu Peak ×2 có đếm ngược đến hết thời điểm cao điểm hoặc huy hiệu, đếm ngược và mức chi tiêu trong phiên. Chi phí ×2 dưới mỗi tin nhắn trong cuộc trò chuyện luôn được giữ nguyên.",
+  "settingHeaderTitle": "Huy hiệu Peak ×2 trong tiêu đề phiên",
+  "settingHeaderDesc": "Hiển thị huy hiệu Peak ×2 nhỏ gọn cùng với đồng hồ đếm ngược trực tiếp đến cuối cửa sổ cao nhất ở tiêu đề phiên trên cùng bên phải",
   "headerModeOff": "không có gì",
   "headerModeBadge": "Huy hiệu đếm ngược",
-  "headerModeFull": "Huy hiệu, đếm ngược và chi tiêu phiên"
+  "headerModeFull": "Huy hiệu, đếm ngược và chi tiêu phiên",
+  "settingHeaderCostTitle": "Chi tiêu phiên trong tiêu đề",
+  "settingHeaderCostDesc": "Hiển thị tổng chi tiêu được tính toán lại của phiên bên cạnh huy hiệu (lượt quay cao điểm ×2, thấp điểm ×1). Chi phí ×2 dưới mỗi tin nhắn trong cuộc trò chuyện luôn được giữ nguyên."
 }

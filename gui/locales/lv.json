@@ -32,9 +32,11 @@
   "bannerClose": "Paslēpt maksimumstundu reklāmkarogu (atjaunot ar /peak-banner)",
   "settingBannerTitle": "Maksimālo stundu reklāmkarogs",
   "settingBannerDesc": "Rādīt brīdinājuma reklāmkarogu virs tērzēšanas ievades un sākuma ekrānā pīķa stundās",
-  "settingHeaderTitle": "Sesijas galvene pīķa stundās",
-  "settingHeaderDesc": "Kas jāparāda augšējā labajā sesijas galvenē: nekas, Peak ×2 emblēma ar atpakaļskaitīšanu līdz maksimuma beigām vai emblēma, atpakaļskaitīšana un sesijas izdevumi. ×2 maksa zem katra ziņojuma tērzēšanas sarunā vienmēr paliek.",
+  "settingHeaderTitle": "Peak ×2 emblēma sesijas galvenē",
+  "settingHeaderDesc": "Sesijas augšējā labajā galvenē parādiet kompakto Peak ×2 emblēmu ar reāllaika atskaiti līdz maksimuma loga beigām",
   "headerModeOff": "Nekas",
   "headerModeBadge": "Žetons ar atpakaļskaitīšanu",
-  "headerModeFull": "Emblēma, atpakaļskaitīšana un sesijas izdevumi"
+  "headerModeFull": "Emblēma, atpakaļskaitīšana un sesijas izdevumi",
+  "settingHeaderCostTitle": "Sesijas izdevumi galvenē",
+  "settingHeaderCostDesc": "Parādiet sesijas kopējos pārrēķinātos tēriņus blakus emblēmai (maksimālais pagriezienu skaits ×2, ārpus noslodzes ×1). ×2 maksa zem katra ziņojuma tērzēšanas sarunā vienmēr paliek."
 }

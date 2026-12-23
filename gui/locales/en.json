@@ -32,9 +32,11 @@
   "bannerClose": "Hide the peak-hours banner (restore with /peak-banner)",
   "settingBannerTitle": "Peak-hours banner",
   "settingBannerDesc": "Show the warning banner above the chat input and on the home screen during peak hours",
-  "settingHeaderTitle": "Session header during peak hours",
-  "settingHeaderDesc": "What to show in the top-right session header: nothing, the Peak ×2 badge with the countdown to the end of peak, or the badge, countdown and the session spend. The ×2 cost under each message in the chat always stays.",
+  "settingHeaderTitle": "Peak ×2 badge in the session header",
+  "settingHeaderDesc": "Show the compact Peak ×2 badge with the live countdown to the end of the peak window in the top-right session header",
   "headerModeOff": "Nothing",
   "headerModeBadge": "Badge with countdown",
-  "headerModeFull": "Badge, countdown and session spend"
+  "headerModeFull": "Badge, countdown and session spend",
+  "settingHeaderCostTitle": "Session spend in the header",
+  "settingHeaderCostDesc": "Show the session's total recalculated spend next to the badge (peak turns ×2, off-peak ×1). The ×2 cost under each message in the chat always stays."
 }

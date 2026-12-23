@@ -28,7 +28,7 @@ multiplier come from the live Go model catalog, so OpenCode changes apply withou
   `/peak-banner` shows the banner again.
 - Outside peak hours the plugin draws nothing.
 - **`/peak`** — toast with the current status, next change and schedule.
-- **Peak cost recalculation** — assistant turns of DeepSeek that ran during peak show the recalculated ×2 cost below the message in the chat (Go limit or DeepSeek API); with the header mode `full` the session header also shows the session's total recalculated spend (peak turns ×2, off-peak ×1) computed from token counts. OpenCode reports `$0` for Go subscription turns and base off-peak cost for official API turns.
+- **Peak cost recalculation** — assistant turns of DeepSeek that ran during peak show the recalculated ×2 cost below the message in the chat (Go limit or DeepSeek API; a `×2` badge plus a plain label, and the line disappears automatically when the peak window ends); with the header mode `full` the session header also shows the session's total recalculated spend (peak turns ×2, off-peak ×1) computed from token counts. OpenCode reports `$0` for Go subscription turns and base off-peak cost for official API turns.
 - **DeepSeek only** — banners, badge and cost display never appear when the active model is not a DeepSeek model on OpenCode Go or the official DeepSeek API.
 - **Live OpenCode Go catalog** — prices (`cost.text.input/output/cache`), peak windows and the multiplier
   are read from `https://opencode.ai/inference/go/v1/models` (`cost.multipliers`: `utc_days`, `utc_hours`,
@@ -73,7 +73,7 @@ Options are passed through the plugin's `opencode.json(c)` entry:
 | Option | Default | Description |
 | --- | --- | --- |
 | `hideBanner` | `false` | Hide the warning banner above the chat input and on the home screen. The close (×) button on the banner and the `/peak-banner` command toggle the same setting persistently; it is also in Settings › Plugins. |
-| `headerMode` | `badge` | Session header during peak: `off` (nothing), `badge` (`Peak ×2` badge with the countdown to the end of peak) or `full` (badge, countdown and session spend, computed from token counts). In Settings › Plugins this is two switches (badge, session spend); the ×2 cost under each message in the chat always stays. |
+| `headerMode` | `badge` | Session header during peak: `off` (nothing), `badge` (`Peak ×2` badge with the countdown to the end of peak) or `full` (badge, countdown and session spend, computed from token counts). In Settings › Plugins this is two switches (badge, session spend); the ×2 cost under each message in the chat stays while peak hours are active. |
 | `catalogUrl` | `https://opencode.ai/inference/go/v1/models` | OpenCode Go model catalog URL. Only `http://` and `https://` are accepted. |
 | `refreshMinutes` | `10` | How often to refresh the Go catalog (1–1440). Failed requests retry after 1 minute. |
 
@@ -106,7 +106,7 @@ OpenCode also discovers a folder placed at `~/.config/opencode/plugins/peak-hour
 | `home.main` | Banner on the home screen above the session list; hidden when `hideBanner` is on |
 | `Settings › Plugins` (`AddSetting`) | Banner on/off switch; header badge switch (`off` / `badge`) and header session-spend switch (`badge` / `full`) |
 | `session.header` | During peak: `Peak ×2` badge with a live countdown to the end of the window, plus the recalculated session spend when `headerMode` is `full` (hidden when `off`) |
-| `session.message.footer` | Recalculated ×2 cost under each DeepSeek assistant turn that ran during peak |
+| `session.message.footer` | Recalculated ×2 cost under each DeepSeek assistant turn that ran during peak, shown only while the peak window is active |
 
 ## Package layout
 

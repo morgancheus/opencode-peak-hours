@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.3
+
+- The recalculated cost line under chat messages now disappears automatically when the peak window ends
+  (no window refresh needed): the footer is shown only while peak hours are active.
+- Drop the redundant `×2` from the message footer label (`Go limit: $…` / `DeepSeek API: $…`); the warning
+  `×2` badge at the start of the line already carries the multiplier. Removed the now-unused `goCostPeak`
+  and `apiCostPeak` locale keys.
+
 ## 1.2.2
 
 - Fix the session header setting in Settings › Plugins: the dropdown did not open (`ui.select` popped an empty

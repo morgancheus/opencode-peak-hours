@@ -509,6 +509,7 @@ module.exports = plugin.defineWindow((ctx) => {
     }
 
     function footerCostFor(props) {
+        if (!snap.peak) return null;
         const isGo = pricing.isDeepSeekGo(props.provider, props.model);
         const isApi = pricing.isDeepSeekApi(props.provider, props.model);
         if (!isGo && !isApi) return null;
@@ -542,7 +543,7 @@ module.exports = plugin.defineWindow((ctx) => {
             factor,
         );
         if (!(cost > 0)) return null;
-        return { cost, text: costText(isGo ? "goCostPeak" : "apiCostPeak", cost) };
+        return { cost, text: costText(isGo ? "goCost" : "apiCost", cost) };
     }
 
     // ---- contributions ---------------------------------------------------------

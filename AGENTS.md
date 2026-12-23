@@ -44,7 +44,10 @@ DeepSeek V4.1 Flash / V4 Pro на OpenCode Go и официальном DeepSeek
   `full` — бейдж с таймером + расход сессии (`ensureSessionSpend`, пагинация `/api/session/<id>/message`
   только при `full`). Сигнатура пика в `signatureOf` включает секунды, когда шапка не `off` (таймер тикает
   раз в секунду); подписи баннера по-прежнему в минутах. Стоимость ×2 под каждым сообщением
-  (`session.message.footer`) остаётся всегда. Выбор в Settings › Plugins (`ctx.AddSetting`) — только
+  (`session.message.footer`) показывается только пока `snap.peak` (исчезает сама на границе пика по тику
+  `refresh`/`changed.Fire`, без обновления окна) и использует подписи `goCost`/`apiCost` без «×2» —
+  множитель даёт бейдж `×2` в начале строки (ключи `goCostPeak`/`apiCostPeak` удалены из всех локалей).
+  Выбор в Settings › Plugins (`ctx.AddSetting`) — только
   переключатели `ui.switch`: плашка (`peak-banner`), бейдж шапки (`peak-header`: on=`badge`/off=`off`) и
   расход в шапке (`peak-header-cost`: on=`full`/off=`badge`, disabled при `off`). **Грабли:** `ui.select` в
   `AddSetting`-строке не раскрывается (popup-menu в дереве с нулевым rect, пункты не видны) — 1.2.2 заменил

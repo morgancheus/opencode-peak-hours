@@ -98,6 +98,14 @@ function headerStatus(text, costLine) {
             icon: "clock",
             help: text.headerHelp,
         }),
+        ui.text(text.headerCountdown, {
+            key: "peak-header-countdown",
+            size: 12,
+            color: "status-warning",
+            mono: true,
+            tabular: true,
+            noWrap: true,
+        }),
     ];
     if (costLine) {
         children.push(

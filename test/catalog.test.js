@@ -201,6 +201,11 @@ test("plugin options normalize safely", () => {
     assert.equal(opts.refreshMinutes, 5);
     const bad = normalizeOptions({ hideBanner: "nope", catalogUrl: "file:///etc/passwd", refreshMinutes: 0 });
     assert.equal(bad.hideBanner, false);
+    assert.equal(bad.headerMode, "badge");
     assert.equal(bad.catalogUrl, DEFAULT_CATALOG_URL);
     assert.equal(bad.refreshMinutes, DEFAULTS.refreshMinutes);
+    assert.equal(normalizeOptions({ headerMode: "OFF" }).headerMode, "off");
+    assert.equal(normalizeOptions({ headerMode: "full" }).headerMode, "full");
+    assert.equal(normalizeOptions({ headerMode: "badge+cost" }).headerMode, "full");
+    assert.equal(normalizeOptions({ headerMode: "weird" }).headerMode, "badge");
 });

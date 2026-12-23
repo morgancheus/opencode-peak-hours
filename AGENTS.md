@@ -37,8 +37,16 @@ DeepSeek V4.1 Flash / V4 Pro на OpenCode Go и официальном DeepSeek
   `session.message.footer` берёт время шага через `Server.Resource(/api/session/<id>/message/<messageId>)`;
   итог сессии — пагинация `Server.RequestAsync`.
 - Баннер над композером и на Home скрывается при `snap.bannerHidden` (кнопка × на баннере, опция `hideBanner`
-  или `/peak-banner`, хранится в `Store` `bannerHidden`); бейдж `session.header` в правом верхнем углу остаётся.
+  или `/peak-banner`, хранится в `Store` `bannerHidden`).
   Кнопка × зовёт `hideBanner()` (тот же тост, что и `/peak-banner`; вернуть — `/peak-banner`).
+- Шапка сессии (`session.header`): режим из `Store` `headerMode` / опции `headerMode` (`config.js`):
+  `off` — ничего, `badge` (по умолчанию) — бейдж `Пик ×2` + таймер обратного отсчёта `H:MM:SS` до конца окна,
+  `full` — бейдж с таймером + расход сессии (`ensureSessionSpend`, пагинация `/api/session/<id>/message`
+  только при `full`). Сигнатура пика в `signatureOf` включает секунды, когда шапка не `off` (таймер тикает
+  раз в секунду); подписи баннера по-прежнему в минутах. Стоимость ×2 под каждым сообщением
+  (`session.message.footer`) остаётся всегда. Выбор в Settings › Plugins (`ctx.AddSetting`):
+  переключатель плашки (`bannerSetting`) и select режима шапки (`headerSetting`), после смены — `Refresh()`.
+- Все UI-строки переведены во все 64 локали (`ru`/`en` вручную, остальные Google Translate / MyMemory для `kab`).
 - Строки UI — в `gui/locales/<id>.json`: `en`, `ru` и 62 языка OpenCode Desktop (id из
   `Settings → Language`, включая `zht`). Ключи и плейсхолдеры обязаны совпадать с `en.json`.
 - `I18n.Date` для локальных окон, `I18n.List` для перечисления окон, подписи — `I18n.T`.

@@ -39,11 +39,15 @@ module.exports = plugin.defineWindow((ctx) => {
 
     let catalogStore = null;
     let bannerPref = null;
+    let headerModePref = null;
     try {
         catalogStore = Store.Value("goCatalog", null);
     } catch (e) {}
     try {
         bannerPref = Store.Value("bannerHidden", null);
+    } catch (e) {}
+    try {
+        headerModePref = Store.Value("headerMode", null);
     } catch (e) {}
 
     let disposed = false;
@@ -57,6 +61,8 @@ module.exports = plugin.defineWindow((ctx) => {
     let goCatalogLastOk = !!goCatalog;
     const goRuleCache = new Map();
     const spendBySession = new Map();
+    let bannerSetting = null;
+    let headerSetting = null;
     let snap = buildSnapshot();
     let signature = signatureOf(snap);
 
@@ -68,12 +74,22 @@ module.exports = plugin.defineWindow((ctx) => {
         return null;
     }
 
+    const HEADER_MODES = ["off", "badge", "full"];
+
     function bannerHidden() {
         try {
             const value = bannerPref ? bannerPref.Get() : null;
             if (typeof value === "boolean") return value;
         } catch (e) {}
         return options.hideBanner;
+    }
+
+    function headerMode() {
+        try {
+            const value = headerModePref ? headerModePref.Get() : null;
+            if (HEADER_MODES.indexOf(value) !== -1) return value;
+        } catch (e) {}
+        return options.headerMode;
     }
 
     function nowMs() {
@@ -161,14 +177,16 @@ module.exports = plugin.defineWindow((ctx) => {
             activeKey,
             activeDeepSeek,
             bannerHidden: bannerHidden(),
+            headerMode: headerMode(),
         };
     }
 
     function signatureOf(s) {
-        const model = `|m:${s.activeKey}:${s.activeDeepSeek ? 1 : 0}|f:${s.factor}|w:${s.utcText}|h:${s.bannerHidden ? 1 : 0}`;
+        const model = `|m:${s.activeKey}:${s.activeDeepSeek ? 1 : 0}|f:${s.factor}|w:${s.utcText}|h:${s.bannerHidden ? 1 : 0}|hm:${s.headerMode}`;
         if (!s.peak) return `off:${s.nextChangeAt}${model}`;
-        // Countdown is shown in whole minutes; rebuild only when the minute ticks.
-        return `peak:${s.windowEndAt}:${Math.ceil(s.remainingMs / 60000)}${model}`;
+        // The banner countdown is shown in whole minutes; the header countdown ticks every second.
+        const head = s.headerMode === "off" ? "" : `:${Math.ceil(s.remainingMs / 1000)}`;
+        return `peak:${s.windowEndAt}:${Math.ceil(s.remainingMs / 60000)}${head}${model}`;
     }
 
     function invalidate() {
@@ -214,6 +232,15 @@ module.exports = plugin.defineWindow((ctx) => {
         return T(key, { cost: formatCost(cost) });
     }
 
+    function countdownText(ms) {
+        const total = Math.max(0, Math.ceil(ms / 1000));
+        const h = Math.floor(total / 3600);
+        const m = Math.floor((total % 3600) / 60);
+        const sec = total % 60;
+        const pad = (n) => (n < 10 ? "0" + n : String(n));
+        return `${h}:${pad(m)}:${pad(sec)}`;
+    }
+
     function durationText(ms) {
         const parts = schedule.durationParts(ms);
         if (parts.kind === "lt") return T("durLt");
@@ -252,6 +279,7 @@ module.exports = plugin.defineWindow((ctx) => {
             remaining,
             remainingLabel: T("remainingLabel"),
             headerBadge: T("headerBadge"),
+            headerCountdown: countdownText(s.remainingMs),
             headerHelp: T("headerHelp", { time: endTime, zone }),
             statusTitlePeak: T("statusTitlePeak"),
             statusDescPeak: T("statusDescPeak", ctxArgs),
@@ -295,44 +323,45 @@ module.exports = plugin.defineWindow((ctx) => {
         });
     }
 
-    function hideBanner() {
-        if (bannerHidden()) return;
+    function refreshSettings() {
         try {
-            if (bannerPref) bannerPref.Set(true);
+            if (bannerSetting && bannerSetting.Refresh) bannerSetting.Refresh();
+            if (headerSetting && headerSetting.Refresh) headerSetting.Refresh();
+        } catch (e) {}
+    }
+
+    function setBannerHidden(hidden) {
+        const next = !!hidden;
+        if (bannerHidden() === next) return;
+        try {
+            if (bannerPref) bannerPref.Set(next);
         } catch (e) {}
         refresh(true);
+        refreshSettings();
         Toast.Show({
-            title: T("bannerHiddenTitle"),
-            description: T("bannerHiddenDesc"),
+            title: T(next ? "bannerHiddenTitle" : "bannerShownTitle"),
+            description: T(next ? "bannerHiddenDesc" : "bannerShownDesc"),
             variant: "default",
             icon: "clock",
             duration: 8,
         });
     }
 
+    function hideBanner() {
+        setBannerHidden(true);
+    }
+
     function toggleBanner() {
-        const next = !bannerHidden();
+        setBannerHidden(!bannerHidden());
+    }
+
+    function setHeaderMode(value) {
+        if (HEADER_MODES.indexOf(value) === -1) return;
         try {
-            if (bannerPref) bannerPref.Set(next);
+            if (headerModePref) headerModePref.Set(value);
         } catch (e) {}
         refresh(true);
-        if (next) {
-            Toast.Show({
-                title: T("bannerHiddenTitle"),
-                description: T("bannerHiddenDesc"),
-                variant: "default",
-                icon: "clock",
-                duration: 8,
-            });
-        } else {
-            Toast.Show({
-                title: T("bannerShownTitle"),
-                description: T("bannerShownDesc"),
-                variant: "default",
-                icon: "clock",
-                duration: 8,
-            });
-        }
+        refreshSettings();
     }
 
     // ---- Go catalog, local model catalog and per-session spend ------------------
@@ -470,7 +499,7 @@ module.exports = plugin.defineWindow((ctx) => {
             if (!Server.IsLive()) return;
             ensureCatalog();
             maybeFetchGoCatalog();
-            if (!snap.peak || !snap.activeDeepSeek) return;
+            if (headerMode() !== "full" || !snap.peak || !snap.activeDeepSeek) return;
             const routed = Sessions.Routed();
             if (routed && routed.id) {
                 const key = `${routed.version || 0}:${routed.messagesVersion || 0}`;
@@ -546,8 +575,9 @@ module.exports = plugin.defineWindow((ctx) => {
         at: "session.header",
         order: 50,
         render: (view, props) => {
-            if (!snap.peak || !snap.activeDeepSeek) return null;
-            const spend = props.sessionId ? spendBySession.get(props.sessionId) : null;
+            if (!snap.peak || !snap.activeDeepSeek || snap.headerMode === "off") return null;
+            const withCost = snap.headerMode === "full";
+            const spend = withCost && props.sessionId ? spendBySession.get(props.sessionId) : null;
             const isApi = !!snap.activeModel && snap.activeModel.providerId === pricing.API_PROVIDER_ID;
             let costLine = "";
             if (spend && spend.ready) {
@@ -595,6 +625,36 @@ module.exports = plugin.defineWindow((ctx) => {
         run: toggleBanner,
     });
 
+    // Settings › Plugins rows: banner visibility and what the session header shows during peak.
+    bannerSetting = ctx.AddSetting({
+        id: "peak-banner",
+        title: T("settingBannerTitle"),
+        description: T("settingBannerDesc"),
+        render: () =>
+            ui.switch({
+                key: "peak-setting-banner",
+                checked: !bannerHidden(),
+                onChange: (event) => setBannerHidden(!(event && event.checked === true)),
+            }),
+    });
+
+    headerSetting = ctx.AddSetting({
+        id: "peak-header",
+        title: T("settingHeaderTitle"),
+        description: T("settingHeaderDesc"),
+        render: () =>
+            ui.select({
+                key: "peak-setting-header",
+                value: headerMode(),
+                options: [
+                    { value: "off", label: T("headerModeOff") },
+                    { value: "badge", label: T("headerModeBadge") },
+                    { value: "full", label: T("headerModeFull") },
+                ],
+                onChange: (event) => setHeaderMode(event && event.value),
+            }),
+    });
+
     // Keep the countdown, peak/off-peak boundary and active model fresh.
     task.spawn(async () => {
         while (!disposed) {
@@ -627,6 +687,14 @@ module.exports = plugin.defineWindow((ctx) => {
     try {
         if (bannerPref) {
             bannerPref.Changed.Connect(() => {
+                if (!disposed) refresh(true);
+            });
+        }
+    } catch (e) {}
+
+    try {
+        if (headerModePref) {
+            headerModePref.Changed.Connect(() => {
                 if (!disposed) refresh(true);
             });
         }

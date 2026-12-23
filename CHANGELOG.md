@@ -2,9 +2,15 @@
 
 ## 1.2.1
 
-- Add a close (×) button to the warning banner above the composer and on the home screen: it hides the banner
-  persistently (same store flag as `/peak-banner`, which restores it). New locale key `bannerClose` in all 64
-  catalogs.
+- Add a close (×) button to the warning banner above the chat input and on the home screen: it hides the banner
+  persistently (same store flag as `/peak-banner`, which restores it).
+- Session header during peak is now configurable in Settings › Plugins: `headerMode` — `off` (nothing),
+  `badge` (compact `Peak ×2` badge with a live `H:MM:SS` countdown to the end of the peak window, default) or
+  `full` (badge, countdown and the recalculated session spend). The ×2 cost under each message in the chat
+  always stays. The banner switch is in Settings › Plugins too.
+- Localize every UI string into all 64 OpenCode language catalogs (new keys `bannerClose`, `settingBannerTitle`,
+  `settingBannerDesc`, `settingHeaderTitle`, `settingHeaderDesc`, `headerModeOff`, `headerModeBadge`,
+  `headerModeFull`, and the updated banner/status/cost strings).
 
 ## 1.2.0
 

@@ -1,7 +1,7 @@
 {
   "name": "opencode-peak-hours",
   "version": "1.2.1",
-  "description": "OpenCode Desktop GUI plugin: peak-hours ×2 billing alert and peak cost recalculation for DeepSeek models on OpenCode Go and the official DeepSeek API (live Go catalog prices and multipliers, hideable warning banner)",
+  "description": "OpenCode Desktop GUI plugin: peak-hours ×2 billing alert with a countdown in the session header, closeable warning banner, peak cost recalculation under chat messages for DeepSeek models on OpenCode Go and the official DeepSeek API (live Go catalog prices/multipliers, settings for banner and header)",
   "type": "commonjs",
   "license": "MIT",
   "author": "Bogdan Morgunov",
